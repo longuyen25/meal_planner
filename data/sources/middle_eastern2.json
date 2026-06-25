@@ -1,0 +1,423 @@
+[
+  {
+    "id": "me2-chicken-kabsa-lite",
+    "title": "Chicken Kabsa-Lite",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 14, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, rinsed"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
+      {"quantity": 2, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Season chicken thighs with cumin, coriander, salt, and pepper. Heat olive oil in a large lidded skillet over medium-high heat and sear chicken 3-4 minutes per side until golden; remove and set aside.",
+      "Add minced garlic to the skillet and sauté 30 seconds. Add rinsed basmati rice and stir to coat for 1 minute.",
+      "Pour in diced tomatoes and chicken broth; stir and bring to a boil. Nestle chicken thighs into the rice, cover tightly, and reduce heat to low.",
+      "Cook 18-20 minutes until rice absorbs all liquid and chicken reaches 165°F. Rest 5 minutes covered, then fluff rice and serve directly from the pan."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 76, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "me2-harissa-shrimp-skillet",
+    "title": "Harissa Shrimp & Pepper Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "can", "item": "chickpeas (15 oz), drained and rinsed"},
+      {"quantity": 2, "unit": "tbsp", "item": "harissa paste"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers, sliced"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14.5 oz)"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high. Add garlic and sliced bell peppers and sauté 3-4 minutes until softened.",
+      "Stir in harissa paste and cumin; cook 1 minute until fragrant. Add crushed tomatoes and chickpeas, season with salt, and simmer 8 minutes until sauce thickens.",
+      "Season shrimp with salt and nestle into the sauce. Cook 3-4 minutes, turning once, until shrimp are pink and cooked through.",
+      "Serve immediately, garnished with fresh parsley."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 66, "carbs": 72, "fat": 31},
+    "disliked": false
+  },
+  {
+    "id": "me2-turkey-shakshuka",
+    "title": "Spiced Turkey Shakshuka",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 12, "unit": "oz", "item": "ground turkey, 93% lean"},
+      {"quantity": 6, "unit": "whole", "item": "large eggs"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (28 oz)"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers, diced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high. Add ground turkey and cook, breaking it up, 5-6 minutes until browned. Drain any excess fat.",
+      "Add diced peppers and garlic; sauté 3 minutes. Stir in cumin, coriander, and crushed tomatoes; season with salt. Simmer 8-10 minutes until sauce thickens.",
+      "Make 6 wells in the sauce and crack one egg into each well. Cover and cook on medium-low 5-7 minutes until whites are set but yolks remain slightly runny.",
+      "Serve directly from the pan with crusty bread or pita on the side."
+    ],
+    "macrosPerServing": {"calories": 885, "protein": 70, "carbs": 78, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "me2-beef-chickpea-fatteh",
+    "title": "Beef & Chickpea Fatteh Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 12, "unit": "oz", "item": "ground beef, 90% lean"},
+      {"quantity": 1, "unit": "can", "item": "chickpeas (15 oz), drained and rinsed"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "tbsp", "item": "tahini"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "sumac"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Toast pitas under the broiler until crisp and golden, then break into rough bite-sized pieces and spread on serving plates.",
+      "Heat olive oil in a skillet over medium-high. Add ground beef, season with cumin, sumac, and salt, and cook 6-7 minutes until browned. Add chickpeas and toss to warm through, 2 minutes.",
+      "Whisk Greek yogurt with half the garlic and a pinch of salt. Thin tahini with remaining garlic and 2 tbsp water into a drizzleable sauce.",
+      "Spoon hot beef and chickpeas over pita chips. Dollop yogurt and drizzle tahini sauce over the top; serve immediately."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 72, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "me2-zaatar-chicken-sheet",
+    "title": "Za'atar Sheet Pan Chicken with Roasted Chickpeas",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 1, "unit": "can", "item": "chickpeas (15 oz), drained and rinsed"},
+      {"quantity": 2, "unit": "whole", "item": "zucchini, sliced into half-moons"},
+      {"quantity": 2, "unit": "tbsp", "item": "za'atar"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt, for serving"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Whisk together za'atar, olive oil, garlic, lemon juice, and salt. Toss chicken thighs in the marinade while the oven heats.",
+      "Spread chickpeas and sliced zucchini on a large sheet pan; season with salt and a drizzle of olive oil. Nestle marinated chicken thighs among the vegetables.",
+      "Roast 28-32 minutes until chicken reaches 165°F, chickpeas are crispy, and zucchini is golden at the edges.",
+      "Serve with cold Greek yogurt on the side for dipping."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 65, "carbs": 74, "fat": 30},
+    "disliked": false
+  },
+  {
+    "id": "me2-baked-kofta-tomato",
+    "title": "Baked Beef Kofta in Tomato Sauce",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "ground beef, 90% lean"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (28 oz)"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, grated"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 1, "unit": "tsp", "item": "sumac"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas, for serving"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Combine ground beef with grated onion, half the garlic, cumin, coriander, sumac, and salt; mix thoroughly and shape into 8 oval kofta.",
+      "Arrange kofta in a single layer in a baking dish. Stir remaining garlic and olive oil into crushed tomatoes; pour the sauce around (not over) the kofta.",
+      "Bake uncovered 25-28 minutes until kofta are cooked through and the tomato sauce is bubbling and slightly caramelized at the edges.",
+      "Serve over warm pitas with sauce spooned generously over the top."
+    ],
+    "macrosPerServing": {"calories": 900, "protein": 74, "carbs": 80, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "me2-turkey-shawarma-bake",
+    "title": "Turkey Shawarma Bake",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "turkey breast cutlets"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 1, "unit": "tsp", "item": "ground turmeric"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Whisk together Greek yogurt, lemon juice, olive oil, garlic, cumin, coriander, turmeric, and salt. Reserve half as a serving sauce; coat turkey cutlets in the remaining marinade and let rest 15 minutes.",
+      "Preheat oven to 425°F. Arrange marinated turkey in a single layer on a foil-lined baking sheet.",
+      "Bake 18-22 minutes until turkey reaches 165°F and the edges are caramelized and golden.",
+      "Slice turkey and serve over warmed pitas with reserved yogurt sauce drizzled over the top."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 71, "carbs": 75, "fat": 31},
+    "disliked": false
+  },
+  {
+    "id": "me2-af-sumac-chicken",
+    "title": "Air Fryer Sumac Chicken Thighs with Garlic Yogurt",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "tbsp", "item": "sumac"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced and zested"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Combine olive oil, 1 tbsp sumac, half the garlic, lemon juice, and salt. Coat chicken thighs in the marinade and rest 10 minutes.",
+      "Air fry at 400°F for 18-20 minutes, flipping halfway, until chicken reaches 165°F and the exterior is deeply caramelized.",
+      "Stir remaining garlic, remaining sumac, and lemon zest into Greek yogurt; season with salt.",
+      "Serve chicken over warm pitas with garlic-sumac yogurt sauce on the side."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 73, "carbs": 72, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "me2-af-beef-shawarma-strips",
+    "title": "Air Fryer Beef Shawarma Strips",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "beef sirloin, thinly sliced"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "tbsp", "item": "tahini"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Combine olive oil, cumin, coriander, half the garlic, lemon juice, and salt. Toss sliced sirloin in the marinade and let rest 15 minutes.",
+      "Air fry beef strips at 400°F in a single layer for 8-10 minutes, shaking the basket halfway through, until edges are caramelized and beef is cooked through.",
+      "Whisk Greek yogurt with tahini, remaining garlic, and a squeeze of lemon into a smooth garlic-tahini sauce.",
+      "Load warm pitas with beef strips and drizzle generously with garlic-tahini sauce before serving."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 67, "carbs": 74, "fat": 30},
+    "disliked": false
+  },
+  {
+    "id": "me2-af-zaatar-salmon",
+    "title": "Air Fryer Za'atar Salmon with Tahini Cucumber Salad",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "salmon fillet, skin-on"},
+      {"quantity": 2, "unit": "tbsp", "item": "za'atar"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, diced"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced and zested"},
+      {"quantity": 2, "unit": "tbsp", "item": "tahini"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Pat salmon dry and rub the flesh side with olive oil, za'atar, half the garlic, and salt. Let sit 5 minutes.",
+      "Air fry salmon skin-side down at 400°F for 10-12 minutes until the skin crisps and the thickest part flakes easily.",
+      "Toss diced cucumber with lemon juice, a pinch of salt, and fresh mint if available. Stir tahini, remaining garlic, and lemon zest into Greek yogurt; thin with a splash of water to a drizzleable consistency.",
+      "Serve salmon over cucumber salad with tahini yogurt spooned alongside."
+    ],
+    "macrosPerServing": {"calories": 885, "protein": 75, "carbs": 70, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "me2-af-muhammara-chicken",
+    "title": "Air Fryer Muhammara Chicken Breasts",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "boneless skinless chicken breasts"},
+      {"quantity": 2, "unit": "whole", "item": "roasted red peppers (jarred), drained"},
+      {"quantity": 1, "unit": "can", "item": "chickpeas (15 oz), drained and rinsed"},
+      {"quantity": 1, "unit": "oz", "item": "walnuts"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "pomegranate molasses"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Blend roasted red peppers, walnuts, garlic, pomegranate molasses, cumin, and salt in a food processor until smooth (muhammara sauce). Reserve half for serving.",
+      "Coat chicken breasts in the remaining muhammara sauce. Air fry at 375°F for 18-20 minutes, flipping halfway, until chicken reaches 165°F.",
+      "Toss chickpeas with olive oil and a pinch of salt; add to the air fryer basket for the final 8 minutes until crispy.",
+      "Slice chicken and serve over crispy chickpeas with reserved muhammara sauce spooned generously over the top."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 69, "carbs": 76, "fat": 30},
+    "disliked": false
+  },
+  {
+    "id": "me2-smoked-harissa-salmon",
+    "title": "Smoked Harissa Salmon",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "salmon fillet"},
+      {"quantity": 2, "unit": "tbsp", "item": "harissa paste"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced and zested"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Mix harissa, olive oil, lemon juice, and half the garlic; coat salmon fillets and let rest 15 minutes while smoker preheats to 275°F with applewood or cherry chips.",
+      "Place salmon on greased grates and smoke 25-30 minutes until internal temperature reaches 145°F and the surface is glossy and glazed.",
+      "Stir remaining garlic, lemon zest, and a pinch of salt into Greek yogurt for a cooling dipping sauce.",
+      "Serve smoked salmon over warmed pitas with lemon-garlic yogurt on the side."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 66, "carbs": 72, "fat": 31},
+    "disliked": false
+  },
+  {
+    "id": "me2-smoked-turkey-kofta",
+    "title": "Smoked Turkey Kofta Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ground turkey, 93% lean"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, grated"},
+      {"quantity": 0.25, "unit": "cup", "item": "fresh parsley, finely chopped"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Combine ground turkey with grated onion, parsley, cumin, coriander, and salt; mix thoroughly. Shape the mixture around pre-soaked wooden skewers into elongated kofta, pressing firmly.",
+      "Preheat smoker to 275°F with mesquite or hickory chips. Place kofta skewers directly on grates and smoke 30-35 minutes until internal temperature reaches 165°F and the exterior is lightly charred.",
+      "Stir lemon juice and a pinch of cumin into Greek yogurt; season with salt for a quick dipping sauce.",
+      "Serve kofta skewers over warm pitas with yogurt sauce drizzled generously over the top."
+    ],
+    "macrosPerServing": {"calories": 890, "protein": 72, "carbs": 78, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "me2-smoked-sumac-chicken",
+    "title": "Smoked Sumac Chicken Thighs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "middle-eastern",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "bone-in skin-on chicken thighs"},
+      {"quantity": 2, "unit": "tbsp", "item": "sumac"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced and zested"},
+      {"quantity": 1, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "whole", "item": "whole wheat pitas"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Mix sumac, olive oil, garlic, lemon juice, and salt. Rub the mixture generously over chicken thighs, including under the skin. Rest 15 minutes while smoker preheats to 275°F with applewood chips.",
+      "Smoke chicken thighs at 275°F for 35-40 minutes until internal temperature reaches 165°F and skin turns a deep mahogany color.",
+      "Stir lemon zest, a pinch of sumac, and a pinch of salt into Greek yogurt to make a sumac dipping sauce.",
+      "Serve smoked thighs alongside warmed pitas and sumac yogurt sauce."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 74, "fat": 33},
+    "disliked": false
+  }
+]

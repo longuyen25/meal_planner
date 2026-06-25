@@ -1,0 +1,414 @@
+[
+  {
+    "id": "med2-turkey-keftedes",
+    "title": "Greek Turkey Keftedes in Tomato Sauce",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "ground turkey, 93% lean"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes, 14.5 oz"},
+      {"quantity": 1, "unit": "whole", "item": "red onion, finely diced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"}
+    ],
+    "instructions": [
+      "Combine ground turkey with half the red onion, 2 cloves minced garlic, 1 tsp oregano, and feta; season with salt and pepper. Mix gently and form into 10 small meatballs.",
+      "Heat olive oil in a large skillet over medium-high heat; sear meatballs in batches 2-3 min per side until browned all over. Transfer to a plate.",
+      "Add remaining onion to the skillet and cook 3 min until softened; add remaining garlic and cook 30 seconds.",
+      "Pour in crushed tomatoes, remaining oregano, and juice of the lemon; stir and bring to a simmer.",
+      "Nestle meatballs into the sauce, cover, and simmer 12-14 min until cooked through. Serve over rice or with pita."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 55, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "med2-lemon-pork-orzo",
+    "title": "Lemon-Oregano Pork Chops with Orzo",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless pork chops"},
+      {"quantity": 1.25, "unit": "cup", "item": "dry orzo"},
+      {"quantity": 2, "unit": "cup", "item": "chicken broth"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Season pork chops generously with oregano, salt, and pepper. Heat olive oil in a large skillet over medium-high heat; sear chops 4-5 min per side until deeply golden. Remove and rest on a plate.",
+      "Add garlic to the same skillet and cook 30 seconds; add orzo and toast 2 min, stirring, until lightly golden.",
+      "Pour in chicken broth and juice of both lemons; bring to a boil and scrape up any browned bits.",
+      "Return pork chops on top of the orzo; reduce heat to medium-low, cover, and cook 12-14 min until orzo is tender and pork registers 145°F.",
+      "Rest 3 min, then slice chops and serve over orzo garnished with lemon zest."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 58, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "med2-white-bean-chicken-stew",
+    "title": "White Bean and Chicken Stew",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "chicken breast, boneless skinless, cut into 1-inch cubes"},
+      {"quantity": 1, "unit": "can", "item": "cannellini beans, 15 oz, drained and rinsed"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes, 14.5 oz"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "cup", "item": "baby spinach, packed"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large pot or Dutch oven over medium-high heat. Season chicken with oregano, salt, and pepper; cook 5-6 min, stirring, until browned and just cooked through.",
+      "Add garlic and cook 30 seconds. Stir in diced tomatoes and cannellini beans; bring to a simmer.",
+      "Cook uncovered 10-12 min until stew thickens slightly and flavors meld.",
+      "Stir in spinach and lemon juice; cook 1 min until spinach wilts. Taste and adjust seasoning."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 65, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "med2-spanakopita-chicken-skillet",
+    "title": "Spanakopita-Style Chicken Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "chicken breast, boneless skinless, thinly sliced"},
+      {"quantity": 10, "unit": "oz", "item": "frozen chopped spinach, thawed and squeezed very dry"},
+      {"quantity": 3, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"},
+      {"quantity": 0.5, "unit": "cup", "item": "plain Greek yogurt"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high heat. Season chicken with oregano, salt, and pepper; cook 4-5 min per side until golden and cooked through. Remove and slice.",
+      "In the same skillet, add garlic and cook 30 seconds. Add squeezed spinach and stir to combine, cooking 2-3 min until any remaining moisture evaporates.",
+      "Reduce heat to low; stir in Greek yogurt and half the feta, heating gently for 2 min without boiling.",
+      "Return sliced chicken to the skillet; squeeze lemon juice over everything and toss to coat. Top with remaining feta and serve."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 58, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "med2-baked-feta-shrimp",
+    "title": "Baked Feta Shrimp with Orzo",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 4, "unit": "oz", "item": "feta cheese, block"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes, 14.5 oz, drained"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"},
+      {"quantity": 1.25, "unit": "cup", "item": "dry orzo, cooked per package directions"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Cook orzo according to package directions; drain and toss with 1 tbsp olive oil. Set aside.",
+      "In a cast-iron skillet or baking dish, combine drained tomatoes, garlic, remaining olive oil, and oregano. Place the feta block in the center.",
+      "Bake 10 min; remove and nestle shrimp around the softened feta.",
+      "Return to oven and bake 10-12 min more until shrimp are pink and opaque. Break up feta into the sauce and squeeze lemon over top.",
+      "Divide orzo between bowls and spoon shrimp and tomato-feta sauce on top."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 60, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "med2-baked-salmon-tzatziki",
+    "title": "Baked Salmon with Tzatziki and Roasted Zucchini",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "salmon fillets, skin-on"},
+      {"quantity": 2, "unit": "whole", "item": "zucchini, sliced into half-moons"},
+      {"quantity": 0.75, "unit": "cup", "item": "plain Greek yogurt"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, half grated and squeezed dry, half diced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried dill"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Make tzatziki by combining Greek yogurt, grated and squeezed cucumber, 1 clove garlic, dill, and juice of half the lemon. Season with salt and refrigerate.",
+      "Toss zucchini with 1 tbsp olive oil, remaining garlic, salt, and pepper; spread on a sheet pan and roast 10 min.",
+      "Push zucchini to the edges; place salmon skin-side down in the center, drizzle with remaining olive oil and remaining lemon juice. Season with salt and pepper.",
+      "Roast 12-15 min until salmon flakes easily and zucchini is tender and lightly browned.",
+      "Serve salmon and zucchini topped with tzatziki and diced cucumber."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 65, "carbs": 58, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "med2-greek-chicken-thighs-olives",
+    "title": "Greek Chicken Thighs with Olives and Tomatoes",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "bone-in skin-on chicken thighs"},
+      {"quantity": 0.5, "unit": "cup", "item": "kalamata olives, pitted"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes, 14.5 oz"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Pat chicken thighs dry and season all over with oregano, salt, and pepper.",
+      "Heat olive oil in an oven-safe skillet over medium-high heat; sear chicken skin-side down 5-6 min until skin is deep golden and crispy. Flip and sear 2 min.",
+      "Pour off all but 1 tbsp drippings; add garlic to the pan and cook 30 seconds. Add diced tomatoes and olives around the chicken.",
+      "Squeeze lemon juice over everything; transfer skillet to oven and roast 25-28 min until chicken registers 165°F.",
+      "Rest 5 min before serving, spooning pan juices and tomato-olive sauce over each piece."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 70, "carbs": 60, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "med2-af-chicken-gyros",
+    "title": "Air Fryer Chicken Gyros",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 0.5, "unit": "cup", "item": "plain Greek yogurt"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 4, "unit": "whole", "item": "whole wheat pita rounds"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, thinly sliced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Combine Greek yogurt, garlic, oregano, juice of 1 lemon, and olive oil; coat chicken thighs in the marinade. Let sit 10 min while air fryer preheats to 400°F.",
+      "Air fry chicken 14-16 min, flipping halfway, until golden and internal temperature reaches 165°F. Rest 3 min then slice thin.",
+      "Warm pita rounds in the air fryer at 350°F for 2 min.",
+      "Load pitas with sliced chicken and cucumber; squeeze remaining lemon over top and serve."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 55, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "med2-af-turkey-burgers",
+    "title": "Air Fryer Greek Turkey Burgers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "ground turkey, 93% lean"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 0.25, "unit": "cup", "item": "red onion, finely diced"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 0.5, "unit": "cup", "item": "plain Greek yogurt"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, half diced for sauce, half sliced for topping"},
+      {"quantity": 4, "unit": "whole", "item": "whole wheat pita rounds"}
+    ],
+    "instructions": [
+      "Combine ground turkey, feta, red onion, garlic, and oregano; season with salt and pepper. Form into 4 equal patties.",
+      "Air fry at 375°F for 12-14 min, flipping once at the halfway point, until internal temperature reaches 165°F.",
+      "Meanwhile, stir together Greek yogurt and diced cucumber to make a quick tzatziki; season with salt.",
+      "Warm pitas in the air fryer the last 2 min of cooking. Serve patties in pitas topped with cucumber slices and tzatziki."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 68, "carbs": 58, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "med2-af-shrimp-skewers",
+    "title": "Air Fryer Lemon-Herb Shrimp Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 20,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "jumbo shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, cut into 1-inch chunks"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 0.5, "unit": "cup", "item": "tzatziki"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked couscous"}
+    ],
+    "instructions": [
+      "Toss shrimp and bell pepper with olive oil, garlic, oregano, juice of 1 lemon, salt, and pepper. Thread alternately onto skewers.",
+      "Air fry at 400°F for 8-10 min, flipping once, until shrimp are pink, opaque, and lightly charred at the edges.",
+      "Divide couscous between plates; arrange skewers on top. Squeeze remaining lemon over everything and serve with tzatziki on the side."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 74, "carbs": 60, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "med2-af-pork-tenderloin",
+    "title": "Air Fryer Greek Pork Tenderloin with Zucchini",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "pork tenderloin"},
+      {"quantity": 0.5, "unit": "cup", "item": "plain Greek yogurt"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "whole", "item": "zucchini, sliced lengthwise into planks"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"}
+    ],
+    "instructions": [
+      "Coat pork tenderloin with Greek yogurt, garlic, oregano, olive oil, lemon zest, and juice of half the lemon. Season with salt and pepper; marinate 10 min.",
+      "Air fry tenderloin at 400°F for 18-22 min, turning once halfway, until internal temperature reaches 145°F. Rest 5 min.",
+      "In the last 10 min of pork cooking, add zucchini planks brushed with any remaining marinade; cook until tender and lightly golden.",
+      "Slice tenderloin and serve over zucchini; top with feta and a squeeze of remaining lemon."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 65, "carbs": 58, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "med2-smoked-pork-tenderloin",
+    "title": "Smoked Greek Pork Tenderloin Farro Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "pork tenderloin"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked farro"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, diced"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 0.25, "unit": "cup", "item": "kalamata olives, pitted and halved"}
+    ],
+    "instructions": [
+      "Preheat smoker to 300°F using applewood or cherry chips. Rub tenderloin with olive oil, garlic, oregano, lemon zest, salt, and pepper.",
+      "Smoke tenderloin 30-35 min until internal temperature reaches 145°F. Rest 5 min then slice thin.",
+      "Warm farro if needed. Build bowls with farro, sliced pork, cucumber, olives, and feta.",
+      "Squeeze both lemons over the bowls and drizzle with any resting juices before serving."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 58, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "med2-smoked-salmon-bowl",
+    "title": "Smoked Salmon Greek Quinoa Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "salmon fillets, skin-on"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried dill"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked quinoa"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, diced"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 1, "unit": "cup", "item": "cherry tomatoes, halved"}
+    ],
+    "instructions": [
+      "Preheat smoker to 300°F using alder or applewood chips. Brush salmon with olive oil; season with dill, garlic, lemon zest, salt, and pepper.",
+      "Smoke salmon skin-side down 20-25 min until it just flakes and internal temperature reaches 145°F. Do not flip.",
+      "While salmon smokes, combine quinoa, cucumber, cherry tomatoes, and feta in a bowl; squeeze juice of 1 lemon over and toss.",
+      "Serve smoky salmon over the quinoa bowl and finish with a squeeze of the second lemon."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 60, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "med2-smoked-chicken-feta",
+    "title": "Smoked Chicken Feta Rice Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "chicken breast, boneless skinless"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 3, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 0.25, "unit": "cup", "item": "kalamata olives, pitted and halved"},
+      {"quantity": 1, "unit": "cup", "item": "cherry tomatoes, halved"},
+      {"quantity": 0.25, "unit": "cup", "item": "plain Greek yogurt"}
+    ],
+    "instructions": [
+      "Preheat smoker to 300°F using cherrywood chips. Rub chicken breasts with 2 tbsp olive oil, garlic, oregano, zest of 1 lemon, salt, and pepper.",
+      "Smoke chicken 30-35 min until internal temperature reaches 165°F. Rest 5 min then slice.",
+      "Whisk Greek yogurt with juice of 1 lemon and remaining 1 tbsp olive oil to make a quick dressing.",
+      "Build bowls with warm brown rice, sliced smoked chicken, cherry tomatoes, olives, and feta. Drizzle with yogurt dressing and finish with juice of the second lemon."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 62, "fat": 35},
+    "disliked": false
+  }
+]

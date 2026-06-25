@@ -1,0 +1,488 @@
+[
+  {
+    "id": "ital2-shrimp-fra-diavolo",
+    "title": "Shrimp Fra Diavolo",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 6, "unit": "oz", "item": "linguine"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14 oz)"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "red pepper flakes"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Cook linguine in well-salted boiling water until al dente; drain, reserving 1/2 cup pasta water.",
+      "Heat 2 tbsp olive oil in a large skillet over medium-high heat. Season shrimp with salt, pepper, and red pepper flakes; sear 1-2 minutes per side until pink. Remove and set aside.",
+      "Add remaining oil to skillet. Sauté garlic 30 seconds, then stir in crushed tomatoes and oregano. Simmer 8 minutes until sauce thickens slightly.",
+      "Return shrimp to skillet, toss to coat, and splash in pasta water as needed to loosen sauce.",
+      "Serve shrimp and sauce over linguine."
+    ],
+    "macrosPerServing": {
+      "calories": 854,
+      "protein": 70,
+      "carbs": 58,
+      "fat": 38
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-turkey-sausage-peppers",
+    "title": "Italian Turkey Sausage & Peppers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "Italian turkey sausage links"},
+      {"quantity": 3, "unit": "whole", "item": "bell peppers (mixed colors), sliced"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, sliced"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14 oz)"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Heat 1 tbsp olive oil in a large skillet over medium-high heat. Brown sausage links on all sides, about 6 minutes total. Slice into rounds and set aside.",
+      "Add remaining oil to skillet. Sauté onion and peppers 5-6 minutes until softened.",
+      "Add garlic and Italian seasoning; cook 1 minute. Pour in diced tomatoes with their juices and stir to combine.",
+      "Return sliced sausage to skillet. Simmer uncovered 10 minutes until sauce reduces and sausage is cooked through.",
+      "Season to taste with salt and pepper and serve hot."
+    ],
+    "macrosPerServing": {
+      "calories": 851,
+      "protein": 72,
+      "carbs": 62,
+      "fat": 35
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-chicken-cacciatore",
+    "title": "Chicken Cacciatore (No Mushrooms)",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "bone-in skin-on chicken thighs"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14 oz)"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers, sliced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried rosemary"},
+      {"quantity": 1, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Pat chicken dry; season all over with salt, pepper, rosemary, and thyme.",
+      "Heat oil in a deep skillet over medium-high heat. Sear chicken skin-side down 4-5 minutes until golden; flip and brown 3 more minutes. Remove and set aside.",
+      "In the same skillet, sauté garlic 30 seconds. Add bell peppers and cook 3 minutes until slightly softened.",
+      "Pour in crushed tomatoes and bring to a simmer. Nestle chicken back in, skin-side up.",
+      "Cover and cook over medium-low heat 20 minutes until chicken is cooked through and sauce is rich. Adjust seasoning and serve."
+    ],
+    "macrosPerServing": {
+      "calories": 860,
+      "protein": 70,
+      "carbs": 55,
+      "fat": 40
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-beef-braciole-lite",
+    "title": "Beef Braciole-Lite in Marinara",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "beef top round, pounded into 4 thin slices"},
+      {"quantity": 3, "unit": "tbsp", "item": "grated Parmesan cheese"},
+      {"quantity": 2, "unit": "tbsp", "item": "Italian breadcrumbs"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "can", "item": "marinara sauce (24 oz)"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried basil"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Mix Parmesan, breadcrumbs, half the garlic, basil, salt, and pepper. Spread evenly over each beef slice; roll tightly and secure with toothpicks.",
+      "Heat oil in a Dutch oven over medium-high heat. Sear beef rolls on all sides until browned, about 5 minutes total.",
+      "Add remaining garlic and cook 30 seconds. Pour in marinara sauce and bring to a simmer.",
+      "Cover and cook over medium-low heat 20 minutes, turning rolls once halfway through, until beef is tender.",
+      "Remove toothpicks, spoon sauce over rolls, and serve."
+    ],
+    "macrosPerServing": {
+      "calories": 878,
+      "protein": 73,
+      "carbs": 52,
+      "fat": 42
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-baked-chicken-parmesan",
+    "title": "Baked Chicken Parmesan",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "boneless skinless chicken breasts (2 large), pounded even"},
+      {"quantity": 1, "unit": "whole", "item": "egg, beaten"},
+      {"quantity": 0.5, "unit": "cup", "item": "panko breadcrumbs"},
+      {"quantity": 0.25, "unit": "cup", "item": "grated Parmesan cheese"},
+      {"quantity": 1, "unit": "cup", "item": "marinara sauce"},
+      {"quantity": 4, "unit": "oz", "item": "part-skim mozzarella, sliced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 0, "unit": "tsp", "item": "salt, pepper, and Italian seasoning"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Season chicken with salt, pepper, and Italian seasoning.",
+      "Combine panko and Parmesan in a shallow dish. Dip chicken in beaten egg, then press firmly into panko mixture to coat.",
+      "Heat oil in an oven-safe skillet over medium-high heat. Sear coated chicken 2-3 minutes per side until golden.",
+      "Top each breast with marinara sauce and mozzarella. Transfer skillet to oven and bake 15-18 minutes until chicken reaches 165°F and cheese is bubbly.",
+      "Let rest 3 minutes before serving."
+    ],
+    "macrosPerServing": {
+      "calories": 856,
+      "protein": 73,
+      "carbs": 60,
+      "fat": 36
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-baked-ziti-chicken",
+    "title": "Baked Ziti with Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 8, "unit": "oz", "item": "ziti pasta"},
+      {"quantity": 14, "unit": "oz", "item": "boneless skinless chicken breast, cut into bite-size pieces"},
+      {"quantity": 4, "unit": "oz", "item": "part-skim ricotta"},
+      {"quantity": 1.5, "unit": "cup", "item": "marinara sauce"},
+      {"quantity": 3, "unit": "oz", "item": "part-skim mozzarella, shredded"},
+      {"quantity": 2, "unit": "tbsp", "item": "grated Parmesan cheese"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 0, "unit": "tsp", "item": "salt, pepper, and Italian seasoning"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Cook ziti 2 minutes less than package directions; drain.",
+      "Heat oil in a skillet over medium-high heat. Season chicken with salt, pepper, and Italian seasoning; cook 5-6 minutes until no longer pink.",
+      "Combine cooked ziti, chicken, marinara, and ricotta in a large bowl; toss well. Transfer to a greased 8x8 baking dish.",
+      "Top with shredded mozzarella and Parmesan. Bake 20 minutes until bubbly and cheese is golden.",
+      "Let rest 5 minutes before serving."
+    ],
+    "macrosPerServing": {
+      "calories": 850,
+      "protein": 68,
+      "carbs": 68,
+      "fat": 34
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-eggplant-rollatini-chicken",
+    "title": "Eggplant Rollatini with Ground Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "whole", "item": "large eggplant, sliced lengthwise into 8 planks"},
+      {"quantity": 12, "unit": "oz", "item": "ground chicken"},
+      {"quantity": 4, "unit": "oz", "item": "part-skim ricotta"},
+      {"quantity": 1.5, "unit": "cup", "item": "marinara sauce"},
+      {"quantity": 3, "unit": "oz", "item": "part-skim mozzarella, shredded"},
+      {"quantity": 2, "unit": "tbsp", "item": "grated Parmesan cheese"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 0, "unit": "tsp", "item": "salt, pepper, and Italian seasoning"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Brush eggplant planks with olive oil and season with salt. Roast on a sheet pan 12 minutes, flip, and roast 5 more minutes until pliable.",
+      "Meanwhile, brown ground chicken in a skillet with Italian seasoning, salt, and pepper; drain excess fat. Off heat, stir in ricotta and 1 tbsp Parmesan.",
+      "Spread 1/2 cup marinara in a 9x13 baking dish. Place a heaping spoonful of chicken-ricotta filling at one end of each eggplant plank; roll up and place seam-side down in dish.",
+      "Pour remaining marinara over rolls. Top with mozzarella and remaining Parmesan.",
+      "Bake 18-20 minutes until cheese is bubbly and golden. Serve hot."
+    ],
+    "macrosPerServing": {
+      "calories": 858,
+      "protein": 68,
+      "carbs": 52,
+      "fat": 42
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-airfryer-caprese-chicken",
+    "title": "Air Fryer Caprese Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "boneless skinless chicken breasts, pounded to even thickness"},
+      {"quantity": 4, "unit": "oz", "item": "fresh mozzarella, sliced"},
+      {"quantity": 2, "unit": "whole", "item": "Roma tomatoes, sliced"},
+      {"quantity": 2, "unit": "tbsp", "item": "balsamic glaze"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.5, "unit": "cup", "item": "fresh basil leaves"},
+      {"quantity": 0, "unit": "tsp", "item": "salt, pepper, and Italian seasoning"}
+    ],
+    "instructions": [
+      "Rub chicken with olive oil, garlic, Italian seasoning, salt, and pepper.",
+      "Air fry at 400°F for 12-14 minutes, flipping halfway, until internal temperature reaches 155°F.",
+      "Top each breast with sliced tomato and mozzarella. Air fry 2-3 more minutes until cheese melts and chicken reaches 165°F.",
+      "Drizzle with balsamic glaze and scatter fresh basil over top. Serve immediately."
+    ],
+    "macrosPerServing": {
+      "calories": 852,
+      "protein": 74,
+      "carbs": 58,
+      "fat": 36
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-airfryer-lemon-garlic-cod",
+    "title": "Air Fryer Lemon Garlic Cod with White Bean Ragout",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "cod fillets"},
+      {"quantity": 1, "unit": "can", "item": "cannellini beans (15 oz), drained and rinsed"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, zested and juiced"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 0, "unit": "tsp", "item": "salt, pepper, and red pepper flakes"}
+    ],
+    "instructions": [
+      "Pat cod fillets dry. Rub with 2 tbsp olive oil, half the garlic, lemon zest, Italian seasoning, salt, and pepper.",
+      "Air fry at 400°F for 10-12 minutes until fish flakes easily and edges are golden.",
+      "Meanwhile, heat remaining oil in a small saucepan over medium heat. Sauté remaining garlic 30 seconds, then add cannellini beans, lemon juice, salt, and red pepper flakes. Warm through 3-4 minutes, lightly mashing some beans for creaminess.",
+      "Spoon white bean ragout onto plates and top with cod fillets. Serve with lemon wedges."
+    ],
+    "macrosPerServing": {
+      "calories": 864,
+      "protein": 65,
+      "carbs": 70,
+      "fat": 36
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-airfryer-turkey-meatballs-marinara",
+    "title": "Air Fryer Turkey Meatballs in Marinara",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ground turkey (93% lean)"},
+      {"quantity": 1, "unit": "whole", "item": "egg"},
+      {"quantity": 3, "unit": "tbsp", "item": "grated Parmesan cheese"},
+      {"quantity": 2, "unit": "tbsp", "item": "Italian breadcrumbs"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "cup", "item": "marinara sauce"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Combine ground turkey, egg, Parmesan, breadcrumbs, garlic, Italian seasoning, salt, and pepper in a bowl; mix gently until just combined.",
+      "Roll into 12 equal meatballs (about 1.5 inches each). Spray air fryer basket with cooking spray.",
+      "Air fry at 380°F for 12-14 minutes, shaking halfway, until meatballs are golden and reach 165°F internal.",
+      "Meanwhile, warm marinara sauce in a saucepan over low heat.",
+      "Serve meatballs bathed in marinara sauce."
+    ],
+    "macrosPerServing": {
+      "calories": 852,
+      "protein": 72,
+      "carbs": 60,
+      "fat": 36
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-airfryer-pork-milanese",
+    "title": "Air Fryer Pork Milanese with Arugula",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "boneless pork loin chops, pounded to 1/4-inch thin"},
+      {"quantity": 1, "unit": "whole", "item": "egg, beaten"},
+      {"quantity": 0.5, "unit": "cup", "item": "panko breadcrumbs"},
+      {"quantity": 3, "unit": "tbsp", "item": "grated Parmesan cheese"},
+      {"quantity": 2, "unit": "cup", "item": "arugula"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Season pork chops with salt and pepper. Combine panko and Parmesan in a shallow dish.",
+      "Dip pork in beaten egg, then press firmly into panko-Parmesan mixture to coat both sides.",
+      "Spray air fryer basket with cooking spray. Air fry pork at 400°F for 8-10 minutes, flipping halfway, until golden and cooked through (145°F internal).",
+      "Toss arugula with olive oil, lemon juice, salt, and pepper.",
+      "Plate pork cutlets and top with dressed arugula. Serve immediately."
+    ],
+    "macrosPerServing": {
+      "calories": 870,
+      "protein": 70,
+      "carbs": 62,
+      "fat": 38
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-smoked-pork-loin-white-beans",
+    "title": "Smoked Italian Herb Pork Loin with White Bean Ragout",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "pork loin roast"},
+      {"quantity": 1, "unit": "can", "item": "cannellini beans (15 oz), drained and rinsed"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "fennel seeds, crushed"},
+      {"quantity": 1, "unit": "tsp", "item": "dried rosemary"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, zested and juiced"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275°F using applewood or cherry wood chips.",
+      "Mix 1 tbsp olive oil, half the garlic, fennel seeds, rosemary, lemon zest, salt, and pepper; rub all over pork loin.",
+      "Smoke pork loin 30-35 minutes until internal temperature reaches 145°F. Rest 5 minutes before slicing.",
+      "Meanwhile, heat remaining oil in a small saucepan. Sauté remaining garlic 30 seconds, add beans and lemon juice, season with salt and pepper, and warm through 4 minutes, lightly mashing for creaminess.",
+      "Slice pork and serve over white bean ragout."
+    ],
+    "macrosPerServing": {
+      "calories": 872,
+      "protein": 73,
+      "carbs": 55,
+      "fat": 40
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-smoked-turkey-breast-farro",
+    "title": "Smoked Turkey Breast with Herbed Farro",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "boneless turkey breast"},
+      {"quantity": 1, "unit": "cup", "item": "dry farro"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, zested and juiced"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275°F using applewood chips. Rub turkey breast with 1 tbsp olive oil, half the garlic, Italian seasoning, salt, and pepper.",
+      "Smoke turkey 25-30 minutes until internal temperature reaches 165°F. Rest 5 minutes before slicing.",
+      "While turkey smokes, cook farro per package directions in salted water; drain.",
+      "Toss hot farro with remaining olive oil, remaining garlic, lemon zest, lemon juice, salt, and pepper.",
+      "Slice turkey and serve over herbed farro."
+    ],
+    "macrosPerServing": {
+      "calories": 862,
+      "protein": 72,
+      "carbs": 58,
+      "fat": 38
+    },
+    "disliked": false
+  },
+  {
+    "id": "ital2-smoked-salmon-olive-gremolata",
+    "title": "Smoked Salmon with Farro & Olive Gremolata",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "salmon fillets, skin-on"},
+      {"quantity": 1, "unit": "cup", "item": "dry farro"},
+      {"quantity": 0.5, "unit": "cup", "item": "pitted Kalamata olives, roughly chopped"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, zested and juiced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 0.25, "unit": "cup", "item": "fresh flat-leaf parsley, minced"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat smoker to 250°F using alder or cherry wood chips. Season salmon with salt, pepper, and a light drizzle of olive oil.",
+      "Smoke salmon skin-side down 20-25 minutes until it reaches 135-140°F internal and flakes easily.",
+      "While salmon smokes, cook farro per package directions in salted water; drain.",
+      "Combine olives, garlic, lemon zest and juice, parsley, and remaining olive oil to make gremolata; toss with hot farro.",
+      "Plate farro and top with salmon. Spoon additional gremolata over each fillet and serve warm."
+    ],
+    "macrosPerServing": {
+      "calories": 858,
+      "protein": 68,
+      "carbs": 52,
+      "fat": 42
+    },
+    "disliked": false
+  }
+]
