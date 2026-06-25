@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Meal Planner</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="toolbar">
+        <div class="toolbar-titles">
+          <h1>Meal Planner</h1>
+          <p class="subtitle">Lunches &amp; dinners for the week</p>
+        </div>
+        <div class="toolbar-actions">
+          <button id="snackBtn" class="btn btn-tinted">Snacks</button>
+          <button id="regenBtn" class="btn btn-tinted">Regenerate</button>
+          <button id="shopBtn" class="btn btn-filled">Shopping List</button>
+        </div>
+      </header>
+
+      <div class="target-banner" id="targetBanner"></div>
+
+      <main id="weekView" class="week-view"><!-- days render here --></main>
+
+      <footer class="credit">
+        Recipes: your own owned library · Macros tuned to your daily target
+      </footer>
+    </div>
+
+    <!-- Shopping list sheet -->
+    <div class="sheet-backdrop" id="shopSheet" hidden>
+      <div class="sheet" role="dialog" aria-modal="true" aria-label="Shopping list">
+        <div class="sheet-grabber"></div>
+        <div class="sheet-header">
+          <h2>Shopping List</h2>
+          <div class="sheet-header-actions">
+            <button id="copyKrogerBtn" class="btn btn-filled">Copy for Kroger</button>
+            <button id="closeShopBtn" class="btn btn-plain">Done</button>
+          </div>
+        </div>
+        <div class="sheet-body" id="shopBody"><!-- aisles render here --></div>
+      </div>
+    </div>
+
+    <!-- Snacks sheet -->
+    <div class="sheet-backdrop" id="snackSheet" hidden>
+      <div class="sheet" role="dialog" aria-modal="true" aria-label="Snacks and mini-meals">
+        <div class="sheet-grabber"></div>
+        <div class="sheet-header">
+          <h2>Snacks &amp; Mini-Meals</h2>
+          <div class="sheet-header-actions">
+            <button id="closeSnackBtn" class="btn btn-plain">Done</button>
+          </div>
+        </div>
+        <div class="sheet-body" id="snackBody"><!-- snacks render here --></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

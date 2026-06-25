@@ -1,0 +1,510 @@
+[
+  {
+    "id": "mex2-beef-barbacoa-bowl",
+    "title": "Stovetop Beef Barbacoa Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "beef sirloin, thinly sliced against the grain"},
+      {"quantity": 1, "unit": "can", "item": "black beans (15 oz), drained and rinsed"},
+      {"quantity": 3, "unit": "whole", "item": "chipotle peppers in adobo, minced"},
+      {"quantity": 1, "unit": "cup", "item": "low-sodium beef broth"},
+      {"quantity": 1, "unit": "tbsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "dried Mexican oregano"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "cup", "item": "instant brown rice, prepared per package"},
+      {"quantity": 0, "unit": "", "item": "salt and fresh lime juice to taste"}
+    ],
+    "instructions": [
+      "Season beef slices with cumin, oregano, and salt.",
+      "Heat a large skillet over medium-high; sear beef in a single layer 2 minutes per side until browned, working in batches if needed.",
+      "Add garlic and chipotle peppers; stir 30 seconds, then pour in broth and scrape up browned bits.",
+      "Simmer uncovered 10 minutes until sauce thickens slightly; use tongs to shred beef into the sauce.",
+      "Stir in black beans and heat through, 2-3 minutes. Adjust salt and finish with lime juice.",
+      "Divide rice between two bowls; top with beef and beans, spooning sauce over."
+    ],
+    "macrosPerServing": {
+      "calories": 875,
+      "protein": 70,
+      "carbs": 60,
+      "fat": 38
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-shrimp-ranchero-skillet",
+    "title": "Shrimp Ranchero Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp (21-25 count), peeled and deveined"},
+      {"quantity": 1, "unit": "can", "item": "fire-roasted diced tomatoes (14.5 oz), undrained"},
+      {"quantity": 1, "unit": "whole", "item": "jalapeño, seeded and diced"},
+      {"quantity": 0.5, "unit": "whole", "item": "white onion, diced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "canned pinto beans, drained and rinsed"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas, warmed"},
+      {"quantity": 0, "unit": "", "item": "salt and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium; add onion and jalapeño and cook 4 minutes until softened.",
+      "Add garlic and cumin; stir 30 seconds until fragrant.",
+      "Pour in fire-roasted tomatoes with their juices; simmer 5 minutes until sauce thickens.",
+      "Add shrimp in a single layer; cook 2 minutes per side until pink and just cooked through.",
+      "Stir in pinto beans and heat 2 minutes. Season with salt and scatter cilantro.",
+      "Serve over warm corn tortillas."
+    ],
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 66,
+      "carbs": 62,
+      "fat": 35
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-turkey-picadillo-bowl",
+    "title": "Turkey Picadillo Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "lean ground turkey (93/7)"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes with green chiles (10 oz), undrained"},
+      {"quantity": 0.5, "unit": "cup", "item": "frozen peas"},
+      {"quantity": 0.5, "unit": "whole", "item": "white onion, finely diced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "cup", "item": "instant white rice, prepared per package"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high; cook onion 3 minutes until translucent.",
+      "Add ground turkey and break apart with a spoon; cook 6-7 minutes until no pink remains.",
+      "Stir in garlic, cumin, and smoked paprika; cook 1 minute until fragrant.",
+      "Add diced tomatoes with juices and frozen peas; simmer 8 minutes until sauce reduces and peas are tender.",
+      "Season with salt and pepper.",
+      "Serve picadillo over rice."
+    ],
+    "macrosPerServing": {
+      "calories": 870,
+      "protein": 72,
+      "carbs": 58,
+      "fat": 36
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-chicken-pozole-lite",
+    "title": "Chicken Pozole-Lite",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "boneless skinless chicken breast, cubed"},
+      {"quantity": 1, "unit": "can", "item": "hominy (15 oz), drained and rinsed"},
+      {"quantity": 2, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 1, "unit": "can", "item": "fire-roasted diced tomatoes (14.5 oz), undrained"},
+      {"quantity": 2, "unit": "tbsp", "item": "ancho chile powder"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.5, "unit": "whole", "item": "white onion, diced"},
+      {"quantity": 0, "unit": "", "item": "shredded cabbage, radish slices, and lime to serve"}
+    ],
+    "instructions": [
+      "In a large pot over medium heat, cook onion and garlic with a splash of broth 4 minutes until softened.",
+      "Add chile powder and cumin; stir 30 seconds.",
+      "Add remaining broth, diced tomatoes, and chicken cubes; bring to a boil.",
+      "Reduce heat and simmer 18 minutes until chicken is cooked through.",
+      "Stir in hominy and simmer 8 more minutes to meld flavors. Season with salt.",
+      "Ladle into bowls and top with shredded cabbage, sliced radishes, and a squeeze of lime."
+    ],
+    "macrosPerServing": {
+      "calories": 865,
+      "protein": 70,
+      "carbs": 60,
+      "fat": 35
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-chicken-enchiladas-rojas",
+    "title": "Chicken Enchiladas Rojas",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "rotisserie chicken breast, shredded"},
+      {"quantity": 1, "unit": "can", "item": "red enchilada sauce (10 oz)"},
+      {"quantity": 6, "unit": "whole", "item": "corn tortillas (6-inch)"},
+      {"quantity": 1, "unit": "cup", "item": "canned black beans, drained and rinsed"},
+      {"quantity": 3, "unit": "oz", "item": "reduced-fat shredded Mexican cheese blend"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 0, "unit": "", "item": "non-stick cooking spray"},
+      {"quantity": 0, "unit": "", "item": "fresh cilantro and lime wedges to serve"}
+    ],
+    "instructions": [
+      "Preheat oven to 375°F. Lightly coat a 9x13-inch baking dish with cooking spray.",
+      "Mix shredded chicken with black beans, cumin, and 3 tablespoons of enchilada sauce.",
+      "Warm tortillas 30 seconds per side in a dry skillet so they roll without cracking.",
+      "Fill each tortilla with the chicken mixture, roll tightly, and place seam-side down in the dish.",
+      "Pour remaining enchilada sauce over rolls and top with shredded cheese.",
+      "Bake uncovered 22-25 minutes until sauce bubbles and cheese is melted. Garnish with cilantro and lime."
+    ],
+    "macrosPerServing": {
+      "calories": 890,
+      "protein": 74,
+      "carbs": 62,
+      "fat": 36
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-fish-veracruz",
+    "title": "Fish Veracruz",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "tilapia or cod fillets"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz), drained"},
+      {"quantity": 0.25, "unit": "cup", "item": "green olives, sliced"},
+      {"quantity": 2, "unit": "tbsp", "item": "capers, rinsed"},
+      {"quantity": 1, "unit": "whole", "item": "jalapeño, thinly sliced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 0, "unit": "", "item": "salt, black pepper, and fresh parsley to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F.",
+      "Mix tomatoes, olives, capers, jalapeño, garlic, and olive oil in a bowl; season with salt and pepper.",
+      "Place fish fillets in a single layer in a baking dish; spoon tomato-olive mixture over each fillet.",
+      "Bake 18-22 minutes until fish flakes easily with a fork.",
+      "Serve fish and sauce over rice, garnished with parsley."
+    ],
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 66,
+      "carbs": 58,
+      "fat": 37
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-turkey-mole-lite-bake",
+    "title": "Turkey Mole-Lite Bake",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "turkey breast cutlets"},
+      {"quantity": 3, "unit": "tbsp", "item": "unsweetened cocoa powder"},
+      {"quantity": 2, "unit": "tbsp", "item": "ancho chile powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "natural peanut butter"},
+      {"quantity": 1, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 0, "unit": "", "item": "salt and toasted sesame seeds to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 375°F.",
+      "Whisk together cocoa powder, chile powder, peanut butter, cumin, garlic, and chicken broth until smooth to form a thin mole sauce; season with salt.",
+      "Place turkey cutlets in a baking dish and pour mole sauce over them.",
+      "Bake 25-30 minutes until turkey registers 165°F and sauce has thickened.",
+      "Slice turkey and serve over brown rice, spooning mole sauce over the top. Sprinkle with sesame seeds."
+    ],
+    "macrosPerServing": {
+      "calories": 875,
+      "protein": 71,
+      "carbs": 60,
+      "fat": 37
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-af-steak-ranchero-bowl",
+    "title": "Air Fryer Steak Ranchero Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "flank steak"},
+      {"quantity": 1, "unit": "tbsp", "item": "ancho chile powder"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "can", "item": "fire-roasted diced tomatoes (14.5 oz), undrained"},
+      {"quantity": 0.5, "unit": "whole", "item": "white onion, diced"},
+      {"quantity": 1, "unit": "whole", "item": "jalapeño, diced"},
+      {"quantity": 1, "unit": "cup", "item": "canned pinto beans, drained and rinsed"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 0, "unit": "", "item": "salt and lime to taste"}
+    ],
+    "instructions": [
+      "Rub flank steak all over with chile powder, garlic powder, cumin, and salt.",
+      "Preheat air fryer to 400°F; cook steak 8 minutes, flip, and cook 5-6 more minutes for medium-rare. Adjust time for desired doneness.",
+      "While steak rests, combine diced tomatoes, onion, and jalapeño in a small saucepan over medium heat; simmer 8 minutes to make ranchero salsa.",
+      "Stir in pinto beans and heat through, 2 minutes.",
+      "Slice steak thinly against the grain; divide over rice and beans. Spoon ranchero salsa over top and squeeze lime."
+    ],
+    "macrosPerServing": {
+      "calories": 880,
+      "protein": 73,
+      "carbs": 58,
+      "fat": 39
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-af-shrimp-tacos-rojo",
+    "title": "Air Fryer Shrimp Tacos Rojo",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 20,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp (21-25 count), peeled and deveined"},
+      {"quantity": 2, "unit": "tbsp", "item": "ancho chile powder"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 6, "unit": "whole", "item": "corn tortillas (6-inch)"},
+      {"quantity": 1, "unit": "cup", "item": "shredded red cabbage"},
+      {"quantity": 0.5, "unit": "cup", "item": "jarred salsa roja"},
+      {"quantity": 0, "unit": "", "item": "lime juice and salt to taste"}
+    ],
+    "instructions": [
+      "Toss shrimp with olive oil, chile powder, garlic powder, smoked paprika, and salt.",
+      "Preheat air fryer to 390°F; cook shrimp in a single layer 6-7 minutes, shaking basket halfway, until curled and lightly charred at edges.",
+      "Warm tortillas in air fryer 1 minute.",
+      "Assemble tacos: fill each tortilla with shrimp, shredded cabbage, and a spoonful of salsa roja. Finish with lime."
+    ],
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 66,
+      "carbs": 62,
+      "fat": 35
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-af-pork-pastor-bowl",
+    "title": "Air Fryer Pork Al Pastor Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "pork tenderloin, sliced into 1/2-inch rounds"},
+      {"quantity": 3, "unit": "tbsp", "item": "achiote paste (recado rojo)"},
+      {"quantity": 2, "unit": "tbsp", "item": "pineapple juice"},
+      {"quantity": 1, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 1, "unit": "cup", "item": "canned black beans, drained and rinsed"},
+      {"quantity": 0, "unit": "", "item": "fresh pineapple chunks and cilantro to serve"}
+    ],
+    "instructions": [
+      "Whisk achiote paste, pineapple juice, vinegar, cumin, and garlic into a marinade; coat pork rounds and let sit 15 minutes.",
+      "Preheat air fryer to 400°F; arrange pork in a single layer.",
+      "Air fry 8 minutes, flip, and cook 5-6 more minutes until caramelized and internal temperature reaches 145°F.",
+      "Warm black beans in a small saucepan.",
+      "Serve pork over rice and beans; top with fresh pineapple and cilantro."
+    ],
+    "macrosPerServing": {
+      "calories": 885,
+      "protein": 72,
+      "carbs": 62,
+      "fat": 37
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-af-chicken-adobo-bowl",
+    "title": "Air Fryer Chicken Adobo Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 3, "unit": "tbsp", "item": "chipotle peppers in adobo sauce, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 1, "unit": "tbsp", "item": "low-sodium soy sauce"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 1, "unit": "cup", "item": "canned pinto beans, drained and rinsed"},
+      {"quantity": 0, "unit": "", "item": "sliced scallions and lime to serve"}
+    ],
+    "instructions": [
+      "Combine chipotle peppers, vinegar, soy sauce, garlic, and oregano; coat chicken thighs in marinade for at least 10 minutes.",
+      "Preheat air fryer to 380°F; cook chicken thighs 14-16 minutes, flipping halfway, until internal temperature reaches 165°F.",
+      "Rest chicken 5 minutes, then slice.",
+      "Warm pinto beans in a small saucepan.",
+      "Divide rice and beans between bowls; top with sliced chicken and drizzle with any resting juices. Garnish with scallions and lime."
+    ],
+    "macrosPerServing": {
+      "calories": 875,
+      "protein": 70,
+      "carbs": 60,
+      "fat": 38
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-smoked-pork-tenderloin-adobo",
+    "title": "Smoked Pork Tenderloin Adobo Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "pork tenderloin"},
+      {"quantity": 3, "unit": "tbsp", "item": "adobo seasoning blend"},
+      {"quantity": 1, "unit": "tbsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "canned black beans, drained and rinsed"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 0, "unit": "", "item": "pico de gallo and lime to serve"}
+    ],
+    "instructions": [
+      "Rub pork tenderloin all over with olive oil, adobo seasoning, and smoked paprika.",
+      "Preheat smoker to 275°F using apple or cherry wood; smoke tenderloin 30-35 minutes until internal temperature reaches 145°F.",
+      "Rest pork 5 minutes, then slice into medallions.",
+      "Warm black beans in a small saucepan.",
+      "Serve pork over rice and beans; top with pico de gallo, avocado slices, and a squeeze of lime."
+    ],
+    "macrosPerServing": {
+      "calories": 870,
+      "protein": 74,
+      "carbs": 54,
+      "fat": 40
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-smoked-shrimp-ranchero",
+    "title": "Smoked Shrimp Ranchero Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 30,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "jumbo shrimp (16-20 count), peeled and deveined"},
+      {"quantity": 2, "unit": "tbsp", "item": "ancho chile powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0.5, "unit": "cup", "item": "jarred salsa roja"},
+      {"quantity": 1, "unit": "cup", "item": "canned pinto beans, drained and rinsed"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas, warmed"},
+      {"quantity": 0, "unit": "", "item": "lime wedges, cilantro, and salt to taste"}
+    ],
+    "instructions": [
+      "Toss shrimp with olive oil, chile powder, garlic powder, and salt; thread onto metal skewers.",
+      "Preheat smoker to 250°F using mesquite or hickory chips.",
+      "Smoke shrimp skewers 15-18 minutes until pink and opaque with a light smoke ring.",
+      "Warm salsa roja and pinto beans together in a small saucepan.",
+      "Serve skewers over warm tortillas with pinto beans and salsa roja. Finish with cilantro and lime."
+    ],
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 68,
+      "carbs": 58,
+      "fat": 36
+    },
+    "disliked": false
+  },
+  {
+    "id": "mex2-smoked-flank-steak-bowl",
+    "title": "Smoked Flank Steak Ranchero Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "flank steak"},
+      {"quantity": 2, "unit": "tbsp", "item": "ancho chile powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "onion powder"},
+      {"quantity": 1, "unit": "can", "item": "fire-roasted diced tomatoes (14.5 oz), undrained"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 1, "unit": "cup", "item": "canned black beans, drained and rinsed"},
+      {"quantity": 0, "unit": "", "item": "salt, lime, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Combine chile powder, smoked paprika, garlic powder, onion powder, and salt; rub all over flank steak.",
+      "Preheat smoker to 275°F using oak or pecan wood; smoke steak 20-25 minutes until internal temperature reaches 130-135°F for medium-rare.",
+      "While steak smokes, simmer fire-roasted tomatoes in a small saucepan over medium heat 8 minutes to make a simple ranchero sauce.",
+      "Rest steak 5 minutes, then slice thinly against the grain.",
+      "Divide rice and black beans between bowls; top with sliced steak and ranchero sauce. Finish with lime and cilantro."
+    ],
+    "macrosPerServing": {
+      "calories": 885,
+      "protein": 74,
+      "carbs": 56,
+      "fat": 40
+    },
+    "disliked": false
+  }
+]
