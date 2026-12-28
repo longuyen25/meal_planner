@@ -1,0 +1,464 @@
+[
+  {
+    "id": "med3-avgolemono-soup",
+    "title": "Avgolemono Lemon Chicken Soup",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "chicken breast, boneless skinless, diced into 1-inch pieces"},
+      {"quantity": 4, "unit": "cup", "item": "chicken broth"},
+      {"quantity": 0.5, "unit": "cup", "item": "long-grain white rice, dry"},
+      {"quantity": 3, "unit": "whole", "item": "eggs"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and white pepper"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large pot over medium-high heat; season chicken with salt and pepper and cook 5-6 min, stirring, until cooked through. Add garlic and cook 30 seconds.",
+      "Pour in chicken broth and bring to a boil. Add rice, reduce heat to medium-low, cover, and simmer 14 min until rice is tender.",
+      "In a bowl whisk eggs with juice of both lemons. Ladle 1 cup of hot broth slowly into the egg mixture while whisking constantly to temper.",
+      "Stir the tempered egg mixture back into the pot; heat gently 2 min without boiling. Season with salt and white pepper and serve immediately."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 69, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "med3-beef-pepper-skillet",
+    "title": "Greek Ground Beef and Pepper Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.25, "unit": "lb", "item": "ground beef, 90% lean"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers, mixed colors, sliced"},
+      {"quantity": 1, "unit": "whole", "item": "red onion, diced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.33, "unit": "cup", "item": "kalamata olives, pitted and halved"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes, 14.5 oz, drained"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high heat; saute onion and bell peppers 5 min until softened. Add garlic and cook 30 seconds.",
+      "Add ground beef, breaking it up with a spoon; cook 7-8 min until no longer pink. Drain excess fat if needed.",
+      "Stir in drained tomatoes, olives, and oregano; simmer 5-6 min until sauce thickens. Squeeze lemon juice over everything and season with salt and pepper.",
+      "Remove from heat, top with crumbled feta, and serve with warm pita or over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 62, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "med3-shrimp-white-bean-skillet",
+    "title": "Shrimp and White Bean Mediterranean Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "can", "item": "cannellini beans, 15 oz, drained and rinsed"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes, 14.5 oz"},
+      {"quantity": 4, "unit": "cup", "item": "baby spinach, packed"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium heat; saute garlic 1 min until fragrant. Add diced tomatoes and oregano; simmer 5 min until sauce slightly thickens.",
+      "Add cannellini beans and stir to combine; cook 3 min. Season shrimp with salt and pepper, nestle into the pan, and cook 3-4 min until pink and opaque.",
+      "Stir in spinach and cook 1 min until wilted. Squeeze lemon juice over everything, taste and adjust seasoning, and serve immediately."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 70, "carbs": 65, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "med3-lemon-caper-chicken",
+    "title": "Lemon Caper Chicken with Wilted Spinach",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "chicken breast, boneless skinless, pounded to even thickness"},
+      {"quantity": 2, "unit": "tbsp", "item": "capers, drained"},
+      {"quantity": 4, "unit": "cup", "item": "baby spinach, packed"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 0.5, "unit": "cup", "item": "chicken broth"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"}
+    ],
+    "instructions": [
+      "Season chicken with oregano, salt, and pepper. Heat 2 tbsp olive oil in a large skillet over medium-high heat; cook chicken 4-5 min per side until golden and cooked through. Transfer to a plate.",
+      "Add remaining 1 tbsp olive oil and garlic to the skillet; cook 30 seconds. Add capers, chicken broth, and juice of both lemons; bring to a simmer, scraping up browned bits. Cook 3 min until slightly reduced.",
+      "Add spinach to the pan and stir until wilted, about 1-2 min. Return chicken to the pan and spoon sauce over it.",
+      "Serve topped with crumbled feta and an extra squeeze of lemon."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 70, "carbs": 62, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "med3-pork-pepper-skillet",
+    "title": "Greek Pork and Roasted Pepper Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "pork tenderloin, sliced into half-inch medallions"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers, sliced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked brown rice"}
+    ],
+    "instructions": [
+      "Season pork medallions with oregano, salt, and pepper. Heat 1 tbsp olive oil in a large skillet over medium-high heat; sear pork 2-3 min per side until golden and cooked through. Transfer to a plate.",
+      "Add remaining 1 tbsp olive oil to skillet; saute bell peppers 5 min until tender. Add garlic and cook 30 seconds. Deglaze with juice of both lemons, scraping up any browned bits.",
+      "Return pork to the skillet; toss to coat in the pan juices and cook 1 min to rewarm. Serve over brown rice and top with crumbled feta."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "med3-baked-branzino",
+    "title": "Baked Branzino with Greek Herb Crust",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "branzino (European sea bass) fillets"},
+      {"quantity": 1, "unit": "cup", "item": "cherry tomatoes, halved"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "tsp", "item": "dried dill"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked couscous"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Mix garlic, oregano, dill, zest of 1 lemon, and 2 tbsp olive oil into a herb paste. Score each branzino fillet twice and rub all over with the paste; season with salt and pepper.",
+      "Toss cherry tomatoes with remaining 1 tbsp olive oil and a pinch of salt; spread on a parchment-lined sheet pan. Nestle branzino fillets on top and squeeze juice of 1 lemon over everything.",
+      "Bake 15-18 min until fish flakes easily at the thickest point. Serve over couscous topped with crumbled feta and wedges from the second lemon."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 66, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "med3-sheet-pan-chicken",
+    "title": "Greek Sheet Pan Chicken Thighs with Roasted Vegetables",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 2, "unit": "whole", "item": "zucchini, cut into half-moons"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, sliced"},
+      {"quantity": 1, "unit": "cup", "item": "cherry tomatoes"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 3, "unit": "oz", "item": "feta cheese, crumbled"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Whisk together olive oil, garlic, oregano, zest and juice of 1 lemon, salt, and pepper. Toss chicken thighs in half the marinade; let sit 10 min.",
+      "Arrange zucchini, bell pepper, and cherry tomatoes on a large sheet pan; drizzle with remaining marinade and toss to coat. Nestle marinated chicken among the vegetables.",
+      "Roast 28-32 min until chicken is golden and registers 165F and vegetables are tender with lightly charred edges.",
+      "Squeeze remaining lemon over everything, scatter feta on top, and serve directly from the pan."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 65, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "med3-baked-stuffed-peppers",
+    "title": "Baked Turkey-Stuffed Bell Peppers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "ground turkey, 93% lean"},
+      {"quantity": 4, "unit": "whole", "item": "large bell peppers, halved lengthwise and seeded"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes, 14.5 oz, drained"},
+      {"quantity": 0.5, "unit": "cup", "item": "dry orzo, cooked per package directions"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 3, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Cook orzo per package directions; drain. Heat olive oil in a skillet over medium-high heat; add garlic and cook 30 seconds, then add ground turkey and cook 6-7 min until cooked through, breaking it up as it cooks.",
+      "Stir in drained tomatoes, cooked orzo, oregano, and juice of the lemon; season with salt and pepper. Cook 2 min to meld flavors.",
+      "Arrange pepper halves cut-side up in a baking dish; fill each with the turkey mixture, mounding it slightly. Cover tightly with foil and bake 25 min.",
+      "Uncover, top with crumbled feta, and bake 5 more min until feta is warmed and peppers are tender. Serve immediately."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 64, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "med3-baked-cod-olives",
+    "title": "Greek Baked Cod with Olives and Cherry Tomatoes",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "cod fillets"},
+      {"quantity": 1.5, "unit": "cup", "item": "cherry tomatoes, halved"},
+      {"quantity": 0.33, "unit": "cup", "item": "kalamata olives, pitted and halved"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked quinoa"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Toss cherry tomatoes, olives, and garlic with 2 tbsp olive oil, oregano, salt, and pepper; spread in a baking dish.",
+      "Nestle cod fillets over the tomato-olive mixture; drizzle with remaining 1 tbsp olive oil and juice of 1 lemon. Season fish with salt and pepper.",
+      "Bake 18-20 min until cod flakes easily with a fork and tomatoes have burst and released their juices.",
+      "Serve over quinoa with pan juices spooned over top and wedges from the second lemon alongside."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 66, "carbs": 66, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "med3-af-beef-kofta",
+    "title": "Air Fryer Greek Beef Kofta Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.25, "unit": "lb", "item": "ground beef, 90% lean"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.5, "unit": "whole", "item": "red onion, finely grated"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, diced"},
+      {"quantity": 1, "unit": "cup", "item": "tzatziki"},
+      {"quantity": 1, "unit": "whole", "item": "lemon"}
+    ],
+    "instructions": [
+      "Combine ground beef, garlic, grated onion, oregano, 1 tsp salt, and 0.5 tsp black pepper; mix well and shape into 8 oblong kofta logs.",
+      "Preheat air fryer to 400F. Air fry kofta in a single layer 12-14 min, turning once halfway, until browned outside and cooked through.",
+      "Build bowls with warm brown rice, kofta, and diced cucumber. Squeeze lemon juice over everything and serve with a generous spoonful of tzatziki."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 74, "carbs": 60, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "med3-af-salmon-chickpea",
+    "title": "Air Fryer Salmon with Greek Chickpea Salad",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "salmon fillets, skin-on"},
+      {"quantity": 1, "unit": "can", "item": "chickpeas, 15 oz, drained and rinsed"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, diced"},
+      {"quantity": 1, "unit": "cup", "item": "cherry tomatoes, halved"},
+      {"quantity": 2, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"}
+    ],
+    "instructions": [
+      "Rub salmon with 1 tbsp olive oil, 1 tsp oregano, zest of 1 lemon, salt, and pepper. Air fry skin-side down at 400F for 10-12 min until salmon flakes at the thickest point.",
+      "While salmon cooks, combine chickpeas, cucumber, cherry tomatoes, and feta in a bowl. Whisk remaining 2 tbsp olive oil with juice of both lemons and remaining 0.5 tsp oregano; pour over chickpea mixture and toss.",
+      "Serve salmon over the Greek chickpea salad."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 58, "fat": 42},
+    "disliked": false
+  },
+  {
+    "id": "med3-af-halloumi-chicken",
+    "title": "Air Fryer Halloumi and Chicken Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "chicken breast, cut into 1-inch cubes"},
+      {"quantity": 8, "unit": "oz", "item": "halloumi cheese, cut into 1-inch cubes"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, cut into 1-inch pieces"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 0.5, "unit": "cup", "item": "tzatziki"}
+    ],
+    "instructions": [
+      "Toss chicken cubes, halloumi, and bell pepper with olive oil, garlic, oregano, juice of 1 lemon, salt, and pepper. Thread alternately onto skewers.",
+      "Air fry at 400F for 14-16 min, turning once halfway, until chicken is cooked through and halloumi is golden and lightly crispy on the outside.",
+      "Serve skewers over a simple salad or with warm pita; squeeze remaining lemon over top and serve tzatziki alongside."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 58, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "med3-af-cod-tzatziki",
+    "title": "Air Fryer Greek Cod with Tzatziki and Quinoa",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "cod fillets"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked quinoa"},
+      {"quantity": 0.75, "unit": "cup", "item": "tzatziki"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, thinly sliced"}
+    ],
+    "instructions": [
+      "Pat cod fillets dry and brush all over with olive oil; rub with garlic, oregano, zest of 1 lemon, salt, and pepper.",
+      "Air fry at 400F for 10-13 min until cod is opaque, flakes easily, and edges are lightly golden.",
+      "Warm quinoa and divide between plates. Place cod on top, arrange cucumber slices alongside, spoon tzatziki generously over the fish, and finish with a squeeze of the second lemon."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 68, "carbs": 66, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "med3-smoked-shrimp-couscous",
+    "title": "Quick-Smoked Shrimp with Feta Couscous",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "jumbo shrimp, peeled and deveined"},
+      {"quantity": 1.5, "unit": "cup", "item": "couscous, dry"},
+      {"quantity": 3, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, diced"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275F using applewood or fruitwood chips. Toss shrimp with 2 tbsp olive oil, garlic, oregano, juice of 1 lemon, salt, and pepper; thread onto metal skewers.",
+      "Smoke shrimp on the grates 15-18 min until pink, opaque, and lightly smoky; do not overcook.",
+      "While shrimp smoke, pour 1.5 cups boiling water over couscous in a heat-proof bowl; cover and let steam 5 min, then fluff with a fork. Toss couscous with remaining 1 tbsp olive oil, feta, cucumber, and juice of the second lemon.",
+      "Slide shrimp from skewers and serve over feta couscous."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 66, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "med3-smoked-beef-kafta",
+    "title": "Smoked Beef Kafta Kebabs with Tzatziki Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.25, "unit": "lb", "item": "ground beef, 90% lean"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.5, "unit": "whole", "item": "red onion, finely grated"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1.5, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 1, "unit": "cup", "item": "tzatziki"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 0, "unit": "tsp", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Combine ground beef, garlic, grated onion, oregano, 1 tsp salt, and 0.5 tsp pepper; mix well and form into 8 flat oblong kebabs around soaked wooden or metal skewers.",
+      "Preheat smoker to 300F using oak or hickory chips. Smoke kebabs 20-25 min until cooked through with a light smoke ring on the outside.",
+      "Warm brown rice and divide between plates. Slide kebabs off skewers and arrange over rice; spoon tzatziki generously over the top and finish with a squeeze of fresh lemon from both lemons."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 74, "carbs": 60, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "med3-smoked-chicken-chickpea",
+    "title": "Smoked Chicken Thighs with Roasted Chickpea Salad",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mediterranean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 1, "unit": "can", "item": "chickpeas, 15 oz, drained and rinsed"},
+      {"quantity": 3, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "whole", "item": "lemons"},
+      {"quantity": 3, "unit": "oz", "item": "feta cheese, crumbled"},
+      {"quantity": 1, "unit": "whole", "item": "cucumber, diced"}
+    ],
+    "instructions": [
+      "Preheat smoker to 300F with cherrywood chips. Rub chicken thighs with 2 tbsp olive oil, garlic, oregano, zest of 1 lemon, salt, and pepper. Toss chickpeas with remaining 1 tbsp olive oil and season; spread on a small sheet pan.",
+      "Smoke chicken thighs 30-35 min until internal temperature reaches 165F; add the chickpea pan to the smoker for the final 20 min until chickpeas are lightly smoky and slightly crisped.",
+      "Rest chicken 5 min then slice or tear into pieces. Toss smoky chickpeas with cucumber, feta, and juice of both lemons.",
+      "Serve chicken over the chickpea salad."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 62, "fat": 36},
+    "disliked": false
+  }
+]

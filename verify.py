@@ -46,9 +46,9 @@ week = state.get("savedWeek")
 if not week:
     print("\nNo savedWeek in state.json — run `python app.py` first to generate one.")
 else:
-    print("\nGenerated week:")
-    used = []
-    for day in week:
+    print("\nGenerated week (♻ = leftovers from prior dinner):")
+    cooks = []  # distinct cooks = every dinner + every fresh lunch
+    for di, day in enumerate(week):
         is_weekend = day["dayType"] == "weekend"
         line_meals = []
         cal = prot = 0
@@ -58,25 +58,34 @@ else:
             if not r:
                 problems.append(f"{day['name']} {slot}: missing recipe {rid}")
                 continue
-            used.append(rid)
+            leftover = slot == "lunch" and day.get("lunchKind") == "leftover"
+            if leftover:
+                # a leftover lunch must equal the previous day's dinner
+                src = week[day.get("lunchFrom")] if day.get("lunchFrom") is not None else None
+                if not src or rid != src["meals"].get("dinner"):
+                    problems.append(f"{day['name']} lunch: leftover doesn't match prior dinner")
+            else:
+                cooks.append(rid)  # a real distinct cook
             if rid in state.get("dislikes", []):
                 problems.append(f"{day['name']} {slot}: disliked recipe scheduled")
-            # long smoke on a weeknight?
             if not is_weekend and r["dayType"] == "weekend":
                 problems.append(f"{day['name']} ({slot}): long/weekend recipe '{r['title']}' on a weeknight")
             m = r["macrosPerServing"]
             cal += m["calories"]; prot += m["protein"]
             eq = r["equipment"][0]
             tag = " [quick-smoke]" if eq == "smoker" and not is_weekend else ""
-            line_meals.append(f"{slot}={r['title']} ({eq}){tag}")
+            mark = "♻ " if leftover else ""
+            line_meals.append(f"{mark}{slot}={r['title']} ({eq}){tag}")
         cflag = "OK" if 1700 <= cal <= 1800 else ("LOW" if cal < 1700 else "HIGH")
         pflag = "OK" if 130 <= prot <= 150 else ("LOW" if prot < 130 else "HIGH")
         print(f"  {day['name'][:3]} {'WKND' if is_weekend else 'week'}: {cal} cal[{cflag}] {prot}g prot[{pflag}]")
         for lm in line_meals:
             print(f"        {lm}")
-    dupes = [x for x in set(used) if used.count(x) > 1]
+    dupes = [x for x in set(cooks) if cooks.count(x) > 1]
     if dupes:
-        problems.append(f"repeated recipes in week: {dupes}")
+        problems.append(f"a distinct cook was repeated: {dupes}")
+    print(f"\n  Distinct dishes to cook this week: {len(set(cooks))}  "
+          f"({sum(1 for d in week if d.get('lunchKind') == 'leftover')} lunches are leftovers)")
 
 print()
 if problems:

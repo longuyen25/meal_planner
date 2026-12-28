@@ -1,0 +1,436 @@
+[
+  {
+    "id": "asia2-cashew-chicken",
+    "title": "Cashew Chicken Stir-Fry",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "boneless skinless chicken breast, diced"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 0.5, "unit": "cup", "item": "unsalted roasted cashews"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, diced"},
+      {"quantity": 2, "unit": "cup", "item": "snap peas, trimmed"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "oyster sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Whisk soy sauce, oyster sauce, and sesame oil into a stir-fry sauce. Toss chicken with 1 tbsp of the sauce and set aside.",
+      "Heat 1 tbsp avocado oil in a wok over high heat. Stir-fry chicken in batches 5-6 minutes until golden and cooked through; remove and set aside.",
+      "Add remaining oil, garlic, bell pepper, and snap peas to wok; stir-fry 3-4 minutes until vegetables are tender-crisp.",
+      "Return chicken to wok; pour remaining sauce over and add cashews. Toss 1 minute until everything is glossy and coated. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-mongolian-beef",
+    "title": "Mongolian Beef with Scallions",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "flank steak, thinly sliced against the grain"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, cut into 2-inch pieces"},
+      {"quantity": 1, "unit": "tbsp", "item": "cornstarch"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 2, "unit": "tbsp", "item": "brown sugar"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Toss beef slices with cornstarch until evenly coated. Whisk soy sauce, brown sugar, ginger, and sesame oil into a Mongolian sauce.",
+      "Heat 1 tbsp oil in a wok over high heat until smoking. Sear beef in a single layer 1-2 minutes per side until browned at the edges; remove and set aside.",
+      "Add remaining oil, garlic, and scallion whites to wok; stir-fry 1 minute until fragrant.",
+      "Return beef; pour sauce over and toss 1-2 minutes until sauce thickens and coats beef. Finish with scallion greens. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-black-pepper-beef",
+    "title": "Black Pepper Beef & Asparagus",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "sirloin steak, thinly sliced"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 12, "unit": "oz", "item": "asparagus, cut into 2-inch pieces"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, sliced"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "oyster sauce"},
+      {"quantity": 2, "unit": "tsp", "item": "coarsely ground black pepper"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Toss beef with 1 tbsp soy sauce and 1 tsp black pepper; rest 5 minutes. Whisk remaining soy sauce, oyster sauce, sesame oil, and remaining pepper into a sauce.",
+      "Heat 1 tbsp oil in a wok over high heat. Sear beef slices 2-3 minutes until browned; remove.",
+      "Add remaining oil, onion, and garlic; stir-fry 2 minutes until softened. Add asparagus and 2 tbsp water; stir-fry 3 minutes until tender-crisp.",
+      "Return beef; pour sauce over and toss 1 minute until everything is coated and glossy. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 63, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "asia2-garlic-shrimp-snow-peas",
+    "title": "Garlic Shrimp & Snow Peas Stir-Fry",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 20,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 2, "unit": "cup", "item": "snow peas, trimmed"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, sliced"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "rice vinegar"},
+      {"quantity": 1, "unit": "tsp", "item": "chili garlic sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 5, "unit": "clove", "item": "garlic, minced"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Whisk soy sauce, rice vinegar, chili garlic sauce, and sesame oil into a stir-fry sauce.",
+      "Heat 1 tbsp oil in a wok over high heat. Stir-fry shrimp with half the garlic 3-4 minutes until pink and curled; remove.",
+      "Add remaining oil, remaining garlic, bell pepper, and snow peas to wok; stir-fry 3 minutes until vegetables are bright and crisp.",
+      "Return shrimp; pour sauce over and toss 1 minute until everything is coated. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "asia2-miso-salmon",
+    "title": "Miso-Glazed Salmon with Edamame Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "salmon fillets, skin-on"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 1.5, "unit": "cup", "item": "shelled edamame, thawed"},
+      {"quantity": 2, "unit": "tbsp", "item": "white miso paste"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tbsp", "item": "rice vinegar"},
+      {"quantity": 1, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 2, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Cook brown rice per package instructions; stir in edamame during the last 5 minutes to warm through.",
+      "Whisk miso, honey, rice vinegar, and soy sauce into a glaze. Pat salmon dry and coat the flesh side generously with glaze.",
+      "Heat an oven-safe skillet over medium-high; add avocado oil. Sear salmon skin-side up 2 minutes, then flip skin-side down.",
+      "Transfer skillet to oven and roast 10-12 minutes until salmon flakes easily at the thickest part. Drizzle with sesame oil; serve over edamame rice topped with scallions."
+    ],
+    "macrosPerServing": {"calories": 890, "protein": 73, "carbs": 68, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-lemongrass-chicken",
+    "title": "Lemongrass Baked Chicken Thighs with Green Beans",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 12, "unit": "oz", "item": "green beans, trimmed"},
+      {"quantity": 2, "unit": "tbsp", "item": "lemongrass paste"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "fish sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Cook rice per package instructions. Whisk lemongrass paste, soy sauce, fish sauce, honey, garlic, and ginger into a marinade; coat chicken thighs and rest 10 minutes.",
+      "Arrange chicken in a baking dish; pour any remaining marinade over. Bake 20 minutes.",
+      "Toss green beans with avocado oil and a pinch of salt; scatter around chicken. Return to oven 10-12 more minutes until chicken reaches 165F and green beans are blistered.",
+      "Rest chicken 5 minutes. Serve over rice with green beans alongside."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-char-siu-pork",
+    "title": "Char Siu Pork Tenderloin with Roasted Bok Choy",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "pork tenderloin"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 2, "unit": "whole", "item": "baby bok choy, halved lengthwise"},
+      {"quantity": 3, "unit": "tbsp", "item": "hoisin sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tsp", "item": "five-spice powder"},
+      {"quantity": 1, "unit": "tsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Cook rice per package instructions. Whisk hoisin, soy sauce, honey, five-spice, sesame oil, and garlic into a char siu glaze; coat pork and marinate 10 minutes.",
+      "Place pork on a rack over a foil-lined baking sheet; roast 20 minutes, brushing with glaze halfway through.",
+      "Toss bok choy halves with avocado oil; arrange cut-side up around the pork for the last 10 minutes until caramelized and leaves are crispy at the edges.",
+      "Rest pork 5 minutes before slicing. Brush with remaining glaze and serve over rice alongside bok choy."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-af-orange-chicken",
+    "title": "Air Fryer Orange Chicken-Lite with Broccoli",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken breast, cut into 1-inch pieces"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 2, "unit": "cup", "item": "broccoli florets"},
+      {"quantity": 2, "unit": "tbsp", "item": "cornstarch"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 2, "unit": "tbsp", "item": "fresh orange juice"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tbsp", "item": "rice vinegar"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Toss chicken pieces with cornstarch and 1 tbsp soy sauce. Whisk remaining soy sauce, orange juice, honey, rice vinegar, and garlic into an orange sauce.",
+      "Preheat air fryer to 400F. Spray basket with nonstick spray; arrange chicken in a single layer. Air fry 12 minutes, shaking halfway, until golden and cooked through.",
+      "Toss broccoli with avocado oil; air fry 8 minutes until tips are charred and florets are tender-crisp.",
+      "Warm orange sauce in a small saucepan over medium heat 2 minutes until slightly thickened. Toss chicken and broccoli in sauce; serve over rice."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-af-sweet-sour-pork",
+    "title": "Air Fryer Sweet & Sour Pork with Bell Peppers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "pork tenderloin, cut into 1-inch cubes"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, diced"},
+      {"quantity": 1, "unit": "whole", "item": "green bell pepper, diced"},
+      {"quantity": 2, "unit": "tbsp", "item": "cornstarch"},
+      {"quantity": 3, "unit": "tbsp", "item": "rice vinegar"},
+      {"quantity": 2, "unit": "tbsp", "item": "honey"},
+      {"quantity": 2, "unit": "tbsp", "item": "ketchup"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Toss pork cubes with cornstarch and 1 tbsp soy sauce. Whisk remaining soy sauce, rice vinegar, honey, and ketchup into a sweet-and-sour sauce.",
+      "Preheat air fryer to 400F. Arrange pork in basket; air fry 12 minutes, shaking halfway, until lightly caramelized and cooked through.",
+      "Toss peppers with avocado oil; air fry 6-8 minutes until blistered and tender.",
+      "Warm sweet-and-sour sauce in a skillet over medium heat 1 minute. Add pork and peppers; toss to coat. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 63, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "asia2-af-honey-garlic-shrimp",
+    "title": "Air Fryer Honey Garlic Shrimp & Broccoli Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 3, "unit": "cup", "item": "broccoli florets"},
+      {"quantity": 4, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 2, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 5, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 2, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Whisk soy sauce, honey, sesame oil, garlic, and ginger into a honey-garlic sauce.",
+      "Preheat air fryer to 400F. Toss shrimp with half the sauce; arrange in a single layer. Air fry 7-8 minutes until pink and slightly caramelized at the edges.",
+      "Toss broccoli with avocado oil; air fry 8-10 minutes until charred at the tips and tender.",
+      "Warm remaining sauce in a saucepan over medium heat 1 minute. Toss shrimp and broccoli in sauce; serve over rice topped with scallions."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "asia2-af-korean-bbq-chicken",
+    "title": "Air Fryer Korean BBQ Chicken Thighs with Cabbage",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 1, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 2, "unit": "cup", "item": "napa cabbage, shredded"},
+      {"quantity": 3, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "rice vinegar"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"}
+    ],
+    "instructions": [
+      "Cook rice per package instructions. Whisk gochujang, soy sauce, honey, sesame oil, rice vinegar, and garlic into a Korean BBQ marinade; coat chicken thighs and rest 10 minutes.",
+      "Preheat air fryer to 380F. Arrange chicken in basket; air fry 14 minutes, flip, and cook 6-8 more minutes until chicken reaches 165F and glaze is lightly charred.",
+      "Toss cabbage with avocado oil and a pinch of salt; add to air fryer for the last 4 minutes until wilted and edges crisp.",
+      "Slice chicken and serve over rice with cabbage, drizzled with any resting juices."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-smoked-teriyaki-chicken",
+    "title": "Quick-Smoked Teriyaki Chicken Thighs with Rice & Broccoli",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 3, "unit": "cup", "item": "broccoli florets"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 2, "unit": "tbsp", "item": "mirin"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame seeds"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275F with apple or cherry wood chips. Whisk soy sauce, mirin, honey, sesame oil, and garlic into a teriyaki marinade; coat chicken thighs and rest 15 minutes.",
+      "Cook rice per package instructions. Steam broccoli until tender-crisp; toss with avocado oil.",
+      "Smoke chicken 25-30 minutes until internal temperature reaches 165F and exterior is lightly mahogany and fragrant.",
+      "Rest chicken 5 minutes. Simmer any remaining marinade in a small saucepan 2 minutes. Slice chicken and serve over rice with broccoli; drizzle marinade over top and finish with sesame seeds."
+    ],
+    "macrosPerServing": {"calories": 885, "protein": 70, "carbs": 66, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "asia2-smoked-soy-ginger-salmon",
+    "title": "Quick-Smoked Soy-Ginger Salmon with Edamame Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "salmon fillets, skin-on"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 1, "unit": "cup", "item": "shelled edamame, thawed"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "fresh ginger, grated"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tbsp", "item": "rice vinegar"},
+      {"quantity": 1, "unit": "tsp", "item": "sesame oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Preheat smoker to 225F with alder or maple wood chips. Whisk soy sauce, ginger, honey, rice vinegar, sesame oil, and garlic into a marinade; coat salmon and rest 10 minutes while smoker heats.",
+      "Cook rice per package instructions; stir in edamame during the last 3 minutes to warm through.",
+      "Smoke salmon skin-side down 20-25 minutes until it flakes easily at the thickest part and the surface is lightly bronzed.",
+      "Serve salmon over edamame rice; spoon any resting juices over the top and finish with scallions."
+    ],
+    "macrosPerServing": {"calories": 890, "protein": 73, "carbs": 68, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "asia2-smoked-szechuan-pork",
+    "title": "Quick-Smoked Szechuan Pork Tenderloin with Bok Choy",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "asian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "pork tenderloin"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry jasmine rice"},
+      {"quantity": 2, "unit": "whole", "item": "baby bok choy, halved lengthwise"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "hoisin sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "chili garlic sauce"},
+      {"quantity": 1, "unit": "tsp", "item": "Szechuan peppercorns, toasted and ground"},
+      {"quantity": 1, "unit": "tsp", "item": "five-spice powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"}
+    ],
+    "instructions": [
+      "Preheat smoker to 250F with hickory or applewood chips. Whisk soy sauce, hoisin, chili garlic sauce, sesame oil, Szechuan peppercorn, and five-spice into a paste; coat pork and rest 10 minutes.",
+      "Cook rice per package instructions.",
+      "Smoke pork 25-30 minutes until internal temperature reaches 145F and the exterior is deeply fragrant and bronzed.",
+      "Rest pork 5 minutes. Meanwhile, toss bok choy with avocado oil and sear in a hot grill pan 2-3 minutes per side until charred. Slice pork and serve over rice alongside bok choy."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 65, "fat": 35},
+    "disliked": false
+  }
+]

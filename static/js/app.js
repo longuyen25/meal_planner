@@ -11,9 +11,10 @@ import {
   swapMeal,
   dayTotals,
   dayStatus,
+  distinctCooks,
 } from "./planner.js";
 import { consolidate, krogerExport } from "./shopping.js";
-import { SNACKS, SNACK_INTRO } from "./snacks.js";
+import { SNACKS, SNACK_INTRO, SNACK_BY_ID } from "./snacks.js";
 
 const EQUIP_LABEL = { stovetop: "Stovetop", oven: "Oven", airfryer: "Air fryer", smoker: "Smoker" };
 const EQUIP_ICON = { stovetop: "🍳", oven: "🔥", airfryer: "🌀", smoker: "🪵" };
@@ -36,7 +37,10 @@ const state = {
   byId: new Map(),
   dislikes: [],
   week: null,
+  discover: null, // lazily loaded list from TheMealDB
 };
+
+const DISCOVER_LIMIT = 120; // cap rendered cards; search narrows the list
 
 // ---- persistence -----------------------------------------------------------
 
@@ -99,15 +103,28 @@ function mealMarkup(day, slot, dayIndex) {
   const wifeP = fmt(m.protein * WIFE_PORTION);
   const hasTomato = (r.ingredients || []).some((i) => (i.item || "").toLowerCase().includes("tomato"));
   const tomatoNote = hasTomato ? " · leave tomato off her plate" : "";
-  return `<div class="meal">
+
+  const isLeftover = slot === "lunch" && day.lunchKind === "leftover";
+  const fromName =
+    isLeftover && day.lunchFrom != null && state.week[day.lunchFrom]
+      ? state.week[day.lunchFrom].name
+      : null;
+  const slotLabel = isLeftover ? "Lunch · Leftovers" : slot;
+  const leftoverChip = isLeftover
+    ? `<span class="chip leftover">♻ from ${fromName}'s dinner</span>`
+    : "";
+  const swapLabel = isLeftover ? "↻ Cook fresh" : "↻ Swap";
+
+  return `<div class="meal${isLeftover ? " leftover-meal" : ""}">
     <div class="meal-top">
       <div>
-        <span class="meal-slot">${slot}</span>
+        <span class="meal-slot">${slotLabel}</span>
         <div class="meal-title">${r.title}</div>
         <div class="meal-badges">
           <span class="chip cuisine">${CUISINE_LABEL[r.cuisine] || r.cuisine}</span>
           <span class="chip equip">${EQUIP_ICON[equip] || ""} ${EQUIP_LABEL[equip] || equip}</span>
           <span class="chip">${r.prepTimeMinutes} min</span>
+          ${leftoverChip}
         </div>
       </div>
     </div>
@@ -119,14 +136,32 @@ function mealMarkup(day, slot, dayIndex) {
     </div>
     <div class="wife-note">For your wife: ~${Math.round(WIFE_PORTION * 100)}% portion (≈${wifeCal} cal, ${wifeP}g protein)${tomatoNote}</div>
     <div class="meal-actions">
-      <button class="btn-mini swap" data-act="swap" data-day="${dayIndex}" data-slot="${slot}">↻ Swap</button>
+      <button class="btn-mini recipe" data-act="recipe" data-id="${r.id}">📖 Recipe</button>
+      <button class="btn-mini swap" data-act="swap" data-day="${dayIndex}" data-slot="${slot}">${swapLabel}</button>
       <button class="btn-mini dislike" data-act="dislike" data-day="${dayIndex}" data-slot="${slot}">✕ Dislike</button>
     </div>
   </div>`;
 }
 
+function snackRowMarkup(day, dayIndex) {
+  const snacks = day.snacks || [];
+  if (!snacks.length) return "";
+  const items = snacks
+    .map((sid, si) => {
+      const s = SNACK_BY_ID.get(sid);
+      if (!s) return "";
+      return `<div class="day-snack">
+        <span class="day-snack-name">🥨 ${s.title}</span>
+        <span class="day-snack-macros">${s.macros.calories} cal · ${s.macros.protein}g</span>
+        <button class="day-snack-x" data-act="removesnack" data-day="${dayIndex}" data-si="${si}" aria-label="Remove snack">✕</button>
+      </div>`;
+    })
+    .join("");
+  return `<div class="day-snacks">${items}</div>`;
+}
+
 function dayMarkup(day, dayIndex) {
-  const total = dayTotals(day, state.byId);
+  const total = dayTotals(day, state.byId, SNACK_BY_ID);
   const st = dayStatus(total);
   const calClass = st.calStatus === "ok" ? "" : st.calStatus;
   const pClass = st.proteinStatus === "ok" ? "" : st.proteinStatus;
@@ -140,6 +175,7 @@ function dayMarkup(day, dayIndex) {
     <div class="day-card">
       ${mealMarkup(day, "lunch", dayIndex)}
       ${mealMarkup(day, "dinner", dayIndex)}
+      ${snackRowMarkup(day, dayIndex)}
       <div class="day-total">
         <span class="label">Daily total</span>
         <span class="stat ${calClass}"><span class="dot"></span><span class="val">${fmt(
@@ -159,7 +195,14 @@ function renderWeek() {
     view.innerHTML = `<div class="placeholder">No week yet.</div>`;
     return;
   }
-  view.innerHTML = state.week.map((d, i) => dayMarkup(d, i)).join("");
+  const cooks = distinctCooks(state.week);
+  const leftovers = state.week.filter((d) => d.lunchKind === "leftover").length;
+  const summary = `<div class="week-summary">
+    🧑‍🍳 <b>${cooks} dishes</b> to cook this week
+    <span class="dot-sep">·</span>
+    ♻ <b>${leftovers} lunches</b> are leftovers — cook those dinners as a double batch to save money &amp; time
+  </div>`;
+  view.innerHTML = summary + state.week.map((d, i) => dayMarkup(d, i)).join("");
 }
 
 function renderBanner() {
@@ -177,7 +220,7 @@ function renderShopping() {
     body.innerHTML = `<div class="placeholder">Generate a week first.</div>`;
     return;
   }
-  const { byAisle, orderedAisles } = consolidate(state.week, state.byId);
+  const { byAisle, orderedAisles } = consolidate(state.week, state.byId, SNACK_BY_ID);
   body.innerHTML = orderedAisles
     .map(
       (aisle) => `<div class="aisle">
@@ -195,8 +238,17 @@ function renderShopping() {
     .join("");
 }
 
+const DAY_INITIALS = ["M", "T", "W", "T", "F", "S", "S"];
+
 function renderSnacks() {
   const body = document.getElementById("snackBody");
+  const dayBtns = (snackId) =>
+    (state.week || [])
+      .map(
+        (d, di) =>
+          `<button class="snack-day-btn" data-act="addsnack" data-snack="${snackId}" data-day="${di}" title="Add to ${d.name}">${DAY_INITIALS[di]}</button>`
+      )
+      .join("");
   body.innerHTML =
     `<p class="snack-intro">${SNACK_INTRO}</p>` +
     `<div class="snack-card">` +
@@ -206,9 +258,129 @@ function renderSnacks() {
         <span class="snack-tag">${s.tag}</span>
         <div class="snack-desc">${s.desc}</div>
         <div class="snack-macros">≈ <b>${s.macros.calories} cal</b> · <b>${s.macros.protein}g</b> protein · ${s.macros.carbs}g carbs · ${s.macros.fat}g fat</div>
+        <div class="snack-add"><span class="snack-add-label">Add to day:</span>${dayBtns(s.id)}</div>
       </div>`
     ).join("") +
     `</div>`;
+}
+
+// ---- recipe detail ---------------------------------------------------------
+
+function fmtQty(n) {
+  // tidy fractions for common quantities
+  const map = { 0.25: "¼", 0.5: "½", 0.75: "¾", 0.33: "⅓", 0.67: "⅔" };
+  const whole = Math.floor(n);
+  const frac = Math.round((n - whole) * 100) / 100;
+  if (map[frac]) return (whole ? whole + " " : "") + map[frac];
+  return String(Math.round(n * 100) / 100);
+}
+
+function ingredientLine(ing) {
+  const qty = ing.quantity > 0 ? fmtQty(ing.quantity) : "";
+  const unit = ing.unit || "";
+  const amount = [qty, unit].filter(Boolean).join(" ");
+  return amount ? `<b>${amount}</b> ${escapeHtml(ing.item)}` : escapeHtml(ing.item);
+}
+
+function openRecipe(id) {
+  const r = state.byId.get(id);
+  if (!r) return;
+  document.getElementById("recipeTitle").textContent = r.title;
+  const m = r.macrosPerServing;
+  const equip = (r.equipment && r.equipment[0]) || "stovetop";
+  const ings = r.ingredients.map((i) => `<li>${ingredientLine(i)}</li>`).join("");
+  const steps = r.instructions.map((s) => `<li>${escapeHtml(s)}</li>`).join("");
+  document.getElementById("recipeBody").innerHTML = `
+    <div class="recipe-badges">
+      <span class="chip cuisine">${CUISINE_LABEL[r.cuisine] || r.cuisine}</span>
+      <span class="chip equip">${EQUIP_ICON[equip] || ""} ${EQUIP_LABEL[equip] || equip}</span>
+      <span class="chip">${r.prepTimeMinutes} min</span>
+      <span class="chip">serves ${r.servings}</span>
+    </div>
+    <div class="recipe-macros">
+      <span><b>${fmt(m.calories)}</b> cal</span>
+      <span><b>${fmt(m.protein)}g</b> protein</span>
+      <span><b>${fmt(m.carbs)}g</b> carbs</span>
+      <span><b>${fmt(m.fat)}g</b> fat</span>
+      <span class="recipe-macros-note">per serving</span>
+    </div>
+    <h4>Ingredients</h4>
+    <ul class="recipe-ings">${ings}</ul>
+    <h4>Instructions</h4>
+    <ol class="recipe-steps">${steps}</ol>
+    <p class="recipe-foot">Cook for two. For days marked ♻ leftovers, make a double batch and save half for tomorrow's lunch.</p>`;
+  openSheet("recipeSheet");
+}
+
+// ---- discover (TheMealDB browse pool) --------------------------------------
+
+function escapeHtml(s) {
+  return (s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function discoverCard(r) {
+  const badge = CUISINE_LABEL[r.cuisine] || r.area || "International";
+  const ings = r.ingredients
+    .map((i) => `<li>${[escapeHtml(i.measure), escapeHtml(i.item)].filter(Boolean).join(" ")}</li>`)
+    .join("");
+  const steps = r.instructions.map((s) => `<li>${escapeHtml(s)}</li>`).join("");
+  const link = r.sourceUrl
+    ? `<a class="discover-link" href="${escapeHtml(r.sourceUrl)}" target="_blank" rel="noopener">Open original ↗</a>`
+    : "";
+  return `<details class="discover-card">
+    <summary>
+      <img class="discover-thumb" loading="lazy" src="${escapeHtml(r.thumb)}" alt="" />
+      <span class="discover-meta">
+        <span class="discover-title">${escapeHtml(r.title)}</span>
+        <span class="meal-badges">
+          <span class="chip cuisine">${escapeHtml(badge)}</span>
+          ${r.category ? `<span class="chip">${escapeHtml(r.category)}</span>` : ""}
+        </span>
+      </span>
+    </summary>
+    <div class="discover-detail">
+      <h4>Ingredients</h4><ul class="discover-ings">${ings}</ul>
+      <h4>Steps</h4><ol class="discover-steps">${steps}</ol>
+      ${link}
+    </div>
+  </details>`;
+}
+
+function renderDiscover(query) {
+  const body = document.getElementById("discoverBody");
+  const countEl = document.getElementById("discoverCount");
+  if (!state.discover) {
+    body.innerHTML = `<div class="placeholder">Loading recipes…</div>`;
+    return;
+  }
+  const q = (query || "").trim().toLowerCase();
+  const matches = !q
+    ? state.discover
+    : state.discover.filter((r) => {
+        const hay = (r.title + " " + r.area + " " + r.category + " " +
+          r.ingredients.map((i) => i.item).join(" ")).toLowerCase();
+        return hay.includes(q);
+      });
+  const shown = matches.slice(0, DISCOVER_LIMIT);
+  countEl.textContent = matches.length > shown.length
+    ? `showing ${shown.length} of ${matches.length} — keep typing to narrow`
+    : `${matches.length} recipe${matches.length === 1 ? "" : "s"}`;
+  body.innerHTML = shown.length
+    ? shown.map(discoverCard).join("")
+    : `<div class="placeholder">No matches.</div>`;
+}
+
+async function openDiscover() {
+  openSheet("discoverSheet");
+  if (!state.discover) {
+    renderDiscover("");
+    try {
+      state.discover = await fetch("/api/discover").then((r) => r.json());
+    } catch {
+      state.discover = [];
+    }
+  }
+  renderDiscover(document.getElementById("discoverSearch").value);
 }
 
 // ---- actions ---------------------------------------------------------------
@@ -229,12 +401,12 @@ async function regenerate() {
 }
 
 async function handleSwap(dayIndex, slot) {
+  // swapMeal mutates the week (and re-syncs leftover lunches off a dinner)
   const repl = swapMeal(state.week, dayIndex, slot, state.library, state);
   if (!repl) {
     toast("No other recipe fits that slot");
     return;
   }
-  state.week[dayIndex].meals[slot] = repl;
   renderWeek();
   await persist();
 }
@@ -242,11 +414,29 @@ async function handleSwap(dayIndex, slot) {
 async function handleDislike(dayIndex, slot) {
   const id = state.week[dayIndex].meals[slot];
   if (id && !state.dislikes.includes(id)) state.dislikes.push(id);
-  const repl = swapMeal(state.week, dayIndex, slot, state.library, state);
-  state.week[dayIndex].meals[slot] = repl;
+  swapMeal(state.week, dayIndex, slot, state.library, state);
   renderWeek();
   await persist();
   toast("Won't suggest that again");
+}
+
+async function addSnack(snackId, dayIndex) {
+  const day = state.week && state.week[dayIndex];
+  if (!day) return;
+  if (!Array.isArray(day.snacks)) day.snacks = [];
+  day.snacks.push(snackId);
+  renderWeek();
+  await persist();
+  const s = SNACK_BY_ID.get(snackId);
+  toast(`Added ${s ? s.title : "snack"} to ${day.name}`);
+}
+
+async function removeSnack(dayIndex, si) {
+  const day = state.week && state.week[dayIndex];
+  if (!day || !Array.isArray(day.snacks)) return;
+  day.snacks.splice(si, 1);
+  renderWeek();
+  await persist();
 }
 
 function openSheet(id) {
@@ -270,6 +460,17 @@ function wireEvents() {
     openSheet("snackSheet");
   });
   document.getElementById("closeSnackBtn").addEventListener("click", () => closeSheet("snackSheet"));
+  document.getElementById("snackBody").addEventListener("click", (e) => {
+    const btn = e.target.closest('[data-act="addsnack"]');
+    if (!btn) return;
+    addSnack(btn.dataset.snack, Number(btn.dataset.day));
+  });
+
+  document.getElementById("discoverBtn").addEventListener("click", openDiscover);
+  document.getElementById("closeDiscoverBtn").addEventListener("click", () => closeSheet("discoverSheet"));
+  document.getElementById("discoverSearch").addEventListener("input", (e) => renderDiscover(e.target.value));
+
+  document.getElementById("closeRecipeBtn").addEventListener("click", () => closeSheet("recipeSheet"));
 
   // close a sheet by tapping the dimmed backdrop
   document.querySelectorAll(".sheet-backdrop").forEach((bd) => {
@@ -279,7 +480,7 @@ function wireEvents() {
   });
 
   document.getElementById("copyKrogerBtn").addEventListener("click", async () => {
-    const text = krogerExport(state.week, state.byId);
+    const text = krogerExport(state.week, state.byId, SNACK_BY_ID);
     try {
       await navigator.clipboard.writeText(text);
       toast("Copied — paste into Kroger.com");
@@ -293,6 +494,14 @@ function wireEvents() {
   document.getElementById("weekView").addEventListener("click", (e) => {
     const btn = e.target.closest("[data-act]");
     if (!btn) return;
+    if (btn.dataset.act === "recipe") {
+      openRecipe(btn.dataset.id);
+      return;
+    }
+    if (btn.dataset.act === "removesnack") {
+      removeSnack(Number(btn.dataset.day), Number(btn.dataset.si));
+      return;
+    }
     const dayIndex = Number(btn.dataset.day);
     const slot = btn.dataset.slot;
     if (btn.dataset.act === "swap") handleSwap(dayIndex, slot);

@@ -1,0 +1,429 @@
+[
+  {
+    "id": "ind2-butter-chicken-lite",
+    "title": "Lean Butter Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken breast, cubed"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14.5 oz)"},
+      {"quantity": 0.75, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "garam masala"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground ginger"},
+      {"quantity": 0, "unit": "", "item": "salt and cayenne, to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package directions; keep warm.",
+      "Heat 1 tbsp oil in a large skillet over medium-high. Season chicken with salt; sear 5-6 minutes until golden. Remove and set aside.",
+      "Add remaining oil to pan; sauté garlic and ginger 1 minute. Stir in garam masala, then crushed tomatoes; simmer 8 minutes until slightly thickened.",
+      "Reduce heat to low; stir in Greek yogurt until smooth. Return chicken and simmer 5 minutes until cooked through. Adjust with cayenne and salt.",
+      "Serve curry over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 72, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind2-egg-curry",
+    "title": "Indian Egg Curry",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 8, "unit": "whole", "item": "large eggs"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, finely diced"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "curry powder"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "cumin seeds"},
+      {"quantity": 0, "unit": "", "item": "salt and green chili, to taste"}
+    ],
+    "instructions": [
+      "Cook rice per package. Boil eggs 10 minutes; transfer to ice water, peel, and halve lengthwise.",
+      "Heat oil in a skillet over medium-high; toast cumin seeds 30 seconds. Add onion and cook 5 minutes until golden.",
+      "Stir in garlic and curry powder; cook 1 minute. Add tomatoes; simmer 8 minutes until sauce thickens.",
+      "Gently nestle egg halves into sauce and heat 3 minutes. Season with salt and chili.",
+      "Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 66, "carbs": 76, "fat": 30},
+    "disliked": false
+  },
+  {
+    "id": "ind2-chicken-korma-lite",
+    "title": "Chicken Korma Lite",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "boneless skinless chicken thigh, trimmed and cubed"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "oz", "item": "raw cashews"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, thinly sliced"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0, "unit": "", "item": "salt and ground cardamom, to taste"}
+    ],
+    "instructions": [
+      "Cook rice. Blend cashews, yogurt, and 3 tablespoons water until smooth; set aside.",
+      "Heat oil in a skillet over medium; sauté onion 6-7 minutes until golden. Add garlic, garam masala, and coriander; cook 1 minute.",
+      "Add chicken; sear 4-5 minutes until lightly browned. Pour cashew-yogurt sauce over chicken; cover and simmer 12 minutes until cooked through.",
+      "Season with salt and cardamom. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 70, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "ind2-dal-makhani-chicken",
+    "title": "Red Lentil Dal with Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 12, "unit": "oz", "item": "boneless skinless chicken breast, diced small"},
+      {"quantity": 1, "unit": "cup", "item": "red lentils (masoor dal), rinsed"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "cumin-coriander powder"},
+      {"quantity": 1, "unit": "tsp", "item": "turmeric"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0, "unit": "", "item": "salt and chili powder, to taste"}
+    ],
+    "instructions": [
+      "Cook rice. Simmer lentils in 3 cups water with turmeric over medium heat 18-20 minutes until soft, stirring occasionally.",
+      "Heat oil in a separate skillet over medium-high; sear chicken 5 minutes. Add garlic and cumin-coriander powder; cook 1 minute. Add tomatoes; simmer 5 minutes.",
+      "Stir chicken mixture into lentils; simmer together 5 minutes. Season with salt and chili powder.",
+      "Serve dal chicken over rice."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 68, "carbs": 76, "fat": 28},
+    "disliked": false
+  },
+  {
+    "id": "ind2-masala-turkey-meatballs",
+    "title": "Masala Turkey Meatballs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ground turkey, 93% lean"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14.5 oz)"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt, divided"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 2, "unit": "tbsp", "item": "garam masala, divided"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced, divided"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 0, "unit": "", "item": "salt and cayenne, to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Cook rice per package.",
+      "Mix turkey with 1 tbsp garam masala, half the garlic, 2 tbsp yogurt, salt, and cayenne. Form into 12 meatballs; arrange on a lined baking sheet and roast 20-22 minutes.",
+      "Heat oil in an oven-safe skillet over medium; sauté remaining garlic 1 minute. Add remaining garam masala and cumin; cook 30 seconds. Stir in crushed tomatoes; simmer 8 minutes.",
+      "Nestle meatballs into tomato sauce; bake in oven 5 more minutes. Swirl in remaining yogurt.",
+      "Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 74, "carbs": 62, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind2-oven-fish-masala",
+    "title": "Oven-Baked Fish Masala",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "tilapia or cod fillets"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "curry powder"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper, to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Cook rice per package.",
+      "Whisk yogurt, oil, curry powder, paprika, garlic, salt, and pepper. Pat fish dry and coat both sides with marinade; let sit 10 minutes.",
+      "Arrange fish in a baking dish; spoon diced tomatoes over and around the fillets. Bake 18-20 minutes until fish flakes easily with a fork.",
+      "Serve over rice with pan juices spooned on top."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 66, "carbs": 70, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "ind2-chicken-vindaloo-lite",
+    "title": "Chicken Vindaloo Lite",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "boneless skinless chicken thigh, trimmed and cubed"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "tbsp", "item": "garam masala"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "whole", "item": "medium potato, diced small"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 1, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 0, "unit": "", "item": "salt, to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 375°F. Cook rice per package.",
+      "Marinate chicken in yogurt, garam masala, cayenne, vinegar, garlic, salt, and 1 tbsp oil for 10 minutes at room temperature.",
+      "Heat remaining oil in an oven-safe skillet over medium-high; sear chicken 3-4 minutes. Add potato and 1/4 cup water; stir to combine.",
+      "Cover tightly with foil and bake 22-25 minutes until chicken is cooked through and potato is tender.",
+      "Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 71, "carbs": 70, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind2-af-malai-chicken",
+    "title": "Air Fryer Malai Chicken Tikka",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "boneless skinless chicken breast, cut into 1.5-inch chunks"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 2, "unit": "oz", "item": "light cream cheese, softened"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cardamom"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "lemon juice"},
+      {"quantity": 0, "unit": "", "item": "salt, to taste"}
+    ],
+    "instructions": [
+      "Cook rice per package; keep warm.",
+      "Beat cream cheese until smooth, then stir in yogurt, garlic, garam masala, cardamom, lemon juice, and salt. Toss chicken in marinade and let sit 15 minutes.",
+      "Air fry at 400°F for 12-14 minutes, shaking basket halfway, until chicken is golden and reaches 165°F internal.",
+      "Serve over rice with a lemon wedge."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 69, "carbs": 68, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "ind2-af-tandoori-pork",
+    "title": "Air Fryer Tandoori Pork Tenderloin",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "pork tenderloin, cut into 1-inch rounds"},
+      {"quantity": 0.75, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "tandoori masala"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground ginger"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0, "unit": "", "item": "salt, to taste"}
+    ],
+    "instructions": [
+      "Cook rice per package; keep warm.",
+      "Whisk yogurt, tandoori masala, paprika, cumin, garlic, ginger, lemon juice, and salt. Coat pork rounds thoroughly; marinate 15 minutes.",
+      "Air fry at 390°F for 14-16 minutes, flipping once, until internal temp reaches 145°F.",
+      "Rest 3 minutes; serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 74, "carbs": 64, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "ind2-af-masala-shrimp",
+    "title": "Air Fryer Masala Shrimp",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "curry powder"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0, "unit": "", "item": "salt and cayenne, to taste"}
+    ],
+    "instructions": [
+      "Cook rice per package; keep warm.",
+      "Toss shrimp with yogurt, curry powder, paprika, cumin, garlic, lemon juice, salt, and cayenne; marinate 10 minutes.",
+      "Arrange shrimp in a single layer in the air fryer basket; cook at 400°F for 6-8 minutes, flipping once, until pink and opaque.",
+      "Serve over rice with a lemon wedge."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 67, "carbs": 72, "fat": 30},
+    "disliked": false
+  },
+  {
+    "id": "ind2-af-seekh-kebab",
+    "title": "Air Fryer Chicken Seekh Kebab",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ground chicken"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, grated and squeezed dry"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 0, "unit": "", "item": "salt and green chili, to taste"}
+    ],
+    "instructions": [
+      "Cook rice per package. Stir a pinch of cumin into yogurt for raita; refrigerate.",
+      "Combine ground chicken, grated onion, garlic, garam masala, coriander, cumin, salt, and chili; mix thoroughly. Divide into 8 portions and shape into log-style kebabs.",
+      "Air fry at 375°F for 14-16 minutes, turning halfway, until kebabs reach 165°F internal temp.",
+      "Serve kebabs over rice with yogurt raita."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 72, "carbs": 68, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "ind2-smoked-beef-boti",
+    "title": "Smoked Beef Boti Kebab",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "beef sirloin, cut into 1-inch cubes"},
+      {"quantity": 0.75, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tbsp", "item": "smoked paprika"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0, "unit": "", "item": "salt and cayenne, to taste"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275°F with hickory or mesquite chips. Cook rice per package.",
+      "Whisk yogurt, garam masala, paprika, garlic, cumin, lemon juice, salt, and cayenne; toss with beef cubes until fully coated. Thread onto metal skewers.",
+      "Smoke skewers 30-35 minutes until beef reaches 145°F for medium.",
+      "Serve over rice with lemon wedges."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 73, "carbs": 67, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "ind2-smoked-pork-tikka",
+    "title": "Smoked Pork Tikka",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "pork loin, cut into 1.5-inch cubes"},
+      {"quantity": 0.75, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "tikka masala powder"},
+      {"quantity": 1, "unit": "tsp", "item": "turmeric"},
+      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0, "unit": "", "item": "salt, to taste"}
+    ],
+    "instructions": [
+      "Preheat smoker to 250°F with applewood chips. Cook rice per package.",
+      "Mix yogurt, tikka masala, turmeric, cayenne, garlic, lemon juice, and salt; coat pork cubes thoroughly. Thread onto skewers.",
+      "Smoke 35-40 minutes until pork reaches 145°F internal temperature.",
+      "Rest 3 minutes; serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 70, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind2-smoked-turkey-seekh",
+    "title": "Smoked Turkey Seekh Kebab",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ground turkey, 93% lean"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 1, "unit": "cup", "item": "basmati rice, dry"},
+      {"quantity": 1, "unit": "tbsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, grated and squeezed dry"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 0, "unit": "", "item": "salt and cayenne, to taste"}
+    ],
+    "instructions": [
+      "Preheat smoker to 250°F with cherrywood or hickory chips. Cook rice per package.",
+      "Combine turkey, grated onion, garlic, garam masala, cumin, paprika, salt, and cayenne; mix thoroughly. Shape into 8 log-style kebabs around flat metal skewers.",
+      "Smoke 30-35 minutes until internal temp reaches 165°F.",
+      "Whisk yogurt with a pinch of cumin for raita. Serve seekh kebabs over rice with raita."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 68, "carbs": 73, "fat": 30},
+    "disliked": false
+  }
+]

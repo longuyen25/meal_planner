@@ -1,0 +1,497 @@
+[
+  {
+    "id": "ind3-chicken-jalfrezi",
+    "title": "Chicken Jalfrezi",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken breast, thinly sliced"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz), drained"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, sliced"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, thinly sliced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 0.5, "unit": "tsp", "item": "turmeric"},
+      {"quantity": 0, "unit": "", "item": "salt, green chili, and lemon juice to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package directions; keep warm.",
+      "Heat oil in a large wok or skillet over high heat. Add onion and cook 3-4 minutes until starting to char at the edges. Add garlic and cook 30 seconds.",
+      "Add chicken slices and stir-fry 6-7 minutes until nearly cooked through.",
+      "Stir in garam masala and turmeric; cook 30 seconds. Add drained tomatoes and bell pepper; stir-fry 4-5 minutes until pepper is tender-crisp and sauce coats the chicken.",
+      "Season with salt, green chili, and a squeeze of lemon. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 70, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-goan-shrimp-curry",
+    "title": "Goan Shrimp Curry Lite",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14.5 oz)"},
+      {"quantity": 0.5, "unit": "cup", "item": "light coconut milk"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, finely diced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "ground coriander"},
+      {"quantity": 0.5, "unit": "tsp", "item": "turmeric"},
+      {"quantity": 0, "unit": "", "item": "salt, cayenne, and splash of apple cider vinegar to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package directions; keep warm.",
+      "Heat oil in a skillet over medium heat. Cook onion 5 minutes until softened. Add garlic and cook 1 minute.",
+      "Stir in coriander and turmeric; cook 30 seconds. Add crushed tomatoes and simmer 6 minutes.",
+      "Pour in coconut milk and bring to a gentle simmer. Add shrimp and cook 4-5 minutes until pink and opaque.",
+      "Season with salt, cayenne, and a splash of vinegar for Goan tang. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 67, "carbs": 68, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-chicken-pepper-fry",
+    "title": "South Indian Chicken Pepper Fry",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken breast, cut into 1-inch cubes"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 1, "unit": "whole", "item": "large onion, thinly sliced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "black pepper, freshly cracked"},
+      {"quantity": 1.5, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tsp", "item": "cumin seeds"},
+      {"quantity": 0.5, "unit": "tsp", "item": "turmeric"},
+      {"quantity": 0, "unit": "", "item": "salt and curry leaves to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Heat oil in a cast-iron or nonstick skillet over medium-high heat. Toast cumin seeds 30 seconds. Add onion and cook 6-7 minutes until deep golden.",
+      "Add garlic, turmeric, and garam masala; cook 1 minute.",
+      "Add chicken and stir-fry 8-9 minutes until cooked through and lightly browned on the surface.",
+      "Add cracked black pepper and toss to coat. Season with salt. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 68, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-anda-keema",
+    "title": "Anda Keema",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 12, "unit": "oz", "item": "ground turkey, 93% lean"},
+      {"quantity": 4, "unit": "whole", "item": "large eggs, beaten"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, finely diced"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz), drained"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 0, "unit": "", "item": "salt, turmeric, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Heat oil in a skillet over medium-high heat. Cook onion 5 minutes until golden. Add garlic, garam masala, and a pinch of turmeric; cook 1 minute.",
+      "Add ground turkey; break apart and cook 7-8 minutes until cooked through.",
+      "Stir in drained tomatoes and cook 3 minutes. Push mixture to the edges of the pan and pour beaten eggs into the center; scramble gently until just set, then fold into the keema.",
+      "Season with salt and garnish with fresh cilantro. Serve over rice."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 68, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-rajma-chicken",
+    "title": "Rajma Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 14, "unit": "oz", "item": "boneless skinless chicken breast, diced small"},
+      {"quantity": 1, "unit": "can", "item": "red kidney beans (15 oz), drained and rinsed"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14.5 oz)"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, diced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1.5, "unit": "tsp", "item": "cumin-coriander powder"},
+      {"quantity": 0.5, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 0, "unit": "", "item": "salt and cayenne to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Heat oil in a deep skillet over medium heat. Cook onion 5-6 minutes until golden. Add garlic, cumin-coriander powder, and garam masala; cook 1 minute.",
+      "Add crushed tomatoes and simmer 5 minutes. Add chicken and cook 8 minutes until cooked through.",
+      "Stir in kidney beans and simmer 5 minutes until sauce thickens and beans are heated through. Season with salt and cayenne.",
+      "Serve rajma chicken over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 74, "fat": 30},
+    "disliked": false
+  },
+  {
+    "id": "ind3-oven-fish-tikka",
+    "title": "Oven Tandoori Fish Tikka",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "cod or tilapia fillets"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "tandoori masala"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0.5, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 0, "unit": "", "item": "salt and mint chutney to serve"}
+    ],
+    "instructions": [
+      "Preheat oven to 450°F. Line a baking sheet with foil and set a wire rack on top. Cook basmati rice per package directions; keep warm.",
+      "Whisk yogurt, garlic, tandoori masala, oil, paprika, lemon juice, and salt into a paste. Pat fish dry and coat both sides thoroughly. Marinate 15 minutes.",
+      "Arrange fish on the rack and roast 12-14 minutes until it flakes easily and edges are golden-tinged.",
+      "Serve over rice with mint chutney and extra lemon."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "ind3-oven-hariyali-chicken",
+    "title": "Hariyali Chicken Bake",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken breast"},
+      {"quantity": 0.75, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 2, "unit": "oz", "item": "fresh cilantro (about 1 bunch), roughly chopped"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 1, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 0, "unit": "", "item": "salt and green chili to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Cook basmati rice per package directions.",
+      "Blend cilantro, yogurt, garlic, oil, lemon juice, garam masala, salt, and chili into a smooth green paste.",
+      "Coat chicken breasts thoroughly with hariyali paste on a foil-lined baking sheet. Marinate 15 minutes.",
+      "Bake 22-25 minutes until internal temperature reaches 165°F and the herb crust is lightly charred at edges.",
+      "Slice and serve over rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 73, "carbs": 66, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-oven-chettinad-chicken",
+    "title": "Chettinad Baked Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "bone-in chicken thighs (about 4 pieces), skin removed"},
+      {"quantity": 0.75, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "black pepper, freshly cracked"},
+      {"quantity": 1, "unit": "tsp", "item": "fennel seeds, lightly crushed"},
+      {"quantity": 1, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 0, "unit": "", "item": "salt, cayenne, and lemon wedges to serve"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Cook basmati rice per package directions.",
+      "Combine yogurt, garlic, cracked pepper, fennel seeds, garam masala, oil, salt, and cayenne. Score chicken thighs to the bone and coat thoroughly with marinade. Marinate 20 minutes.",
+      "Place chicken on a wire rack over a foil-lined baking sheet. Roast 28-32 minutes until internal temperature reaches 175°F and the surface is deeply spotted.",
+      "Rest 5 minutes. Serve over rice with lemon wedges."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 62, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "ind3-oven-beef-kofta",
+    "title": "Beef Kofta in Tomato Masala",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "90% lean ground beef"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14.5 oz)"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, grated and squeezed dry"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced, divided"},
+      {"quantity": 2, "unit": "tbsp", "item": "garam masala, divided"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 0, "unit": "", "item": "salt, cayenne, and fresh mint to serve"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Cook basmati rice per package directions.",
+      "Mix ground beef with grated onion, half the garlic, 1 tbsp garam masala, salt, and cayenne. Form into 10 torpedo-shaped kofta. Arrange on a greased baking sheet.",
+      "Bake kofta 18-20 minutes until cooked through, turning once halfway.",
+      "Meanwhile, heat oil in a skillet over medium. Sauté remaining garlic 1 minute. Add remaining garam masala; cook 30 seconds. Stir in crushed tomatoes and simmer 8 minutes. Remove from heat and swirl in yogurt.",
+      "Serve kofta over rice with tomato masala sauce spooned over the top and fresh mint."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 74, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ind3-af-achari-chicken",
+    "title": "Air Fryer Achari Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken breast, cut into 2-inch pieces"},
+      {"quantity": 0.75, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "mustard seeds, lightly crushed"},
+      {"quantity": 1, "unit": "tsp", "item": "fennel seeds, lightly crushed"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0.5, "unit": "tsp", "item": "turmeric"},
+      {"quantity": 0, "unit": "", "item": "salt and nigella seeds to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Whisk yogurt, garlic, mustard seeds, fennel seeds, paprika, lemon juice, turmeric, and salt. Coat chicken thoroughly; marinate 20 minutes.",
+      "Preheat air fryer to 400°F. Arrange chicken in a single layer; air fry 12-14 minutes, flipping once, until golden and 165°F internal.",
+      "Serve over rice; sprinkle with nigella seeds."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 71, "carbs": 66, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-af-coriander-salmon",
+    "title": "Air Fryer Coriander Salmon",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "skin-on salmon fillets"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "tbsp", "item": "ground coriander"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0.5, "unit": "tsp", "item": "cayenne"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 0, "unit": "", "item": "salt and sliced cucumber to serve"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Whisk yogurt, garlic, coriander, lemon juice, cayenne, oil, and salt. Spread over flesh side of salmon; marinate 15 minutes.",
+      "Preheat air fryer to 390°F. Place salmon skin side down; air fry 10-12 minutes until salmon flakes easily at 130°F internal.",
+      "Serve over rice with sliced cucumber and a squeeze of lemon."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 70, "carbs": 60, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "ind3-af-turkey-shammi",
+    "title": "Air Fryer Turkey Shammi Kebab",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "ground turkey, 93% lean"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 1, "unit": "whole", "item": "medium onion, grated and squeezed dry"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "whole", "item": "large egg"},
+      {"quantity": 0, "unit": "", "item": "salt, cayenne, and fresh mint to taste"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Combine turkey, grated onion, garlic, garam masala, cumin, egg, salt, and cayenne. Mix well and divide into 8 equal round patties about 1/2 inch thick.",
+      "Preheat air fryer to 380°F. Cook patties in a single layer (in batches if needed) 12-14 minutes, flipping once, until 165°F internal.",
+      "Stir a pinch of cumin into yogurt for a quick raita. Serve shammi kebabs over rice with raita and fresh mint."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 72, "carbs": 66, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-af-chicken-65",
+    "title": "Air Fryer Chicken 65",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken thigh, cut into 2-inch chunks"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "Kashmiri red chili powder"},
+      {"quantity": 1, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 2, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 0, "unit": "", "item": "salt, curry leaves, and sliced green chili to garnish"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Mix yogurt, garlic, chili powder, garam masala, lemon juice, oil, and salt. Toss chicken chunks in marinade and marinate 20 minutes.",
+      "Preheat air fryer to 400°F. Arrange chicken in a single layer; air fry 14-16 minutes, shaking basket halfway, until deep red and lightly crispy at edges, 165°F internal.",
+      "Serve over rice with fresh curry leaves and sliced green chili."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 66, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ind3-smoked-goan-chicken",
+    "title": "Smoked Goan Vinegar Chicken",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "bone-in chicken thighs and drumsticks, skin removed"},
+      {"quantity": 2, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tsp", "item": "turmeric"},
+      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 0, "unit": "", "item": "salt and thinly sliced red onion to serve"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Combine vinegar, garlic, garam masala, turmeric, cayenne, oil, and salt; rub all over chicken pieces. Marinate 30 minutes.",
+      "Prepare smoker to 275°F with applewood chips.",
+      "Smoke chicken 55-65 minutes until internal temperature reaches 175°F.",
+      "Rest 5 minutes. Serve over rice with raw sliced red onion and a drizzle of extra vinegar."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 73, "carbs": 58, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "ind3-smoked-masala-shrimp",
+    "title": "Smoked Masala Shrimp Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "extra-large shrimp (21-25 count), peeled and deveined"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 0.5, "unit": "cup", "item": "nonfat Greek yogurt"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "Kashmiri chili powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tsp", "item": "cumin seeds, crushed"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0, "unit": "", "item": "salt and fresh cilantro to serve"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Whisk yogurt, garlic, chili powder, oil, cumin, lemon juice, and salt. Toss shrimp to coat; marinate 15 minutes, then thread onto metal skewers.",
+      "Set smoker to 275°F with fruitwood (apple or cherry).",
+      "Smoke shrimp 12-15 minutes until pink, opaque, and lightly scented with smoke.",
+      "Serve skewers over rice with fresh cilantro and lemon wedges."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 67, "carbs": 68, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "ind3-smoked-chettinad-beef",
+    "title": "Smoked Chettinad Beef Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "indian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "beef sirloin, cut into 1.5-inch cubes"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry basmati rice"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "black pepper, freshly cracked"},
+      {"quantity": 1, "unit": "tsp", "item": "fennel seeds, lightly crushed"},
+      {"quantity": 1, "unit": "tbsp", "item": "avocado oil"},
+      {"quantity": 1, "unit": "tsp", "item": "garam masala"},
+      {"quantity": 1, "unit": "tbsp", "item": "lemon juice"},
+      {"quantity": 0, "unit": "", "item": "salt, cayenne, and thinly sliced onion to serve"}
+    ],
+    "instructions": [
+      "Cook basmati rice per package; keep warm.",
+      "Combine garlic, cracked pepper, fennel seeds, oil, garam masala, lemon juice, salt, and cayenne. Rub all over beef cubes and thread onto metal skewers. Marinate 25 minutes.",
+      "Set smoker to 275°F with mesquite or hickory wood.",
+      "Smoke skewers 35-40 minutes until beef reaches 145°F for medium.",
+      "Rest 3 minutes. Serve over rice with thinly sliced raw onion."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 73, "carbs": 64, "fat": 36},
+    "disliked": false
+  }
+]

@@ -1,0 +1,467 @@
+[
+  {
+    "id": "amer3-smoked-tri-tip-coffee-rub",
+    "title": "Smoked Tri-Tip with Coffee Rub and Arugula",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 300,
+    "dayType": "weekend",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "beef tri-tip roast"},
+      {"quantity": 2, "unit": "tbsp", "item": "finely ground coffee"},
+      {"quantity": 1, "unit": "tbsp", "item": "coarse black pepper"},
+      {"quantity": 1, "unit": "tbsp", "item": "kosher salt"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "onion powder"},
+      {"quantity": 2, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 2, "unit": "cup", "item": "baby arugula"}
+    ],
+    "instructions": [
+      "Combine coffee, pepper, salt, garlic powder, and onion powder; coat tri-tip on all sides. Rest at room temperature 30 minutes.",
+      "Set up smoker to 225°F using oak or hickory wood chunks. Place tri-tip directly on grate.",
+      "Smoke until internal temperature reaches 120°F, about 2.5 hours, spritzing with apple cider vinegar every 60 minutes.",
+      "Open smoker vents fully to raise temperature to 400°F (or transfer to a hot grill grate). Sear tri-tip 2-3 minutes per side until a crust forms and internal temperature hits 135°F.",
+      "Rest 15 minutes, then slice thinly against the grain. Serve over baby arugula."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 72, "carbs": 20, "fat": 55},
+    "disliked": false
+  },
+  {
+    "id": "amer3-smoked-chicken-drumsticks",
+    "title": "Smoked Sweet-Smoky Chicken Drumsticks with Pickled Slaw",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken drumsticks"},
+      {"quantity": 1, "unit": "tbsp", "item": "smoked paprika"},
+      {"quantity": 2, "unit": "tbsp", "item": "brown sugar"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "onion powder"},
+      {"quantity": 0.5, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 3, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 2, "unit": "cup", "item": "shredded green cabbage"}
+    ],
+    "instructions": [
+      "Toss shredded cabbage with apple cider vinegar and a pinch of salt; refrigerate while drumsticks cook.",
+      "Combine smoked paprika, brown sugar, garlic powder, onion powder, and cayenne; coat drumsticks generously on all sides.",
+      "Preheat smoker to 300°F using applewood or cherry wood chunks. Place drumsticks directly on grate.",
+      "Smoke 30-35 minutes until skin is mahogany and internal temperature reaches 175°F. Rest 5 minutes, then serve with pickled slaw."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 68, "carbs": 24, "fat": 54},
+    "disliked": false
+  },
+  {
+    "id": "amer3-smoked-turkey-meatballs-bbq",
+    "title": "Smoked Turkey Meatballs with BBQ Glaze",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ground turkey (93% lean)"},
+      {"quantity": 1, "unit": "whole", "item": "egg"},
+      {"quantity": 3, "unit": "tbsp", "item": "panko breadcrumbs"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "onion powder"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 5, "unit": "tbsp", "item": "tomato-based BBQ sauce, divided"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Preheat smoker to 300°F using hickory wood. Combine ground turkey, egg, panko, garlic powder, onion powder, smoked paprika, 2 tablespoons BBQ sauce, salt, and pepper; mix until just combined.",
+      "Roll into 16 equal meatballs and place directly on smoker grate or a grill-safe rack.",
+      "Smoke 20 minutes, then brush with remaining BBQ sauce and continue smoking 8-10 minutes until internal temperature reaches 165°F.",
+      "Rest 3 minutes before serving."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 70, "carbs": 44, "fat": 44},
+    "disliked": false
+  },
+  {
+    "id": "amer3-smoked-bbq-shrimp-skewers",
+    "title": "Smoked BBQ Shrimp Skewers with Charred Corn",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0.5, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 2, "unit": "whole", "item": "ears of corn, husked"},
+      {"quantity": 1, "unit": "tbsp", "item": "butter"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"}
+    ],
+    "instructions": [
+      "Preheat smoker to 300°F using applewood chips. Thread shrimp onto soaked wooden skewers; toss with olive oil, smoked paprika, garlic powder, and cayenne.",
+      "Place shrimp skewers and corn directly on the grate. Rub corn with butter.",
+      "Smoke shrimp 10-12 minutes, flipping once, until pink and just cooked through. Corn will be tender and lightly charred at the same time.",
+      "Squeeze lemon over shrimp, remove corn from skewers, and serve together."
+    ],
+    "macrosPerServing": {"calories": 850, "protein": 68, "carbs": 54, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "amer3-baked-turkey-cutlets-asparagus",
+    "title": "Baked Herb Turkey Breast Cutlets with Roasted Asparagus",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "turkey breast cutlets"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced and zested"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "lb", "item": "fresh asparagus, trimmed"},
+      {"quantity": 1, "unit": "cup", "item": "cooked quinoa"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Rub turkey cutlets with 1 tablespoon olive oil, lemon zest, garlic powder, oregano, salt, and pepper. Toss asparagus with remaining olive oil, salt, and pepper.",
+      "Arrange turkey cutlets and asparagus in a single layer on a large foil-lined baking sheet.",
+      "Bake 20-22 minutes until turkey reaches 165°F internal temperature and asparagus tips are lightly charred.",
+      "Squeeze lemon juice over everything and serve over cooked quinoa."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 72, "carbs": 50, "fat": 42},
+    "disliked": false
+  },
+  {
+    "id": "amer3-oven-pork-loin-sweet-potato",
+    "title": "Oven-Roasted Pork Loin with Garlic, Rosemary, and Sweet Potato",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 65,
+    "dayType": "weekend",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "center-cut pork loin roast"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "tsp", "item": "dried rosemary"},
+      {"quantity": 1, "unit": "tbsp", "item": "Dijon mustard"},
+      {"quantity": 2, "unit": "whole", "item": "medium sweet potatoes, cubed"},
+      {"quantity": 2, "unit": "cup", "item": "green beans, trimmed"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Mix garlic, olive oil, rosemary, Dijon mustard, salt, and pepper; rub all over pork loin. Place on a roasting rack in a baking dish.",
+      "Toss sweet potato cubes with a drizzle of olive oil, salt, and pepper; scatter around the pork.",
+      "Roast 40 minutes, then add green beans to the pan and continue roasting 10-15 minutes until pork reaches 145°F internal temperature and sweet potatoes are tender.",
+      "Rest pork 10 minutes before slicing and serving with sweet potato and green beans."
+    ],
+    "macrosPerServing": {"calories": 850, "protein": 70, "carbs": 52, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "amer3-baked-cajun-cod-zucchini",
+    "title": "Baked Cajun Cod with Zucchini and Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "cod fillets"},
+      {"quantity": 2, "unit": "tsp", "item": "Cajun seasoning"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "butter"},
+      {"quantity": 2, "unit": "whole", "item": "medium zucchini, sliced into half-moons"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 1, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 0, "unit": "", "item": "salt to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Toss zucchini with olive oil, a pinch of salt, and half the Cajun seasoning; spread on a foil-lined baking sheet. Roast 10 minutes.",
+      "Pat cod fillets dry and season with remaining Cajun seasoning and salt; nestle on top of the zucchini. Dot cod with butter.",
+      "Bake 12-14 minutes until cod flakes easily and zucchini is tender with caramelized edges.",
+      "Squeeze lemon juice over everything and serve over cooked brown rice."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 66, "carbs": 60, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "amer3-oven-beef-kebabs-peppers",
+    "title": "Oven Beef Kebabs with Bell Peppers and Onion",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "sirloin steak, cut into 1.5-inch cubes"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers (assorted colors), cut into chunks"},
+      {"quantity": 1, "unit": "whole", "item": "large red onion, cut into chunks"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0.5, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Preheat oven broiler to high with rack set 6 inches from the heat. Toss beef cubes with olive oil, smoked paprika, garlic powder, cumin, salt, and pepper; thread onto metal skewers alternating with bell pepper and onion chunks.",
+      "Arrange skewers on a foil-lined baking sheet in a single layer.",
+      "Broil 10-12 minutes, turning once halfway through, until beef is charred at edges and just past medium-rare.",
+      "Rest 3 minutes before serving."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 70, "carbs": 36, "fat": 48},
+    "disliked": false
+  },
+  {
+    "id": "amer3-af-nashville-hot-chicken-strips",
+    "title": "Air Fryer Nashville Hot Chicken Strips",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "chicken breast, cut into strips"},
+      {"quantity": 2, "unit": "whole", "item": "large eggs"},
+      {"quantity": 0.75, "unit": "cup", "item": "panko breadcrumbs"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 2, "unit": "tbsp", "item": "hot sauce (Frank's RedHot or similar)"},
+      {"quantity": 2, "unit": "tbsp", "item": "butter, melted"},
+      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper, divided"},
+      {"quantity": 1, "unit": "cup", "item": "dill pickle slices"}
+    ],
+    "instructions": [
+      "Beat eggs in a shallow bowl. Combine panko, garlic powder, and half the cayenne on a plate. Dip each chicken strip in egg then press into the panko mixture to coat.",
+      "Preheat air fryer to 400°F and spray basket with cooking spray. Cook strips in batches in a single layer 10-12 minutes, flipping once halfway, until golden and 165°F internal.",
+      "Whisk hot sauce, melted butter, and remaining cayenne together. Toss cooked strips in Nashville hot sauce to coat.",
+      "Serve topped with dill pickle slices."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 72, "carbs": 46, "fat": 43},
+    "disliked": false
+  },
+  {
+    "id": "amer3-af-spicy-beef-meatballs",
+    "title": "Air Fryer Spicy Beef Meatballs with BBQ Glaze",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "90/10 ground beef"},
+      {"quantity": 1, "unit": "whole", "item": "egg"},
+      {"quantity": 3, "unit": "tbsp", "item": "panko breadcrumbs"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 0.5, "unit": "tsp", "item": "red pepper flakes"},
+      {"quantity": 5, "unit": "tbsp", "item": "tomato-based BBQ sauce, divided"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Combine ground beef, egg, panko, garlic, smoked paprika, red pepper flakes, 2 tablespoons BBQ sauce, salt, and pepper; mix until just combined. Roll into 16 equal meatballs.",
+      "Preheat air fryer to 400°F. Arrange meatballs in a single layer in the basket; air fry 10 minutes.",
+      "Brush meatballs with remaining BBQ sauce; air fry 3-4 more minutes until cooked through and glazed.",
+      "Rest 3 minutes before serving."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 68, "carbs": 28, "fat": 52},
+    "disliked": false
+  },
+  {
+    "id": "amer3-af-lemon-pepper-shrimp-asparagus",
+    "title": "Air Fryer Lemon Pepper Shrimp with Asparagus and Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 20,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "tsp", "item": "lemon pepper seasoning"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "lb", "item": "fresh asparagus, trimmed"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 0, "unit": "", "item": "salt to taste"}
+    ],
+    "instructions": [
+      "Preheat air fryer to 390°F. Toss asparagus with 1 tablespoon olive oil and a pinch of salt; air fry 7-8 minutes until tender-crisp. Remove and set aside.",
+      "Toss shrimp with remaining olive oil, lemon pepper seasoning, and garlic.",
+      "Air fry shrimp at 400°F for 6-8 minutes, shaking basket once, until pink and just cooked through.",
+      "Squeeze lemon juice over shrimp and asparagus; serve over cooked white rice."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 66, "carbs": 54, "fat": 42},
+    "disliked": false
+  },
+  {
+    "id": "amer3-smash-burgers-cheddar",
+    "title": "Cast Iron Smash Burgers with Cheddar and Pickles",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "80/20 ground beef"},
+      {"quantity": 1, "unit": "tbsp", "item": "butter"},
+      {"quantity": 3, "unit": "oz", "item": "sharp cheddar cheese, sliced"},
+      {"quantity": 2, "unit": "whole", "item": "burger buns"},
+      {"quantity": 1, "unit": "whole", "item": "small yellow onion, thinly sliced"},
+      {"quantity": 2, "unit": "tbsp", "item": "yellow mustard"},
+      {"quantity": 1, "unit": "cup", "item": "dill pickle slices"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Divide ground beef into 4 equal loose balls; do not pack. Season generously with salt and pepper.",
+      "Heat a cast iron skillet over high heat until smoking. Add butter; place two beef balls and immediately smash flat with a sturdy spatula. Cook 2-3 minutes until edges are deeply crispy.",
+      "Flip, add cheddar to each patty, and cook 1 more minute. Cook onion slices in the residual fat until softened and lightly charred, about 3 minutes. Repeat with remaining two patties.",
+      "Toast buns cut-side down in the skillet 30 seconds. Stack two smash patties per bun; top with mustard, caramelized onion, and pickles."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 42, "fat": 48},
+    "disliked": false
+  },
+  {
+    "id": "amer3-garlic-butter-chicken-breast-spinach",
+    "title": "Garlic Butter Chicken Breast with Wilted Spinach and Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "boneless skinless chicken breast"},
+      {"quantity": 3, "unit": "tbsp", "item": "butter"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.5, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 3, "unit": "cup", "item": "baby spinach"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 1, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Season chicken breasts with salt and pepper. Melt 2 tablespoons butter in a large skillet over medium-high heat; sear chicken 5-6 minutes per side until golden and internal temperature reaches 165°F. Remove and rest.",
+      "In the same skillet reduce heat to medium; add remaining butter and garlic. Cook 1 minute until fragrant.",
+      "Pour in chicken broth; scrape up any browned bits and simmer 2 minutes until slightly reduced. Add spinach and toss until wilted, about 1 minute.",
+      "Squeeze lemon juice into the pan. Slice chicken, serve over brown rice, and spoon garlic butter spinach on top."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 74, "carbs": 44, "fat": 44},
+    "disliked": false
+  },
+  {
+    "id": "amer3-turkey-taco-skillet",
+    "title": "Ground Turkey Taco Skillet with Black Beans and Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ground turkey (93% lean)"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes with green chiles"},
+      {"quantity": 1, "unit": "whole", "item": "green bell pepper, diced"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "chili powder"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "Heat a large skillet over medium-high heat; brown ground turkey, breaking it up, until cooked through and lightly caramelized, about 6 minutes. Drain any excess fat.",
+      "Add garlic and bell pepper; sauté 3 minutes until softened. Stir in chili powder and cumin; toast 1 minute.",
+      "Add diced tomatoes with their liquid and black beans; stir to combine and simmer 8 minutes until sauce thickens and flavors meld.",
+      "Serve over cooked white rice."
+    ],
+    "macrosPerServing": {"calories": 850, "protein": 70, "carbs": 52, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "amer3-pan-seared-pork-chop-dijon",
+    "title": "Pan-Seared Pork Chop with Dijon Pan Sauce and Green Beans",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "whole", "item": "thick-cut boneless pork chops (8 oz each)"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "butter"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.5, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 2, "unit": "tbsp", "item": "Dijon mustard"},
+      {"quantity": 2, "unit": "cup", "item": "green beans, trimmed"},
+      {"quantity": 0, "unit": "", "item": "salt, black pepper, and fresh thyme to taste"}
+    ],
+    "instructions": [
+      "Season pork chops generously with salt, pepper, and thyme. Heat olive oil in a skillet over medium-high heat; sear chops 4-5 minutes per side until deep golden and internal temperature reaches 145°F. Remove and rest.",
+      "Reduce heat to medium; melt butter in the same skillet. Add garlic and cook 1 minute, then pour in chicken broth, scraping up browned bits.",
+      "Whisk in Dijon mustard; simmer 2-3 minutes until sauce thickens slightly. Meanwhile steam green beans until tender-crisp and season with salt and pepper.",
+      "Serve pork chops with pan sauce spooned over top and green beans alongside."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 68, "carbs": 28, "fat": 52},
+    "disliked": false
+  },
+  {
+    "id": "amer3-bbq-chicken-breast-corn-beans",
+    "title": "BBQ Chicken Breast Skillet with Corn and Black Beans",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "boneless skinless chicken breast, cubed"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "tomato-based BBQ sauce"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 1.5, "unit": "cup", "item": "fresh or frozen corn kernels"},
+      {"quantity": 1, "unit": "whole", "item": "lime, juiced"}
+    ],
+    "instructions": [
+      "Season chicken cubes with smoked paprika, salt, and pepper. Heat olive oil in a large skillet over medium-high heat; cook chicken 4-5 minutes, stirring occasionally, until golden and cooked through to 165°F. Remove and set aside.",
+      "In the same skillet add garlic and corn; cook 3-4 minutes until corn is lightly charred.",
+      "Stir in black beans and BBQ sauce; cook 2 minutes until heated through. Return chicken to skillet and toss to coat.",
+      "Squeeze lime juice over the skillet and serve immediately."
+    ],
+    "macrosPerServing": {"calories": 855, "protein": 74, "carbs": 46, "fat": 40},
+    "disliked": false
+  }
+]

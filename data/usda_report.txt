@@ -1,0 +1,462 @@
+USDA verification over 456 recipes
+  mean |calorie diff| authored vs USDA: 464 cal
+  mean |protein diff|:                  24.4 g
+  recipes with >150 cal diff:           328
+  recipes with an unmatched ingredient: 106
+----------------------------------------------------------------------
+amer-smoked-beef-brisket                 auth  855/70g  usda  625/101g  d -230/+31g <-- large
+amer-smoked-pulled-pork                  auth  860/68g  usda  719/107g  d -141/+39g <-- large
+amer-smoked-baby-back-ribs               auth  875/65g  usda 1850/82g  d +975/+17g <-- large
+amer-smoked-turkey-bratwurst             auth  855/70g  usda  963/32g  d +108/-38g <-- large
+amer-smoked-beef-burgers                 auth  855/75g  usda 1229/107g  d +374/+32g <-- large
+amer-smoked-chicken-thighs               auth  855/73g  usda 1128/27g  d +273/-46g <-- large
+amer-oven-beef-meatloaf                  auth  870/68g  usda  951/89g  d  +81/+21g <-- large
+amer-baked-chicken-brussels              auth  860/66g  usda 1524/34g  d +664/-32g <-- large
+amer-sheet-pan-pork-chops                auth  855/70g  usda  336/25g  d -519/-45g <-- large
+amer-oven-turkey-breast                  auth  860/74g  usda  771/60g  d  -89/-14g
+amer-oven-shrimp-broccoli                auth  865/68g  usda  857/93g  d   -8/+25g <-- large
+amer-airfryer-chicken-tenders            auth  850/72g  usda 1173/71g  d +323/ -1g <-- large  miss:['panko breadcrumbs']
+amer-airfryer-pork-tenderloin            auth  875/65g  usda  504/56g  d -371/ -9g <-- large
+amer-airfryer-turkey-burgers             auth  850/75g  usda 1039/39g  d +189/-36g <-- large
+amer-stovetop-beef-broccoli              auth  865/68g  usda  981/94g  d +116/+26g <-- large
+amer-stovetop-shrimp-corn                auth  860/70g  usda  648/87g  d -212/+17g <-- large
+amer-stovetop-bbq-chicken                auth  865/72g  usda 1440/32g  d +575/-40g <-- large
+amer2-smoked-beef-short-ribs             auth  880/68g  usda 1804/122g  d +924/+54g <-- large
+amer2-smoked-pork-tenderloin             auth  860/70g  usda  567/77g  d -293/ +7g <-- large
+amer2-smoked-salmon-fillets              auth  880/68g  usda 1102/82g  d +222/+14g <-- large
+amer2-smoked-chicken-quarters            auth  870/70g  usda 1593/107g  d +723/+37g <-- large
+amer2-salisbury-steak                    auth  875/68g  usda  692/64g  d -183/ -4g <-- large
+amer2-turkey-chili                       auth  860/72g  usda  769/38g  d  -91/-34g <-- large
+amer2-buffalo-chicken-skillet            auth  870/72g  usda  312/ 3g  d -558/-69g <-- large
+amer2-philly-steak-bowl                  auth  880/70g  usda 1098/100g  d +218/+30g <-- large
+amer2-oven-bbq-chicken-thighs            auth  875/70g  usda 1631/36g  d +756/-34g <-- large
+amer2-oven-bbq-meatballs                 auth  870/70g  usda  723/63g  d -147/ -7g  miss:['panko breadcrumbs']
+amer2-oven-country-ribs                  auth  880/68g  usda  709/69g  d -171/ +1g <-- large
+amer2-af-blackened-salmon                auth  875/68g  usda 1076/80g  d +201/+12g <-- large
+amer2-af-buffalo-wings                   auth  880/70g  usda  926/84g  d  +46/+14g
+amer2-af-pork-belly-bites                auth  880/66g  usda 1153/46g  d +273/-20g <-- large
+amer3-smoked-tri-tip-coffee-rub          auth  865/72g  usda 1047/118g  d +182/+46g <-- large
+amer3-smoked-chicken-drumsticks          auth  855/68g  usda  681/86g  d -174/+18g <-- large
+amer3-smoked-turkey-meatballs-bbq        auth  855/70g  usda  668/37g  d -187/-33g <-- large  miss:['panko breadcrumbs']
+amer3-smoked-bbq-shrimp-skewers          auth  850/68g  usda  805/91g  d  -45/+23g <-- large
+amer3-baked-turkey-cutlets-asparagus     auth  865/72g  usda  588/51g  d -277/-21g <-- large
+amer3-oven-pork-loin-sweet-potato        auth  850/70g  usda 1050/100g  d +200/+30g <-- large
+amer3-baked-cajun-cod-zucchini           auth  865/66g  usda 3599/13g  d +2734/-53g <-- large
+amer3-oven-beef-kebabs-peppers           auth  855/70g  usda  811/101g  d  -44/+31g <-- large
+amer3-af-nashville-hot-chicken-strips    auth  860/72g  usda  196/ 7g  d -664/-65g <-- large  miss:['panko breadcrumbs']
+amer3-af-spicy-beef-meatballs            auth  855/68g  usda  773/81g  d  -82/+13g  miss:['panko breadcrumbs']
+amer3-af-lemon-pepper-shrimp-asparagus   auth  860/66g  usda  846/94g  d  -14/+28g <-- large
+amer3-smash-burgers-cheddar              auth  875/68g  usda 1217/91g  d +342/+23g <-- large
+amer3-garlic-butter-chicken-breast-spinach auth  870/74g  usda  564/10g  d -306/-64g <-- large
+amer3-turkey-taco-skillet                auth  850/70g  usda 1430/70g  d +580/ +0g <-- large
+amer3-pan-seared-pork-chop-dijon         auth  855/68g  usda  441/24g  d -414/-44g <-- large
+amer3-bbq-chicken-breast-corn-beans      auth  855/74g  usda  671/33g  d -184/-41g <-- large
+asia-beef-broccoli                       auth  876/70g  usda  926/58g  d  +50/-12g
+asia-kung-pao-chicken                    auth  874/68g  usda  510/13g  d -364/-55g <-- large
+asia-shrimp-fried-rice                   auth  868/70g  usda 1352/94g  d +484/+24g <-- large
+asia-ginger-pork-bok-choy                auth  871/67g  usda  756/53g  d -115/-14g
+asia-turkey-cabbage-bowl                 auth  865/66g  usda 1027/38g  d +162/-28g <-- large
+asia-teriyaki-salmon-broccoli            auth  861/74g  usda 1011/62g  d +150/-12g
+asia-hoisin-chicken-snap-peas            auth  861/71g  usda 1755/41g  d +894/-30g <-- large
+asia-five-spice-airfryer-chicken         auth  879/69g  usda 1730/37g  d +851/-32g <-- large
+asia-airfryer-shrimp-green-beans         auth  880/75g  usda  720/79g  d -160/ +4g <-- large
+asia-airfryer-sesame-beef-broccoli       auth  863/66g  usda  952/71g  d  +89/ +5g
+asia-airfryer-tofu-shrimp-edamame        auth  864/73g  usda  899/73g  d  +35/ +0g
+asia-smoked-five-spice-chicken           auth  873/70g  usda 1761/40g  d +888/-30g <-- large
+asia2-cashew-chicken                     auth  880/72g  usda 1000/25g  d +120/-47g <-- large
+asia2-mongolian-beef                     auth  875/68g  usda 1038/59g  d +163/ -9g <-- large
+asia2-black-pepper-beef                  auth  875/68g  usda 1067/82g  d +192/+14g <-- large
+asia2-garlic-shrimp-snow-peas            auth  870/70g  usda 1000/104g  d +130/+34g <-- large
+asia2-miso-salmon                        auth  890/73g  usda 1374/87g  d +484/+14g <-- large
+asia2-lemongrass-chicken                 auth  880/72g  usda 1844/45g  d +964/-27g <-- large
+asia2-char-siu-pork                      auth  875/70g  usda  843/71g  d  -32/ +1g
+asia2-af-orange-chicken                  auth  880/72g  usda  570/15g  d -310/-57g <-- large
+asia2-af-sweet-sour-pork                 auth  875/70g  usda  963/74g  d  +88/ +4g
+asia2-af-honey-garlic-shrimp             auth  870/70g  usda  986/99g  d +116/+29g <-- large
+asia2-af-korean-bbq-chicken              auth  880/72g  usda 1943/42g  d +1063/-30g <-- large  miss:['gochujang']
+asia2-smoked-teriyaki-chicken            auth  885/70g  usda 1755/42g  d +870/-28g <-- large  miss:['mirin']
+asia2-smoked-soy-ginger-salmon           auth  890/73g  usda 1296/85g  d +406/+12g <-- large
+asia2-smoked-szechuan-pork               auth  875/70g  usda  856/78g  d  -19/ +8g
+asia3-chicken-adobo                      auth  870/68g  usda 1841/54g  d +971/-14g <-- large
+asia3-gyudon-beef-bowl                   auth  870/66g  usda 1100/83g  d +230/+17g <-- large  miss:['mirin']
+asia3-lemongrass-beef-bowl               auth  875/70g  usda 1183/80g  d +308/+10g <-- large
+asia3-honey-garlic-chicken-bok-choy      auth  870/68g  usda 1784/39g  d +914/-29g <-- large
+asia3-thai-basil-ground-chicken          auth  875/71g  usda  942/67g  d  +67/ -4g
+asia3-miso-glazed-cod                    auth  865/72g  usda 3556/12g  d +2691/-60g <-- large
+asia3-banh-mi-pork-bowl                  auth  870/70g  usda  975/74g  d +105/ +4g
+asia3-chicken-katsu-lite                 auth  880/72g  usda  454/15g  d -426/-57g <-- large  miss:['panko breadcrumbs']
+asia3-gochujang-salmon-asparagus         auth  875/70g  usda 1282/78g  d +407/ +8g <-- large  miss:['gochujang']
+asia3-af-thai-peanut-chicken             auth  880/70g  usda 1837/46g  d +957/-24g <-- large
+asia3-af-hoisin-turkey-meatballs         auth  870/72g  usda 1113/46g  d +243/-26g <-- large
+asia3-af-lemongrass-shrimp               auth  865/70g  usda  870/96g  d   +5/+26g <-- large
+asia3-af-gochujang-beef                  auth  875/67g  usda  971/71g  d  +96/ +4g  miss:['gochujang']
+asia3-smoked-gochujang-pork              auth  870/70g  usda  843/80g  d  -27/+10g  miss:['gochujang']
+asia3-smoked-hoisin-salmon               auth  885/71g  usda 1344/85g  d +459/+14g <-- large
+asia3-smoked-miso-chicken                auth  875/68g  usda 1765/43g  d +890/-25g <-- large
+cajun-shrimp-brown-rice                  auth  875/72g  usda  980/92g  d +105/+20g <-- large
+cajun-red-beans-turkey-sausage           auth  875/68g  usda 1372/81g  d +497/+13g <-- large
+cajun-blackened-catfish-okra             auth  865/70g  usda 1056/61g  d +191/ -9g <-- large
+cajun-baked-chicken-thighs               auth  880/72g  usda 2584/54g  d +1704/-18g <-- large
+cajun-baked-salmon-veggies               auth  870/70g  usda 1557/88g  d +687/+18g <-- large
+cajun-creole-stuffed-peppers             auth  885/74g  usda 1340/54g  d +455/-20g <-- large
+cajun-airfryer-blackened-chicken         auth  860/70g  usda  582/10g  d -278/-60g <-- large
+cajun-airfryer-beef-strips               auth  875/70g  usda 1069/85g  d +194/+15g <-- large
+cajun-smoked-turkey-sausage-red-beans    auth  880/70g  usda 1514/92g  d +634/+22g <-- large
+cajun-smoked-blackened-chicken-thighs    auth  890/74g  usda 2566/53g  d +1676/-21g <-- large
+cajun2-chicken-andouille-jambalaya       auth  855/68g  usda  911/33g  d  +56/-35g <-- large
+cajun2-shrimp-etouffee-lite              auth  860/72g  usda  909/73g  d  +49/ +1g
+cajun2-dirty-rice-turkey                 auth  850/68g  usda  889/38g  d  +39/-30g <-- large
+cajun2-cajun-chicken-sausage-skillet     auth  855/74g  usda  748/19g  d -107/-55g <-- large
+cajun2-creole-baked-pork-chops           auth  865/66g  usda  632/26g  d -233/-40g <-- large
+cajun2-cajun-turkey-meatballs            auth  855/70g  usda 1551/75g  d +696/ +5g <-- large
+cajun2-creole-oven-chicken-thighs        auth  870/72g  usda 1463/31g  d +593/-41g <-- large
+cajun2-af-blackened-salmon               auth  875/68g  usda  988/49g  d +113/-19g <-- large
+cajun2-af-cajun-pork-tenderloin          auth  860/74g  usda  797/59g  d  -63/-15g
+cajun2-af-creole-chicken-drumsticks      auth  865/70g  usda  770/51g  d  -95/-19g <-- large
+cajun2-af-cajun-catfish                  auth  850/66g  usda  694/35g  d -156/-31g <-- large
+cajun2-smoked-cajun-beef-brisket-strips  auth  885/72g  usda  713/58g  d -172/-14g <-- large
+cajun2-smoked-creole-chicken-wings       auth  880/68g  usda  916/86g  d  +36/+18g
+cajun2-smoked-cajun-pork-rib-strips      auth  855/66g  usda 1237/97g  d +382/+31g <-- large
+cajun3-shrimp-boil-skillet               auth  875/72g  usda  914/104g  d  +39/+32g <-- large
+cajun3-creole-shrimp-grits-lite          auth  860/68g  usda  637/67g  d -223/ -1g <-- large
+cajun3-blackened-tilapia-trinity         auth  860/70g  usda  887/79g  d  +27/ +9g
+cajun3-smothered-cajun-chicken           auth  875/74g  usda  545/14g  d -330/-60g <-- large
+cajun3-ground-beef-red-bean-hash         auth  890/70g  usda 1467/101g  d +577/+31g <-- large
+cajun3-catfish-po-boy-bowl               auth  870/68g  usda  960/61g  d  +90/ -7g
+cajun3-baked-tilapia-creole-tomato       auth  860/70g  usda 1020/86g  d +160/+16g <-- large
+cajun3-shrimp-andouille-casserole        auth  880/68g  usda  819/74g  d  -61/ +6g
+cajun3-baked-salmon-red-bean-ragout      auth  890/72g  usda 1776/118g  d +886/+46g <-- large
+cajun3-af-blackened-tilapia              auth  860/70g  usda  810/78g  d  -50/ +8g
+cajun3-af-cajun-chicken-wings            auth  880/66g  usda 1245/93g  d +365/+27g <-- large
+cajun3-af-cajun-shrimp-bowl              auth  875/72g  usda  839/91g  d  -36/+19g <-- large
+cajun3-af-turkey-breast-cutlets          auth  875/74g  usda 1280/89g  d +405/+15g <-- large
+cajun3-smoked-cajun-salmon               auth  890/70g  usda 1478/87g  d +588/+17g <-- large
+cajun3-smoked-creole-pork-tenderloin     auth  870/72g  usda 1194/87g  d +324/+15g <-- large
+cajun3-smoked-cajun-chicken-legs         auth  880/70g  usda  658/22g  d -222/-48g <-- large
+carib-jerk-pork-shoulder                 auth  858/70g  usda 1118/115g  d +260/+45g <-- large
+carib-smoked-jerk-thighs                 auth  853/72g  usda 1959/43g  d +1106/-29g <-- large
+carib-smoked-jerk-shrimp-skewers         auth  864/70g  usda  839/93g  d  -25/+23g <-- large
+carib-smoked-jerk-drumsticks             auth  858/73g  usda 1403/111g  d +545/+38g <-- large
+carib-jerk-salmon-stovetop               auth  852/70g  usda 1371/77g  d +519/ +7g <-- large
+carib-jerk-turkey-skillet                auth  868/75g  usda 1267/49g  d +399/-26g <-- large
+carib-jerk-chicken-breast-oven           auth  852/72g  usda  571/12g  d -281/-60g <-- large
+carib-jerk-salmon-oven                   auth  858/68g  usda 1716/103g  d +858/+35g <-- large
+carib-airfryer-jerk-thighs               auth  856/74g  usda 2110/47g  d +1254/-27g <-- large
+carib-airfryer-jerk-shrimp               auth  858/66g  usda  791/80g  d  -67/+14g
+carib2-brown-stew-chicken                auth  875/71g  usda 2019/42g  d +1144/-29g <-- large
+carib2-curry-shrimp-rice                 auth  870/68g  usda 1315/128g  d +445/+60g <-- large
+carib2-trini-curry-chicken               auth  880/72g  usda  762/17g  d -118/-55g <-- large
+carib2-escovitch-baked-snapper           auth  875/70g  usda 1211/77g  d +336/ +7g <-- large
+carib2-oven-jerk-pork-tenderloin         auth  885/74g  usda 1084/106g  d +199/+32g <-- large
+carib2-jerk-turkey-meatballs             auth  875/70g  usda 1294/45g  d +419/-25g <-- large
+carib2-af-jerk-pork-chops                auth  875/70g  usda 1194/102g  d +319/+32g <-- large
+carib2-af-coconut-lime-salmon            auth  870/68g  usda 1603/91g  d +733/+23g <-- large
+carib2-af-curry-beef-strips              auth  880/72g  usda 1148/79g  d +268/ +7g <-- large
+carib2-af-jerk-chicken-wings             auth  875/68g  usda 1347/78g  d +472/+10g <-- large
+carib2-smoked-pepper-pot-brisket         auth  895/74g  usda 1079/116g  d +184/+42g <-- large
+carib2-quick-smoked-jerk-salmon          auth  870/68g  usda 1582/81g  d +712/+13g <-- large
+carib2-quick-smoked-curry-chicken        auth  875/72g  usda  800/24g  d  -75/-48g <-- large
+carib2-quick-smoked-allspice-pork        auth  875/70g  usda 1132/102g  d +257/+32g <-- large
+carib3-trini-pepper-shrimp               auth  860/66g  usda 1485/111g  d +625/+45g <-- large
+carib3-mojo-pork-skillet                 auth  875/70g  usda 1561/104g  d +686/+34g <-- large
+carib3-bajan-stewed-chicken              auth  880/72g  usda 2131/44g  d +1251/-28g <-- large
+carib3-coconut-curry-salmon              auth  870/68g  usda 1802/112g  d +932/+44g <-- large
+carib3-jerk-beef-kebabs                  auth  880/72g  usda 1184/78g  d +304/ +6g <-- large
+carib3-bajan-baked-chicken               auth  875/71g  usda 1496/103g  d +621/+32g <-- large
+carib3-oven-curry-turkey                 auth  875/70g  usda 1364/92g  d +489/+22g <-- large
+carib3-habanero-snapper                  auth  860/66g  usda 1093/81g  d +233/+15g <-- large
+carib3-af-jerk-beef-patties              auth  885/73g  usda 1484/93g  d +599/+20g <-- large
+carib3-af-curry-chicken-tenders          auth  875/70g  usda  741/16g  d -134/-54g <-- large
+carib3-af-allspice-turkey                auth  870/68g  usda  983/89g  d +113/+21g <-- large
+carib3-af-jerk-salmon-cakes              auth  875/70g  usda 1640/85g  d +765/+15g <-- large
+carib3-smoked-whole-chicken              auth  875/70g  usda  853/51g  d  -22/-19g <-- large
+carib3-quick-smoked-turkey-cutlets       auth  875/72g  usda 1091/62g  d +216/-10g <-- large
+carib3-quick-smoked-habanero-shrimp      auth  860/65g  usda  959/118g  d  +99/+53g <-- large
+carib3-quick-smoked-mojo-thighs          auth  880/71g  usda 2529/73g  d +1649/ +2g <-- large
+ind-saag-chicken                         auth  870/70g  usda  636/26g  d -234/-44g <-- large
+ind-turkey-keema                         auth  860/72g  usda 1118/47g  d +258/-25g <-- large
+ind-chana-masala-chicken                 auth  860/68g  usda  663/38g  d -197/-30g <-- large
+ind-oven-tandoori-chicken                auth  875/74g  usda 1841/53g  d +966/-21g <-- large
+ind-masala-baked-salmon                  auth  880/70g  usda 1226/79g  d +346/ +9g <-- large
+ind-airfryer-paneer-tikka                auth  855/65g  usda  400/17g  d -455/-48g <-- large  miss:['paneer']
+ind-airfryer-chicken-tikka               auth  860/73g  usda  333/17g  d -527/-56g <-- large
+ind-airfryer-tandoori-shrimp             auth  860/66g  usda  680/82g  d -180/+16g <-- large
+ind-smoked-tandoori-chicken              auth  875/74g  usda 1314/94g  d +439/+20g <-- large
+ind-smoked-tikka-salmon                  auth  875/68g  usda 1223/79g  d +348/+11g <-- large
+ind2-butter-chicken-lite                 auth  875/70g  usda  595/20g  d -280/-50g <-- large
+ind2-egg-curry                           auth  860/66g  usda  865/41g  d   +5/-25g <-- large
+ind2-chicken-korma-lite                  auth  880/72g  usda 1782/44g  d +902/-28g <-- large
+ind2-dal-makhani-chicken                 auth  855/68g  usda 1011/42g  d +156/-26g <-- large
+ind2-masala-turkey-meatballs             auth  870/74g  usda 1121/50g  d +251/-24g <-- large
+ind2-oven-fish-masala                    auth  860/66g  usda 1038/82g  d +178/+16g <-- large
+ind2-chicken-vindaloo-lite               auth  875/71g  usda 1917/52g  d +1042/-19g <-- large
+ind2-af-malai-chicken                    auth  860/69g  usda  479/17g  d -381/-52g <-- large
+ind2-af-tandoori-pork                    auth  875/74g  usda  781/75g  d  -94/ +1g
+ind2-af-masala-shrimp                    auth  855/67g  usda  751/86g  d -104/+19g <-- large
+ind2-af-seekh-kebab                      auth  870/72g  usda  919/68g  d  +49/ -4g
+ind2-smoked-beef-boti                    auth  880/73g  usda  841/77g  d  -39/ +4g
+ind2-smoked-pork-tikka                   auth  875/72g  usda  897/73g  d  +22/ +1g
+ind2-smoked-turkey-seekh                 auth  860/68g  usda 1063/50g  d +203/-18g <-- large
+ind3-chicken-jalfrezi                    auth  875/70g  usda  590/17g  d -285/-53g <-- large
+ind3-goan-shrimp-curry                   auth  860/67g  usda  936/108g  d  +76/+41g <-- large
+ind3-chicken-pepper-fry                  auth  875/72g  usda  403/ 9g  d -472/-63g <-- large
+ind3-anda-keema                          auth  870/68g  usda  978/46g  d +108/-22g <-- large
+ind3-rajma-chicken                       auth  875/72g  usda  849/39g  d  -26/-33g <-- large
+ind3-oven-fish-tikka                     auth  870/68g  usda  676/71g  d -194/ +3g <-- large
+ind3-oven-hariyali-chicken               auth  875/73g  usda  423/17g  d -452/-56g <-- large
+ind3-oven-chettinad-chicken              auth  875/72g  usda 1928/50g  d +1053/-22g <-- large
+ind3-oven-beef-kofta                     auth  880/74g  usda 1082/85g  d +202/+11g <-- large
+ind3-af-achari-chicken                   auth  875/71g  usda  386/18g  d -489/-53g <-- large
+ind3-af-coriander-salmon                 auth  880/70g  usda 1255/80g  d +375/+10g <-- large
+ind3-af-turkey-shammi                    auth  860/72g  usda  917/47g  d  +57/-25g <-- large
+ind3-af-chicken-65                       auth  875/70g  usda 1726/42g  d +851/-28g <-- large
+ind3-smoked-goan-chicken                 auth  875/73g  usda 2370/51g  d +1495/-22g <-- large
+ind3-smoked-masala-shrimp                auth  860/67g  usda  700/83g  d -160/+16g <-- large
+ind3-smoked-chettinad-beef               auth  880/73g  usda  735/64g  d -145/ -9g
+ital-shrimp-scampi-linguine              auth  856/70g  usda  367/49g  d -489/-21g <-- large  miss:['linguine']
+ital-chicken-piccata                     auth  850/72g  usda  172/ 4g  d -678/-68g <-- large
+ital-turkey-meatballs-cream              auth  856/68g  usda  848/39g  d   -8/-29g <-- large  miss:['panko breadcrumbs', 'parmigiano-reggiano']
+ital-salmon-lemon-orzo                   auth  851/66g  usda  930/60g  d  +79/ -6g  miss:['parmigiano-reggiano']
+ital-pesto-chicken-white-beans           auth  864/74g  usda  365/20g  d -499/-54g <-- large  miss:['parmigiano-reggiano']
+ital-baked-salmon-asparagus              auth  860/68g  usda 1000/63g  d +140/ -5g
+ital-stuffed-peppers-turkey              auth  856/72g  usda  956/42g  d +100/-30g <-- large
+ital-chicken-fennel-white-wine           auth  862/73g  usda 1627/35g  d +765/-38g <-- large  miss:['polenta']
+ital-airfryer-pesto-chicken              auth  856/72g  usda  235/13g  d -621/-59g <-- large  miss:['parmigiano-reggiano']
+ital-airfryer-pork-tenderloin            auth  854/70g  usda  508/67g  d -346/ -3g <-- large  miss:['parmigiano-reggiano']
+ital-airfryer-shrimp-farro               auth  852/66g  usda  620/69g  d -232/ +3g <-- large
+ital-airfryer-salmon-capers              auth  858/68g  usda  964/58g  d +106/-10g
+ital-smoked-chicken-thighs               auth  868/75g  usda 1918/49g  d +1050/-26g <-- large
+ital2-shrimp-fra-diavolo                 auth  854/70g  usda  468/63g  d -386/ -7g <-- large  miss:['linguine']
+ital2-turkey-sausage-peppers             auth  851/72g  usda  803/56g  d  -48/-16g
+ital2-chicken-cacciatore                 auth  860/70g  usda 2187/46g  d +1327/-24g <-- large
+ital2-beef-braciole-lite                 auth  878/73g  usda 1042/96g  d +164/+23g <-- large
+ital2-baked-chicken-parmesan             auth  856/73g  usda  519/25g  d -337/-48g <-- large  miss:['panko breadcrumbs']
+ital2-baked-ziti-chicken                 auth  850/68g  usda 1073/44g  d +223/-24g <-- large
+ital2-eggplant-rollatini-chicken         auth  858/68g  usda  993/60g  d +135/ -8g
+ital2-airfryer-caprese-chicken           auth  852/74g  usda  350/10g  d -502/-64g <-- large
+ital2-airfryer-lemon-garlic-cod          auth  864/65g  usda 3718/29g  d +2854/-36g <-- large
+ital2-airfryer-turkey-meatballs-marinara auth  852/72g  usda 1040/57g  d +188/-15g <-- large
+ital2-airfryer-pork-milanese             auth  870/70g  usda  815/80g  d  -55/+10g  miss:['panko breadcrumbs']
+ital2-smoked-pork-loin-white-beans       auth  872/73g  usda 1251/119g  d +379/+46g <-- large
+ital2-smoked-turkey-breast-farro         auth  862/72g  usda  928/64g  d  +66/ -8g
+ital2-smoked-salmon-olive-gremolata      auth  858/68g  usda 1498/87g  d +640/+19g <-- large
+ital3-chicken-saltimbocca                auth  860/72g  usda 1146/36g  d +286/-36g <-- large  miss:['prosciutto di parma', 'orzo']
+ital3-beef-ragu-polenta                  auth  875/70g  usda  805/80g  d  -70/+10g  miss:['parmigiano-reggiano']
+ital3-tuscan-bean-sausage                auth  865/70g  usda 1455/69g  d +590/ -1g <-- large
+ital3-shrimp-arrabbiata-polenta          auth  858/66g  usda  324/64g  d -534/ -2g <-- large  miss:['parmigiano-reggiano']
+ital3-gnocchi-turkey-bolognese           auth  870/68g  usda  649/32g  d -221/-36g <-- large  miss:['parmigiano-reggiano']
+ital3-stuffed-shells-chicken             auth  876/72g  usda 3950/102g  d +3074/+30g <-- large  miss:['parmigiano-reggiano']
+ital3-chicken-florentine-bake            auth  874/74g  usda  226/ 8g  d -648/-66g <-- large  miss:['parmigiano-reggiano', 'orzo']
+ital3-pork-chops-tomato-olive            auth  858/68g  usda  753/87g  d -105/+19g <-- large  miss:['orzo']
+ital3-chicken-marsala-polenta            auth  868/70g  usda   96/ 3g  d -772/-67g <-- large  miss:['parmigiano-reggiano']
+ital3-airfryer-prosciutto-chicken        auth  862/72g  usda 1267/28g  d +405/-44g <-- large  miss:['prosciutto di parma', 'orzo']
+ital3-airfryer-sausage-gnocchi           auth  878/73g  usda  744/29g  d -134/-44g <-- large  miss:['parmigiano-reggiano']
+ital3-airfryer-tilapia-milanese          auth  864/71g  usda  387/73g  d -477/ +2g <-- large  miss:['panko breadcrumbs', 'parmigiano-reggiano']
+ital3-airfryer-beef-meatballs            auth  871/69g  usda 1397/107g  d +526/+38g <-- large  miss:['parmigiano-reggiano']
+ital3-smoked-chicken-gremolata           auth  860/72g  usda  481/30g  d -379/-42g <-- large
+ital3-smoked-beef-sirloin                auth  880/74g  usda  537/77g  d -343/ +3g <-- large  miss:['parmigiano-reggiano']
+ital3-smoked-pork-chops-fennel           auth  852/65g  usda  522/79g  d -330/+14g <-- large  miss:['orzo']
+kor-beef-bulgogi-bowl                    auth  860/72g  usda 1301/79g  d +441/ +7g <-- large
+kor-spicy-pork-napa                      auth  850/70g  usda 1033/65g  d +183/ -5g <-- large  miss:['gochujang', 'gochugaru']
+kor-dak-galbi                            auth  850/70g  usda 2308/55g  d +1458/-15g <-- large  miss:['gochujang', 'gochugaru']
+kor-gochujang-salmon                     auth  855/68g  usda 1438/63g  d +583/ -5g <-- large  miss:['gochujang']
+kor-turkey-meatball-bowl                 auth  850/70g  usda 1544/59g  d +694/-11g <-- large  miss:['gochugaru']
+kor-af-gochujang-chicken                 auth  860/72g  usda 2354/54g  d +1494/-18g <-- large  miss:['gochujang']
+kor-af-shrimp-bowl                       auth  870/65g  usda 1348/110g  d +478/+45g <-- large  miss:['gochugaru']
+kor-af-gochujang-cod                     auth  860/68g  usda 3952/21g  d +3092/-47g <-- large  miss:['gochujang', 'gochugaru']
+kor-smoked-gochujang-chicken             auth  865/70g  usda 2358/54g  d +1493/-16g <-- large  miss:['gochujang', 'gochugaru']
+kor-smoked-soy-ginger-salmon             auth  860/68g  usda 1511/71g  d +651/ +3g <-- large  miss:['gochugaru']
+kor2-kimchi-pork-fried-rice              auth  875/70g  usda 1173/65g  d +298/ -5g <-- large  miss:['gochujang']
+kor2-beef-japchae                        auth  872/72g  usda  701/60g  d -171/-12g <-- large
+kor2-gochujang-shrimp-zucchini           auth  866/68g  usda 1181/102g  d +315/+34g <-- large  miss:['gochujang']
+kor2-tofu-kimchi-stir                    auth  860/66g  usda 1104/47g  d +244/-19g <-- large  miss:['gochujang']
+kor2-galbi-beef-oven                     auth  863/74g  usda 1868/95g  d +1005/+21g <-- large  miss:['gochujang']
+kor2-gochujang-chicken-oven              auth  861/71g  usda 2747/59g  d +1886/-12g <-- large  miss:['gochujang', 'gochugaru']
+kor2-soy-ginger-turkey-oven              auth  857/73g  usda 1243/84g  d +386/+11g <-- large  miss:['gochujang']
+kor2-af-pork-bbq                         auth  878/69g  usda 1193/89g  d +315/+20g <-- large  miss:['gochujang', 'gochugaru']
+kor2-af-spicy-chicken-bulgogi            auth  873/75g  usda  745/15g  d -128/-60g <-- large  miss:['gochujang', 'gochugaru']
+kor2-af-soy-garlic-salmon                auth  866/70g  usda 1743/95g  d +877/+25g <-- large  miss:['gochujang', 'gochugaru']
+kor2-af-gochujang-beef                   auth  866/72g  usda 1598/108g  d +732/+36g <-- large  miss:['gochujang', 'gochugaru']
+kor2-smoked-gochujang-pork               auth  867/74g  usda 1296/113g  d +429/+39g <-- large  miss:['gochujang', 'gochugaru']
+kor2-smoked-soy-chicken                  auth  866/71g  usda 1348/99g  d +482/+28g <-- large  miss:['gochujang', 'gochugaru']
+kor2-smoked-gochujang-beef               auth  867/73g  usda 1504/108g  d +637/+35g <-- large  miss:['gochujang', 'gochugaru']
+kor3-kimchi-jjigae-pork                  auth  870/68g  usda 1461/55g  d +591/-13g <-- large  miss:['gochujang', 'gochugaru']
+kor3-soondubu-shrimp                     auth  875/68g  usda 1048/84g  d +173/+16g <-- large  miss:['gochujang', 'gochugaru']
+kor3-jjimdak-braised-chicken             auth  870/72g  usda 2173/51g  d +1303/-21g <-- large  miss:['gochugaru']
+kor3-spicy-pork-bulgogi-cabbage          auth  865/70g  usda 1210/93g  d +345/+23g <-- large  miss:['gochujang', 'gochugaru']
+kor3-dak-jjim-braised-chicken            auth  880/72g  usda 2862/64g  d +1982/ -8g <-- large  miss:['gochujang']
+kor3-dakgangjeong-chicken-bites          auth  875/72g  usda 2778/59g  d +1903/-13g <-- large  miss:['gochujang', 'gochugaru']
+kor3-doenjang-salmon                     auth  860/68g  usda 1802/95g  d +942/+27g <-- large  miss:['doenjang', 'gochujang']
+kor3-beef-scallion-meatballs             auth  865/72g  usda 1614/109g  d +749/+37g <-- large  miss:['gochujang']
+kor3-gochugaru-drumsticks                auth  860/70g  usda 1333/99g  d +473/+29g <-- large  miss:['gochugaru', 'gochujang']
+kor3-af-dakgangjeong-wings               auth  880/68g  usda 1533/99g  d +653/+31g <-- large  miss:['gochujang', 'gochugaru']
+kor3-af-pork-belly-bowl                  auth  875/66g  usda 2088/69g  d +1213/ +3g <-- large  miss:['gochujang', 'gochugaru']
+kor3-af-turkey-cutlets                   auth  865/74g  usda 1231/83g  d +366/ +9g <-- large  miss:['gochujang', 'gochugaru']
+kor3-af-sesame-chicken-tenders           auth  870/72g  usda 2116/87g  d +1246/+15g <-- large  miss:['gochujang', 'gochugaru']
+kor3-smoked-beef-back-ribs               auth  875/70g  usda 2274/88g  d +1399/+18g <-- large  miss:['gochujang', 'gochugaru']
+kor3-smoked-chicken-wings                auth  870/68g  usda 1508/99g  d +638/+31g <-- large  miss:['gochujang', 'gochugaru']
+kor3-smoked-shrimp-skewers               auth  875/68g  usda 1323/103g  d +448/+35g <-- large  miss:['gochugaru']
+med-lemon-chicken-orzo                   auth  875/70g  usda  718/65g  d -157/ -5g <-- large  miss:['orzo']
+med-shrimp-saganaki                      auth  860/68g  usda  859/97g  d   -1/+29g <-- large
+med-turkey-chickpea-skillet              auth  870/72g  usda 1354/67g  d +484/ -5g <-- large
+med-baked-cod-orzo                       auth  855/65g  usda 3672/63g  d +2817/ -2g <-- large  miss:['orzo']
+med-baked-chicken-chickpeas              auth  880/74g  usda 2248/67g  d +1368/ -7g <-- large
+med-airfryer-souvlaki-bowls              auth  865/70g  usda  662/11g  d -203/-59g <-- large  miss:['tzatziki']
+med-airfryer-pork-gyro-bowls             auth  860/68g  usda 1019/84g  d +159/+16g <-- large  miss:['tzatziki']
+med-airfryer-salmon-zucchini             auth  875/66g  usda 1350/92g  d +475/+26g <-- large
+med-smoked-chicken-souvlaki              auth  870/73g  usda  722/11g  d -148/-62g <-- large  miss:['tzatziki']
+med-smoked-turkey-greek-salad            auth  855/68g  usda 1216/88g  d +361/+20g <-- large
+med2-turkey-keftedes                     auth  875/70g  usda  740/32g  d -135/-38g <-- large
+med2-lemon-pork-orzo                     auth  880/72g  usda  981/126g  d +101/+54g <-- large  miss:['orzo']
+med2-white-bean-chicken-stew             auth  860/65g  usda  783/38g  d  -77/-27g <-- large
+med2-spanakopita-chicken-skillet         auth  870/68g  usda  481/24g  d -389/-44g <-- large
+med2-baked-feta-shrimp                   auth  875/72g  usda  761/71g  d -114/ -1g  miss:['orzo']
+med2-baked-salmon-tzatziki               auth  855/65g  usda 1078/81g  d +223/+16g <-- large
+med2-greek-chicken-thighs-olives         auth  880/70g  usda 1968/48g  d +1088/-22g <-- large
+med2-af-chicken-gyros                    auth  875/70g  usda 1768/47g  d +893/-23g <-- large
+med2-af-turkey-burgers                   auth  865/68g  usda  938/49g  d  +73/-19g <-- large
+med2-af-shrimp-skewers                   auth  880/74g  usda  594/61g  d -286/-13g <-- large  miss:['tzatziki']
+med2-af-pork-tenderloin                  auth  855/65g  usda  652/78g  d -203/+13g <-- large
+med2-smoked-pork-tenderloin              auth  875/70g  usda 1201/89g  d +326/+19g <-- large
+med2-smoked-salmon-bowl                  auth  870/68g  usda 1426/86g  d +556/+18g <-- large
+med2-smoked-chicken-feta                 auth  880/72g  usda 1148/33g  d +268/-39g <-- large
+med3-avgolemono-soup                     auth  870/70g  usda 1219/132g  d +349/+62g <-- large
+med3-beef-pepper-skillet                 auth  875/72g  usda 1256/96g  d +381/+24g <-- large
+med3-shrimp-white-bean-skillet           auth  865/70g  usda 1072/107g  d +207/+37g <-- large
+med3-lemon-caper-chicken                 auth  860/70g  usda  409/22g  d -451/-48g <-- large
+med3-pork-pepper-skillet                 auth  875/72g  usda 1102/77g  d +227/ +5g <-- large
+med3-baked-branzino                      auth  855/66g  usda 1647/98g  d +792/+32g <-- large
+med3-sheet-pan-chicken                   auth  880/72g  usda 2106/55g  d +1226/-17g <-- large
+med3-baked-stuffed-peppers               auth  870/70g  usda  971/42g  d +101/-28g <-- large  miss:['orzo']
+med3-baked-cod-olives                    auth  855/66g  usda 3859/26g  d +3004/-40g <-- large
+med3-af-beef-kofta                       auth  880/74g  usda 1264/89g  d +384/+15g <-- large  miss:['tzatziki']
+med3-af-salmon-chickpea                  auth  875/68g  usda 1835/109g  d +960/+41g <-- large
+med3-af-halloumi-chicken                 auth  870/70g  usda  502/10g  d -368/-60g <-- large  miss:['tzatziki']
+med3-af-cod-tzatziki                     auth  860/68g  usda 3380/ 7g  d +2520/-61g <-- large  miss:['tzatziki']
+med3-smoked-shrimp-couscous              auth  875/70g  usda  813/94g  d  -62/+24g <-- large
+med3-smoked-beef-kafta                   auth  880/74g  usda 1259/88g  d +379/+14g <-- large  miss:['tzatziki']
+med3-smoked-chicken-chickpea             auth  870/70g  usda 2335/69g  d +1465/ -1g <-- large
+mex-chicken-fajita-skillet               auth  875/72g  usda 1308/30g  d +433/-42g <-- large
+mex-shrimp-verde-tacos                   auth  865/68g  usda 1498/98g  d +633/+30g <-- large
+mex-turkey-taco-skillet                  auth  869/72g  usda 1763/58g  d +894/-14g <-- large
+mex-pork-verde-bowls                     auth  862/70g  usda  397/46g  d -465/-24g <-- large
+mex-chile-lime-chicken-oven              auth  868/72g  usda 1675/54g  d +807/-18g <-- large
+mex-baked-poblano-fish-tacos             auth  857/68g  usda 3782/30g  d +2925/-38g <-- large
+mex-turkey-green-enchiladas              auth  873/70g  usda 1061/60g  d +188/-10g <-- large
+mex-airfryer-chile-lime-chicken-bowl     auth  863/75g  usda 1285/32g  d +422/-43g <-- large
+mex-airfryer-shrimp-fajita-bowl          auth  850/68g  usda 1547/87g  d +697/+19g <-- large
+mex-airfryer-carne-asada-bowl            auth  872/72g  usda 1560/70g  d +688/ -2g <-- large
+mex-airfryer-carnitas-bowl               auth  870/70g  usda 1200/49g  d +330/-21g <-- large
+mex-airfryer-chicken-tinga-bowl          auth  878/70g  usda 2198/51g  d +1320/-19g <-- large
+mex-smoked-chicken-thighs                auth  859/70g  usda 1966/29g  d +1107/-41g <-- large
+mex-smoked-carnitas-pork                 auth  860/72g  usda 1118/46g  d +258/-26g <-- large
+mex2-beef-barbacoa-bowl                  auth  875/70g  usda 1231/92g  d +356/+22g <-- large
+mex2-shrimp-ranchero-skillet             auth  855/66g  usda  483/77g  d -372/+11g <-- large
+mex2-turkey-picadillo-bowl               auth  870/72g  usda 1062/43g  d +192/-29g <-- large
+mex2-chicken-pozole-lite                 auth  865/70g  usda  346/18g  d -519/-52g <-- large
+mex2-chicken-enchiladas-rojas            auth  890/74g  usda  493/56g  d -397/-18g <-- large
+mex2-fish-veracruz                       auth  855/66g  usda  920/73g  d  +65/ +7g
+mex2-turkey-mole-lite-bake               auth  875/71g  usda  812/60g  d  -63/-11g
+mex2-af-steak-ranchero-bowl              auth  880/73g  usda  869/62g  d  -11/-11g
+mex2-af-shrimp-tacos-rojo                auth  855/66g  usda  495/73g  d -360/ +7g <-- large
+mex2-af-pork-pastor-bowl                 auth  885/72g  usda  818/63g  d  -67/ -9g
+mex2-af-chicken-adobo-bowl               auth  875/70g  usda 1611/35g  d +736/-35g <-- large
+mex2-smoked-pork-tenderloin-adobo        auth  870/74g  usda 1537/63g  d +667/-11g <-- large
+mex2-smoked-shrimp-ranchero              auth  855/68g  usda  534/86g  d -321/+18g <-- large
+mex2-smoked-flank-steak-bowl             auth  885/74g  usda  962/67g  d  +77/ -7g
+mex3-machaca-con-huevo                   auth  875/70g  usda  359/53g  d -516/-17g <-- large  miss:['jalape os']
+mex3-birria-beef-tacos                   auth  880/72g  usda  558/56g  d -322/-16g <-- large
+mex3-camarones-plancha                   auth  860/66g  usda 1076/70g  d +216/ +4g <-- large
+mex3-chicken-sopes                       auth  875/70g  usda 1332/13g  d +457/-57g <-- large
+mex3-pollo-asado-skillet                 auth  870/70g  usda 1861/59g  d +991/-11g <-- large
+mex3-chiles-rellenos-lite                auth  875/70g  usda  712/41g  d -163/-29g <-- large
+mex3-cochinita-pibil-pork                auth  875/72g  usda  849/80g  d  -26/ +8g
+mex3-oven-pollo-asado-thighs             auth  870/70g  usda 1338/28g  d +468/-42g <-- large
+mex3-shrimp-diabla-bake                  auth  860/67g  usda 1588/105g  d +728/+38g <-- large
+mex3-af-beef-taquitos                    auth  875/72g  usda 1117/92g  d +242/+20g <-- large
+mex3-af-fish-tacos-chipotle              auth  870/68g  usda 3310/ 1g  d +2440/-67g <-- large
+mex3-af-chicken-taquitos-verdes          auth  875/72g  usda 1019/47g  d +144/-25g <-- large
+mex3-af-turkey-meatball-bowl             auth  880/74g  usda 1130/62g  d +250/-12g <-- large
+mex3-smoked-chicken-drumsticks           auth  865/68g  usda 1587/83g  d +722/+15g <-- large
+mex3-smoked-beef-birria-skewers          auth  875/72g  usda  444/52g  d -431/-20g <-- large
+mex3-smoked-turkey-salsa-verde           auth  875/74g  usda 1108/45g  d +233/-29g <-- large
+me-chicken-shawarma-skillet              auth  875/70g  usda  272/19g  d -603/-51g <-- large  miss:['sumac']
+me-beef-kofta-herb-rice                  auth  880/68g  usda 1172/77g  d +292/ +9g <-- large
+me-sumac-shrimp-chickpea                 auth  860/66g  usda  954/99g  d  +94/+33g <-- large  miss:['sumac']
+me-shish-tawook-oven                     auth  870/68g  usda  506/22g  d -364/-46g <-- large
+me-turkey-kofta-eggplant                 auth  865/68g  usda  918/55g  d  +53/-13g
+me-airfryer-chicken-shawarma-bowl        auth  880/70g  usda 1626/49g  d +746/-21g <-- large  miss:['sumac']
+me-airfryer-beef-kofta-tzatziki          auth  870/68g  usda  999/94g  d +129/+26g <-- large
+me-airfryer-falafel-chicken-bowl         auth  875/65g  usda  686/45g  d -189/-20g <-- large
+me-smoked-chicken-shawarma-plate         auth  860/72g  usda 2093/58g  d +1233/-14g <-- large  miss:['sumac']
+me-smoked-beef-kafta-hummus              auth  890/74g  usda 1692/133g  d +802/+59g <-- large
+me2-chicken-kabsa-lite                   auth  875/68g  usda 1567/42g  d +692/-26g <-- large
+me2-harissa-shrimp-skillet               auth  860/66g  usda  920/88g  d  +60/+22g <-- large
+me2-turkey-shakshuka                     auth  885/70g  usda  570/38g  d -315/-32g <-- large
+me2-beef-chickpea-fatteh                 auth  870/72g  usda 1330/97g  d +460/+25g <-- large  miss:['sumac']
+me2-zaatar-chicken-sheet                 auth  855/65g  usda 1750/69g  d +895/ +4g <-- large  miss:['za atar']
+me2-baked-kofta-tomato                   auth  900/74g  usda  910/70g  d  +10/ -4g  miss:['sumac']
+me2-turkey-shawarma-bake                 auth  875/71g  usda  630/54g  d -245/-17g <-- large
+me2-af-sumac-chicken                     auth  880/73g  usda 1428/43g  d +548/-30g <-- large  miss:['sumac']
+me2-af-beef-shawarma-strips              auth  860/67g  usda  732/72g  d -128/ +5g
+me2-af-zaatar-salmon                     auth  885/75g  usda  990/75g  d +105/ +0g  miss:['za atar']
+me2-af-muhammara-chicken                 auth  870/69g  usda  753/31g  d -117/-38g <-- large
+me2-smoked-harissa-salmon                auth  855/66g  usda 1113/79g  d +258/+13g <-- large
+me2-smoked-turkey-kofta                  auth  890/72g  usda  869/52g  d  -21/-20g <-- large
+me2-smoked-sumac-chicken                 auth  875/70g  usda 1428/43g  d +553/-27g <-- large  miss:['sumac']
+me3-persian-herb-chicken-skillet         auth  875/70g  usda  686/23g  d -189/-47g <-- large
+me3-mujadara-spiced-chicken              auth  870/68g  usda  740/30g  d -130/-38g <-- large
+me3-beef-shish-kebab-skillet             auth  880/72g  usda  569/57g  d -311/-15g <-- large
+me3-chicken-chickpea-harira              auth  875/68g  usda  780/38g  d  -95/-30g <-- large
+me3-sumac-pork-tenderloin-chickpeas      auth  870/70g  usda  992/97g  d +122/+27g <-- large  miss:['sumac']
+me3-musakhan-sumac-chicken               auth  880/68g  usda 1450/42g  d +570/-26g <-- large  miss:['sumac']
+me3-baked-cod-tahini                     auth  855/65g  usda 2842/ 8g  d +1987/-57g <-- large
+me3-turkey-stuffed-eggplant              auth  880/72g  usda  647/38g  d -233/-34g <-- large
+me3-zaatar-roasted-salmon-peppers        auth  875/68g  usda 1103/66g  d +228/ -2g <-- large  miss:['za atar']
+me3-af-chicken-koobideh                  auth  875/72g  usda  985/75g  d +110/ +3g
+me3-af-spiced-cod-chickpea-smash         auth  860/65g  usda 3033/33g  d +2173/-32g <-- large  miss:['za atar']
+me3-af-harissa-shrimp-skewers            auth  870/68g  usda  672/86g  d -198/+18g <-- large
+me3-af-turkey-meatballs-tahini           auth  880/74g  usda  908/52g  d  +28/-22g <-- large
+me3-smoked-beef-shish-kebab              auth  880/72g  usda  763/83g  d -117/+11g  miss:['sumac']
+me3-smoked-zaatar-chicken-lemon-rice     auth  875/70g  usda  553/22g  d -322/-48g <-- large  miss:['za atar']
+me3-smoked-zaatar-pork-tenderloin        auth  875/72g  usda  742/81g  d -133/ +9g  miss:['za atar']
+thai-krapow-gai                          auth  860/72g  usda  859/58g  d   -1/-14g
+thai-larb-gai                            auth  860/70g  usda  953/65g  d  +93/ -5g
+thai-shrimp-pad-thai                     auth  865/68g  usda 1127/99g  d +262/+31g <-- large
+thai-beef-green-bean                     auth  860/73g  usda  850/66g  d  -10/ -7g
+thai-lemongrass-salmon                   auth  860/70g  usda 1489/92g  d +629/+22g <-- large
+thai-oven-chicken-thighs                 auth  860/74g  usda 2244/51g  d +1384/-23g <-- large
+thai-airfryer-lemongrass-chicken         auth  860/72g  usda  978/85g  d +118/+13g
+thai-airfryer-chili-shrimp               auth  860/65g  usda  867/83g  d   +7/+18g
+thai-airfryer-turkey-patties             auth  855/73g  usda 1066/45g  d +211/-28g <-- large
+thai-smoked-lemongrass-chicken           auth  880/75g  usda 2522/60g  d +1642/-15g <-- large
+thai2-panang-curry-chicken               auth  875/70g  usda  801/50g  d  -74/-20g <-- large
+thai2-green-curry-shrimp                 auth  860/68g  usda 1067/116g  d +207/+48g <-- large
+thai2-pad-kee-mao-pork                   auth  880/71g  usda  709/60g  d -171/-11g <-- large
+thai2-cashew-chicken                     auth  870/69g  usda  989/25g  d +119/-44g <-- large
+thai2-gai-yang                           auth  855/66g  usda 1968/45g  d +1113/-21g <-- large
+thai2-red-curry-beef                     auth  875/72g  usda 1116/101g  d +241/+29g <-- large
+thai2-chili-ginger-salmon                auth  865/69g  usda 1216/77g  d +351/ +8g <-- large
+thai2-fish-cakes                         auth  860/67g  usda 1320/64g  d +460/ -3g <-- large
+thai2-chili-pork-chops                   auth  870/70g  usda  883/64g  d  +13/ -6g
+thai2-turkey-meatballs                   auth  855/65g  usda 1152/54g  d +297/-11g <-- large
+thai2-beef-satay                         auth  890/75g  usda  825/69g  d  -65/ -6g
+thai2-smoked-pork-tenderloin             auth  875/71g  usda  885/86g  d  +10/+15g
+thai2-smoked-beef-tips                   auth  880/73g  usda  881/64g  d   +1/ -9g
+thai2-herb-smoked-chicken                auth  860/68g  usda  438/12g  d -422/-56g <-- large
+thai3-massaman-chicken-lite              auth  875/68g  usda  737/33g  d -138/-35g <-- large
+thai3-yellow-curry-shrimp                auth  870/67g  usda 1527/114g  d +657/+47g <-- large
+thai3-pad-kee-mao-beef                   auth  880/72g  usda  957/74g  d  +77/ +2g
+thai3-tom-yum-chicken-lite               auth  865/70g  usda  748/29g  d -117/-41g <-- large
+thai3-garlic-pepper-pork                 auth  870/72g  usda  991/73g  d +121/ +1g
+thai3-nam-tok-beef-salad                 auth  870/72g  usda  983/70g  d +113/ -2g
+thai3-khao-soi-lite-chicken              auth  875/70g  usda 2068/66g  d +1193/ -4g <-- large
+thai3-sweet-chili-chicken-sheet-pan      auth  860/68g  usda  568/16g  d -292/-52g <-- large
+thai3-herb-roasted-turkey-snap-peas      auth  860/70g  usda  926/85g  d  +66/+15g
+thai3-crying-tiger-steak                 auth  880/73g  usda  777/67g  d -103/ -6g
+thai3-basil-shrimp-bowl                  auth  860/66g  usda  770/80g  d  -90/+14g
+thai3-garlic-pepper-chicken-wings        auth  875/72g  usda 1107/84g  d +232/+12g <-- large
+thai3-red-curry-salmon-airfryer          auth  865/70g  usda 1212/76g  d +347/ +6g <-- large
+thai3-smoked-salmon-quick                auth  875/72g  usda 1177/77g  d +302/ +5g <-- large
+thai3-smoked-turkey-breast               auth  865/74g  usda 1135/64g  d +270/-10g <-- large
+thai3-smoked-shrimp-skewers              auth  860/67g  usda  782/93g  d  -78/+26g <-- large

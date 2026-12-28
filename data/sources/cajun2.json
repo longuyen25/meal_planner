@@ -5,30 +5,77 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["stovetop"],
+    "equipment": [
+      "stovetop"
+    ],
     "prepTimeMinutes": 35,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 12, "unit": "oz", "item": "boneless skinless chicken breast, diced"},
-      {"quantity": 6, "unit": "oz", "item": "andouille sausage, sliced"},
-      {"quantity": 1, "unit": "cup", "item": "long-grain brown rice, dry"},
-      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
-      {"quantity": 1, "unit": "whole", "item": "green bell pepper, diced"},
-      {"quantity": 2, "unit": "whole", "item": "celery stalks, diced"},
-      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
-      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
-      {"quantity": 1, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 2, "unit": "cup", "item": "low-sodium chicken broth"}
+      {
+        "quantity": 12,
+        "unit": "oz",
+        "item": "boneless skinless chicken breast, diced"
+      },
+      {
+        "quantity": 6,
+        "unit": "oz",
+        "item": "andouille sausage, sliced"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "long-grain brown rice, dry"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "yellow onion, diced"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "green bell pepper, diced"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "celery stalks, diced"
+      },
+      {
+        "quantity": 3,
+        "unit": "clove",
+        "item": "garlic, minced"
+      },
+      {
+        "quantity": 1,
+        "unit": "can",
+        "item": "diced tomatoes (14.5 oz)"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 2,
+        "unit": "cup",
+        "item": "low-sodium chicken broth"
+      }
     ],
     "instructions": [
-      "Season chicken with half the Cajun seasoning. Heat a large skillet over medium-high; brown chicken and sausage 4–5 min. Remove and set aside.",
-      "In the same skillet sauté onion, bell pepper, and celery 3 min. Add garlic and remaining Cajun seasoning; cook 1 min.",
+      "Season chicken with half the Cajun seasoning. Heat a large skillet over medium-high; brown chicken and sausage 4\u20135 min. Remove and set aside.",
+      "In the same skillet saut\u00e9 onion, bell pepper, and celery 3 min. Add garlic and remaining Cajun seasoning; cook 1 min.",
       "Stir in rice, diced tomatoes, and chicken broth. Return chicken and sausage; bring to a boil.",
-      "Cover, reduce heat to low, and simmer 22–25 min until rice is tender and liquid is absorbed.",
+      "Cover, reduce heat to low, and simmer 22\u201325 min until rice is tender and liquid is absorbed.",
       "Fluff with a fork, taste, adjust seasoning, and serve hot."
     ],
-    "macrosPerServing": {"calories": 855, "protein": 68, "carbs": 64, "fat": 36},
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 68,
+      "carbs": 64,
+      "fat": 36
+    },
     "disliked": false
   },
   {
@@ -37,30 +84,77 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["stovetop"],
+    "equipment": [
+      "stovetop"
+    ],
     "prepTimeMinutes": 30,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 16, "unit": "oz", "item": "large shrimp, peeled and deveined"},
-      {"quantity": 1, "unit": "whole", "item": "yellow onion, finely diced"},
-      {"quantity": 1, "unit": "whole", "item": "green bell pepper, finely diced"},
-      {"quantity": 2, "unit": "whole", "item": "celery stalks, finely diced"},
-      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
-      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz), drained"},
-      {"quantity": 1, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 2, "unit": "tbsp", "item": "light butter"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"}
+      {
+        "quantity": 16,
+        "unit": "oz",
+        "item": "large shrimp, peeled and deveined"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "yellow onion, finely diced"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "green bell pepper, finely diced"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "celery stalks, finely diced"
+      },
+      {
+        "quantity": 3,
+        "unit": "clove",
+        "item": "garlic, minced"
+      },
+      {
+        "quantity": 1,
+        "unit": "can",
+        "item": "diced tomatoes (14.5 oz), drained"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "light butter"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      }
     ],
     "instructions": [
-      "Melt butter in a large skillet over medium heat. Sauté onion, bell pepper, and celery 5 min until softened.",
+      "Melt butter in a large skillet over medium heat. Saut\u00e9 onion, bell pepper, and celery 5 min until softened.",
       "Add garlic, Cajun seasoning, and cayenne; cook 1 min until fragrant.",
       "Stir in drained tomatoes; simmer 8 min until sauce slightly thickens.",
-      "Add shrimp; cook 4–5 min, stirring occasionally, until pink and just cooked through.",
+      "Add shrimp; cook 4\u20135 min, stirring occasionally, until pink and just cooked through.",
       "Serve immediately over cooked brown rice."
     ],
-    "macrosPerServing": {"calories": 860, "protein": 72, "carbs": 58, "fat": 38},
+    "macrosPerServing": {
+      "calories": 860,
+      "protein": 72,
+      "carbs": 58,
+      "fat": 38
+    },
     "disliked": false
   },
   {
@@ -69,30 +163,77 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["stovetop"],
+    "equipment": [
+      "stovetop"
+    ],
     "prepTimeMinutes": 35,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 14, "unit": "oz", "item": "ground turkey, 93% lean"},
-      {"quantity": 1, "unit": "cup", "item": "long-grain brown rice, dry"},
-      {"quantity": 2, "unit": "cup", "item": "low-sodium chicken broth"},
-      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
-      {"quantity": 1, "unit": "whole", "item": "green bell pepper, diced"},
-      {"quantity": 2, "unit": "whole", "item": "celery stalks, diced"},
-      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
-      {"quantity": 1, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 2, "unit": "whole", "item": "scallions, thinly sliced"}
+      {
+        "quantity": 14,
+        "unit": "oz",
+        "item": "ground turkey, 93% lean"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "long-grain brown rice, dry"
+      },
+      {
+        "quantity": 2,
+        "unit": "cup",
+        "item": "low-sodium chicken broth"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "yellow onion, diced"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "green bell pepper, diced"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "celery stalks, diced"
+      },
+      {
+        "quantity": 3,
+        "unit": "clove",
+        "item": "garlic, minced"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "scallions, thinly sliced"
+      }
     ],
     "instructions": [
       "Cook brown rice in chicken broth according to package directions; set aside.",
-      "Brown ground turkey in a large skillet over medium-high heat, breaking apart, 5–6 min until no pink remains.",
+      "Brown ground turkey in a large skillet over medium-high heat, breaking apart, 5\u20136 min until no pink remains.",
       "Add onion, bell pepper, and celery; cook 4 min. Add garlic, Cajun seasoning, and paprika; cook 1 min.",
       "Stir in cooked rice; fold to combine thoroughly. Cook 3 min to meld flavors, scraping any bits from the bottom.",
       "Taste, adjust seasoning, and top with scallions before serving."
     ],
-    "macrosPerServing": {"calories": 850, "protein": 68, "carbs": 70, "fat": 33},
+    "macrosPerServing": {
+      "calories": 850,
+      "protein": 68,
+      "carbs": 70,
+      "fat": 33
+    },
     "disliked": false
   },
   {
@@ -101,29 +242,72 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["stovetop"],
+    "equipment": [
+      "stovetop"
+    ],
     "prepTimeMinutes": 30,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 12, "unit": "oz", "item": "boneless skinless chicken breast, sliced into strips"},
-      {"quantity": 6, "unit": "oz", "item": "smoked pork sausage, sliced on the bias"},
-      {"quantity": 1, "unit": "whole", "item": "red bell pepper, sliced"},
-      {"quantity": 1, "unit": "whole", "item": "yellow onion, sliced"},
-      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
-      {"quantity": 1, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"}
+      {
+        "quantity": 12,
+        "unit": "oz",
+        "item": "boneless skinless chicken breast, sliced into strips"
+      },
+      {
+        "quantity": 6,
+        "unit": "oz",
+        "item": "smoked pork sausage, sliced on the bias"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "red bell pepper, sliced"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "yellow onion, sliced"
+      },
+      {
+        "quantity": 3,
+        "unit": "clove",
+        "item": "garlic, minced"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      }
     ],
     "instructions": [
       "Toss chicken strips with Cajun seasoning and paprika. Heat olive oil in a large skillet over medium-high.",
-      "Cook chicken 5–6 min until golden and cooked through; remove. Add sausage and cook 3 min; remove.",
-      "Sauté onion and bell pepper in the same skillet 4 min until softened. Add garlic; cook 1 min.",
+      "Cook chicken 5\u20136 min until golden and cooked through; remove. Add sausage and cook 3 min; remove.",
+      "Saut\u00e9 onion and bell pepper in the same skillet 4 min until softened. Add garlic; cook 1 min.",
       "Return chicken and sausage; toss to combine and heat through 2 min.",
       "Serve over brown rice."
     ],
-    "macrosPerServing": {"calories": 855, "protein": 74, "carbs": 58, "fat": 36},
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 74,
+      "carbs": 58,
+      "fat": 36
+    },
     "disliked": false
   },
   {
@@ -132,29 +316,72 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["oven"],
+    "equipment": [
+      "oven"
+    ],
     "prepTimeMinutes": 40,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 2, "unit": "whole", "item": "bone-in pork loin chops, about 8 oz each"},
-      {"quantity": 1, "unit": "tbsp", "item": "Creole seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "whole", "item": "yellow onion, sliced"},
-      {"quantity": 1, "unit": "whole", "item": "green bell pepper, sliced"},
-      {"quantity": 1, "unit": "can", "item": "diced tomatoes with green chiles (10 oz)"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"}
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "bone-in pork loin chops, about 8 oz each"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "Creole seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "yellow onion, sliced"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "green bell pepper, sliced"
+      },
+      {
+        "quantity": 1,
+        "unit": "can",
+        "item": "diced tomatoes with green chiles (10 oz)"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      }
     ],
     "instructions": [
-      "Preheat oven to 400°F. Pat pork chops dry; rub all over with Creole seasoning, paprika, and garlic powder.",
+      "Preheat oven to 400\u00b0F. Pat pork chops dry; rub all over with Creole seasoning, paprika, and garlic powder.",
       "Heat olive oil in an oven-safe skillet over high heat; sear chops 2 min per side until well-browned.",
       "Scatter onion and bell pepper around chops; pour diced tomatoes over everything.",
-      "Transfer skillet to oven; bake 22–25 min until internal temp reaches 145°F.",
+      "Transfer skillet to oven; bake 22\u201325 min until internal temp reaches 145\u00b0F.",
       "Rest 3 min. Serve over brown rice with pan juices spooned over top."
     ],
-    "macrosPerServing": {"calories": 865, "protein": 66, "carbs": 60, "fat": 40},
+    "macrosPerServing": {
+      "calories": 865,
+      "protein": 66,
+      "carbs": 60,
+      "fat": 40
+    },
     "disliked": false
   },
   {
@@ -163,29 +390,72 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["oven"],
+    "equipment": [
+      "oven"
+    ],
     "prepTimeMinutes": 40,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 16, "unit": "oz", "item": "ground turkey, 93% lean"},
-      {"quantity": 1, "unit": "whole", "item": "egg, beaten"},
-      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning, divided"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "can", "item": "red kidney beans, drained and rinsed (15 oz)"},
-      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
-      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"}
+      {
+        "quantity": 16,
+        "unit": "oz",
+        "item": "ground turkey, 93% lean"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "egg, beaten"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Cajun seasoning, divided"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "can",
+        "item": "red kidney beans, drained and rinsed (15 oz)"
+      },
+      {
+        "quantity": 1,
+        "unit": "can",
+        "item": "diced tomatoes (14.5 oz)"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "yellow onion, diced"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      }
     ],
     "instructions": [
-      "Preheat oven to 400°F. Combine turkey, egg, 1 tbsp Cajun seasoning, and garlic powder; form into 12 even meatballs.",
+      "Preheat oven to 400\u00b0F. Combine turkey, egg, 1 tbsp Cajun seasoning, and garlic powder; form into 12 even meatballs.",
       "Place on a foil-lined baking sheet; bake 20 min until cooked through and lightly browned.",
-      "Meanwhile, sauté onion in a skillet 4 min. Add remaining Cajun seasoning, cayenne, diced tomatoes, and red beans; simmer 10 min.",
+      "Meanwhile, saut\u00e9 onion in a skillet 4 min. Add remaining Cajun seasoning, cayenne, diced tomatoes, and red beans; simmer 10 min.",
       "Nestle baked meatballs into the sauce; simmer 5 min to meld flavors.",
       "Serve over brown rice."
     ],
-    "macrosPerServing": {"calories": 855, "protein": 70, "carbs": 62, "fat": 36},
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 70,
+      "carbs": 62,
+      "fat": 36
+    },
     "disliked": false
   },
   {
@@ -194,58 +464,144 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["oven"],
+    "equipment": [
+      "oven"
+    ],
     "prepTimeMinutes": 45,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 4, "unit": "whole", "item": "bone-in skin-on chicken thighs, about 5 oz each"},
-      {"quantity": 2, "unit": "tbsp", "item": "Creole seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"},
-      {"quantity": 2, "unit": "whole", "item": "scallions, thinly sliced"}
+      {
+        "quantity": 4,
+        "unit": "whole",
+        "item": "bone-in skin-on chicken thighs, about 5 oz each"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Creole seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 4,
+        "unit": "clove",
+        "item": "garlic, minced"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "lemon, juiced"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "scallions, thinly sliced"
+      }
     ],
     "instructions": [
-      "Preheat oven to 425°F. Pat chicken thighs dry; rub with olive oil, Creole seasoning, paprika, cayenne, and garlic.",
+      "Preheat oven to 425\u00b0F. Pat chicken thighs dry; rub with olive oil, Creole seasoning, paprika, cayenne, and garlic.",
       "Place skin-side up on a rack set over a foil-lined baking sheet.",
-      "Squeeze lemon juice over chicken; roast 30–35 min until skin is deep golden and internal temp reaches 165°F.",
+      "Squeeze lemon juice over chicken; roast 30\u201335 min until skin is deep golden and internal temp reaches 165\u00b0F.",
       "Rest 5 min. Serve over brown rice topped with scallions."
     ],
-    "macrosPerServing": {"calories": 870, "protein": 72, "carbs": 55, "fat": 40},
+    "macrosPerServing": {
+      "calories": 870,
+      "protein": 72,
+      "carbs": 55,
+      "fat": 40
+    },
     "disliked": false
   },
   {
     "id": "cajun2-af-blackened-salmon",
-    "title": "Air Fryer Blackened Salmon",
+    "title": "Air Fryer Creole Blackened Salmon",
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["airfryer"],
+    "equipment": [
+      "airfryer"
+    ],
     "prepTimeMinutes": 25,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 2, "unit": "whole", "item": "salmon fillets, 8 oz each, skin-on"},
-      {"quantity": 2, "unit": "tbsp", "item": "blackening seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "whole", "item": "lemon, cut into wedges"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"},
-      {"quantity": 2, "unit": "whole", "item": "scallions, thinly sliced"}
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "salmon fillets, 8 oz each, skin-on"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "blackening seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "lemon, cut into wedges"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "scallions, thinly sliced"
+      }
     ],
     "instructions": [
       "Pat salmon dry; brush flesh side with olive oil. Mix blackening seasoning, paprika, garlic powder, and cayenne; press firmly onto flesh side.",
-      "Preheat air fryer to 400°F for 3 min.",
-      "Place salmon skin-side down in basket; air fry 10–12 min until crust is dark and fish flakes easily at the thickest point.",
+      "Preheat air fryer to 400\u00b0F for 3 min.",
+      "Place salmon skin-side down in basket; air fry 10\u201312 min until crust is dark and fish flakes easily at the thickest point.",
       "Serve over brown rice garnished with scallions and lemon wedges."
     ],
-    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 52, "fat": 44},
+    "macrosPerServing": {
+      "calories": 875,
+      "protein": 68,
+      "carbs": 52,
+      "fat": 44
+    },
     "disliked": false
   },
   {
@@ -254,27 +610,66 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["airfryer"],
+    "equipment": [
+      "airfryer"
+    ],
     "prepTimeMinutes": 35,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 1, "unit": "lb", "item": "pork tenderloin, trimmed"},
-      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "whole", "item": "red bell pepper, sliced"},
-      {"quantity": 1, "unit": "whole", "item": "yellow onion, sliced"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"}
+      {
+        "quantity": 1,
+        "unit": "lb",
+        "item": "pork tenderloin, trimmed"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "red bell pepper, sliced"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "yellow onion, sliced"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      }
     ],
     "instructions": [
       "Cut tenderloin in half crosswise. Coat with olive oil, Cajun seasoning, paprika, and garlic powder.",
-      "Preheat air fryer to 375°F. Spread onion and bell pepper in basket; place pork pieces on top.",
-      "Cook 20–22 min, flipping pork halfway through, until internal temp reaches 145°F.",
+      "Preheat air fryer to 375\u00b0F. Spread onion and bell pepper in basket; place pork pieces on top.",
+      "Cook 20\u201322 min, flipping pork halfway through, until internal temp reaches 145\u00b0F.",
       "Rest 3 min, then slice into medallions. Serve over brown rice with the roasted vegetables."
     ],
-    "macrosPerServing": {"calories": 860, "protein": 74, "carbs": 56, "fat": 38},
+    "macrosPerServing": {
+      "calories": 860,
+      "protein": 74,
+      "carbs": 56,
+      "fat": 38
+    },
     "disliked": false
   },
   {
@@ -283,27 +678,66 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["airfryer"],
+    "equipment": [
+      "airfryer"
+    ],
     "prepTimeMinutes": 35,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 6, "unit": "whole", "item": "chicken drumsticks"},
-      {"quantity": 2, "unit": "tbsp", "item": "Creole seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"},
-      {"quantity": 2, "unit": "whole", "item": "scallions, thinly sliced"}
+      {
+        "quantity": 6,
+        "unit": "whole",
+        "item": "chicken drumsticks"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Creole seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 3,
+        "unit": "clove",
+        "item": "garlic, minced"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "scallions, thinly sliced"
+      }
     ],
     "instructions": [
       "Pat drumsticks dry; toss with olive oil, Creole seasoning, cayenne, paprika, and minced garlic until evenly coated.",
-      "Preheat air fryer to 400°F. Arrange drumsticks in a single layer in basket.",
-      "Cook 25 min, turning once halfway through, until skin is crispy and internal temp reaches 165°F.",
+      "Preheat air fryer to 400\u00b0F. Arrange drumsticks in a single layer in basket.",
+      "Cook 25 min, turning once halfway through, until skin is crispy and internal temp reaches 165\u00b0F.",
       "Serve over brown rice topped with scallions."
     ],
-    "macrosPerServing": {"calories": 865, "protein": 70, "carbs": 52, "fat": 42},
+    "macrosPerServing": {
+      "calories": 865,
+      "protein": 70,
+      "carbs": 52,
+      "fat": 42
+    },
     "disliked": false
   },
   {
@@ -312,27 +746,66 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["airfryer"],
+    "equipment": [
+      "airfryer"
+    ],
     "prepTimeMinutes": 25,
     "dayType": "weeknight",
     "servings": 2,
     "ingredients": [
-      {"quantity": 2, "unit": "whole", "item": "catfish fillets, 8 oz each"},
-      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"},
-      {"quantity": 2, "unit": "whole", "item": "scallions, thinly sliced"}
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "catfish fillets, 8 oz each"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "lemon, juiced"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "scallions, thinly sliced"
+      }
     ],
     "instructions": [
       "Pat catfish dry; brush with olive oil and lemon juice. Coat both sides evenly with Cajun seasoning, paprika, and garlic powder.",
-      "Preheat air fryer to 400°F.",
-      "Place fillets in basket; cook 12–14 min, flipping halfway through, until fish flakes easily with a fork.",
+      "Preheat air fryer to 400\u00b0F.",
+      "Place fillets in basket; cook 12\u201314 min, flipping halfway through, until fish flakes easily with a fork.",
       "Serve over brown rice with scallions."
     ],
-    "macrosPerServing": {"calories": 850, "protein": 66, "carbs": 60, "fat": 38},
+    "macrosPerServing": {
+      "calories": 850,
+      "protein": 66,
+      "carbs": 60,
+      "fat": 38
+    },
     "disliked": false
   },
   {
@@ -341,27 +814,66 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["smoker"],
+    "equipment": [
+      "smoker"
+    ],
     "prepTimeMinutes": 45,
     "dayType": "either",
     "servings": 2,
     "ingredients": [
-      {"quantity": 1, "unit": "lb", "item": "beef brisket flat, sliced into 1-inch strips"},
-      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 1, "unit": "tbsp", "item": "Worcestershire sauce"},
-      {"quantity": 0, "unit": "", "item": "black pepper, to taste"},
-      {"quantity": 1, "unit": "cup", "item": "cooked brown rice, for serving"}
+      {
+        "quantity": 1,
+        "unit": "lb",
+        "item": "beef brisket flat, sliced into 1-inch strips"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "Worcestershire sauce"
+      },
+      {
+        "quantity": 0,
+        "unit": "",
+        "item": "black pepper, to taste"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": "cooked brown rice, for serving"
+      }
     ],
     "instructions": [
       "Toss brisket strips with Cajun seasoning, paprika, garlic powder, cayenne, Worcestershire sauce, and black pepper. Rest 10 min.",
-      "Preheat smoker to 275°F loaded with hickory or pecan chips.",
-      "Arrange strips on grate in a single layer; smoke 30–35 min until edges are caramelized and internal temp reaches 145°F.",
+      "Preheat smoker to 275\u00b0F loaded with hickory or pecan chips.",
+      "Arrange strips on grate in a single layer; smoke 30\u201335 min until edges are caramelized and internal temp reaches 145\u00b0F.",
       "Rest 5 min, then serve over brown rice."
     ],
-    "macrosPerServing": {"calories": 885, "protein": 72, "carbs": 50, "fat": 44},
+    "macrosPerServing": {
+      "calories": 885,
+      "protein": 72,
+      "carbs": 50,
+      "fat": 44
+    },
     "disliked": false
   },
   {
@@ -370,27 +882,66 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["smoker"],
+    "equipment": [
+      "smoker"
+    ],
     "prepTimeMinutes": 45,
     "dayType": "either",
     "servings": 2,
     "ingredients": [
-      {"quantity": 2, "unit": "lb", "item": "chicken wings, split at joint, tips removed"},
-      {"quantity": 2, "unit": "tbsp", "item": "Creole seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
-      {"quantity": 2, "unit": "whole", "item": "scallions, thinly sliced"}
+      {
+        "quantity": 2,
+        "unit": "lb",
+        "item": "chicken wings, split at joint, tips removed"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Creole seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "whole",
+        "item": "lemon, juiced"
+      },
+      {
+        "quantity": 2,
+        "unit": "whole",
+        "item": "scallions, thinly sliced"
+      }
     ],
     "instructions": [
       "Pat wings dry; toss with olive oil, Creole seasoning, cayenne, paprika, garlic powder, and lemon juice. Rest 10 min.",
-      "Preheat smoker to 275°F with applewood or pecan chips.",
-      "Smoke wings 30–35 min until skin is set and internal temp reaches 165°F.",
-      "Optional: finish over high direct heat 2–3 min per side for crispy skin. Garnish with scallions."
+      "Preheat smoker to 275\u00b0F with applewood or pecan chips.",
+      "Smoke wings 30\u201335 min until skin is set and internal temp reaches 165\u00b0F.",
+      "Optional: finish over high direct heat 2\u20133 min per side for crispy skin. Garnish with scallions."
     ],
-    "macrosPerServing": {"calories": 880, "protein": 68, "carbs": 48, "fat": 46},
+    "macrosPerServing": {
+      "calories": 880,
+      "protein": 68,
+      "carbs": 48,
+      "fat": 46
+    },
     "disliked": false
   },
   {
@@ -399,28 +950,67 @@
     "source": "authored",
     "attribution": null,
     "cuisine": "cajun",
-    "equipment": ["smoker"],
+    "equipment": [
+      "smoker"
+    ],
     "prepTimeMinutes": 45,
     "dayType": "either",
     "servings": 2,
     "ingredients": [
-      {"quantity": 1.5, "unit": "lb", "item": "boneless country-style pork ribs"},
-      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
-      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
-      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
-      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
-      {"quantity": 1, "unit": "tsp", "item": "brown sugar"},
-      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
-      {"quantity": 1, "unit": "can", "item": "red kidney beans, drained and rinsed (15 oz)"}
+      {
+        "quantity": 1.5,
+        "unit": "lb",
+        "item": "boneless country-style pork ribs"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": "Cajun seasoning"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "garlic powder"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "cayenne pepper"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": "brown sugar"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "can",
+        "item": "red kidney beans, drained and rinsed (15 oz)"
+      }
     ],
     "instructions": [
       "Rub pork ribs all over with olive oil, Cajun seasoning, paprika, garlic powder, cayenne, and brown sugar. Rest 10 min.",
-      "Preheat smoker to 275°F with hickory chips.",
-      "Smoke ribs 30–35 min until caramelized on the outside and internal temp reaches 145°F.",
+      "Preheat smoker to 275\u00b0F with hickory chips.",
+      "Smoke ribs 30\u201335 min until caramelized on the outside and internal temp reaches 145\u00b0F.",
       "Meanwhile, warm red beans in a small saucepan with a pinch of Cajun seasoning.",
       "Slice ribs and serve alongside red beans."
     ],
-    "macrosPerServing": {"calories": 855, "protein": 66, "carbs": 52, "fat": 42},
+    "macrosPerServing": {
+      "calories": 855,
+      "protein": 66,
+      "carbs": 52,
+      "fat": 42
+    },
     "disliked": false
   }
 ]

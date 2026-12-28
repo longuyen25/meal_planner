@@ -1,0 +1,483 @@
+[
+  {
+    "id": "ital3-chicken-saltimbocca",
+    "title": "Chicken Saltimbocca with Sage and Prosciutto",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "boneless skinless chicken breast, pounded thin"},
+      {"quantity": 3, "unit": "oz", "item": "prosciutto di Parma, thinly sliced"},
+      {"quantity": 8, "unit": "whole", "item": "fresh sage leaves"},
+      {"quantity": 2, "unit": "tbsp", "item": "all-purpose flour"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 0.5, "unit": "cup", "item": "dry white wine"},
+      {"quantity": 0.5, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 1, "unit": "tbsp", "item": "unsalted butter"},
+      {"quantity": 6, "unit": "oz", "item": "dry orzo"}
+    ],
+    "instructions": [
+      "Lay a slice of prosciutto and a sage leaf over each chicken cutlet; secure with a toothpick. Season lightly with pepper only — prosciutto adds salt.",
+      "Dust both sides lightly with flour. Heat olive oil in a large skillet over medium-high heat; cook chicken prosciutto-side down 3-4 minutes until crisp, then flip and cook 3-4 more minutes until 165F. Remove and set aside.",
+      "Deglaze pan with white wine and simmer 2 minutes, scraping up any brown bits. Add chicken broth and butter; swirl until butter melts into a glossy pan sauce.",
+      "Meanwhile, cook orzo in well-salted boiling water until al dente; drain.",
+      "Divide orzo between plates; top each with saltimbocca and spoon pan sauce over the top."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 72, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ital3-beef-ragu-polenta",
+    "title": "Beef Ragu over Creamy Polenta",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.25, "unit": "lb", "item": "90% lean ground beef"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14 oz)"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, finely diced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 4, "unit": "oz", "item": "dry quick-cook polenta"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large heavy skillet over medium-high heat. Add onion and cook 5 minutes until softened and translucent.",
+      "Add garlic; cook 30 seconds. Add ground beef and brown, breaking it up with a spoon, 6-8 minutes. Drain any excess fat.",
+      "Stir in crushed tomatoes and oregano; season with salt and pepper. Simmer over medium-low heat 15 minutes until sauce is thick and rich.",
+      "While ragu simmers, cook polenta per package directions in salted water until creamy; stir in Parmigiano-Reggiano and season to taste.",
+      "Divide polenta between two bowls; ladle beef ragu generously over the top and serve immediately."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 68, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ital3-tuscan-bean-sausage",
+    "title": "Tuscan White Bean and Pork Sausage Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "Italian pork sausage links, casings removed"},
+      {"quantity": 1, "unit": "can", "item": "cannellini beans (15 oz), drained and rinsed"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14 oz)"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "cup", "item": "baby spinach"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high heat. Add sausage, breaking it into chunks, and cook until browned and cooked through, about 8 minutes.",
+      "Add garlic and Italian seasoning; cook 1 minute until fragrant.",
+      "Stir in cannellini beans, diced tomatoes with their juices, and lemon juice. Simmer 8 minutes until slightly thickened.",
+      "Fold in baby spinach and cook until just wilted, about 2 minutes. Season with salt and pepper.",
+      "Serve directly from the pan as a hearty stew, or over a small portion of crusty bread or polenta."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 70, "carbs": 60, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "ital3-shrimp-arrabbiata-polenta",
+    "title": "Shrimp Arrabbiata over Creamy Polenta",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 18, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14 oz)"},
+      {"quantity": 5, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "red pepper flakes"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 4, "unit": "oz", "item": "dry quick-cook polenta"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"},
+      {"quantity": 0.25, "unit": "cup", "item": "fresh basil, torn"}
+    ],
+    "instructions": [
+      "Cook polenta in salted water per package directions until thick and creamy; stir in Parmigiano-Reggiano, cover, and set aside.",
+      "Heat olive oil in a large skillet over medium-high heat. Add garlic and red pepper flakes; cook 30 seconds until fragrant.",
+      "Pour in crushed tomatoes; season with salt and simmer 8 minutes until sauce tightens slightly.",
+      "Add shrimp to the sauce in a single layer; cook 2-3 minutes per side until pink and just cooked through.",
+      "Divide polenta between two bowls; spoon shrimp arrabbiata over the top and scatter fresh basil over each portion."
+    ],
+    "macrosPerServing": {"calories": 858, "protein": 66, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "ital3-gnocchi-turkey-bolognese",
+    "title": "Gnocchi with Turkey Bolognese",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "shelf-stable potato gnocchi"},
+      {"quantity": 1, "unit": "lb", "item": "ground turkey, 93% lean"},
+      {"quantity": 1, "unit": "can", "item": "crushed tomatoes (14 oz)"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "carrot, finely diced"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high heat. Sauté carrot 3 minutes; add garlic and cook 30 seconds.",
+      "Add ground turkey, breaking it apart; cook 6-8 minutes until no pink remains.",
+      "Stir in crushed tomatoes and Italian seasoning; season with salt and pepper. Simmer 12 minutes, stirring occasionally, until sauce thickens into a Bolognese.",
+      "Meanwhile, cook gnocchi in a large pot of salted boiling water until they float, about 2-3 minutes; drain.",
+      "Fold gnocchi into the turkey Bolognese; divide between two bowls and top with grated Parmigiano-Reggiano."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 70, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "ital3-stuffed-shells-chicken",
+    "title": "Baked Stuffed Shells with Chicken and Ricotta",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 12, "unit": "oz", "item": "ground chicken"},
+      {"quantity": 16, "unit": "whole", "item": "jumbo pasta shells"},
+      {"quantity": 1, "unit": "cup", "item": "part-skim ricotta"},
+      {"quantity": 1.5, "unit": "cup", "item": "marinara sauce"},
+      {"quantity": 3, "unit": "oz", "item": "part-skim mozzarella, shredded"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"}
+    ],
+    "instructions": [
+      "Preheat oven to 375F. Cook pasta shells in salted boiling water 1-2 minutes less than package directions; drain and cool slightly.",
+      "Brown ground chicken in a skillet over medium-high heat with garlic and Italian seasoning; season with salt and pepper. Off heat, stir in ricotta until combined.",
+      "Spread 0.5 cup marinara in the bottom of a 9x13 baking dish. Fill each shell with chicken-ricotta mixture and arrange snugly in the dish.",
+      "Pour remaining marinara over shells; top evenly with shredded mozzarella and grated Parmigiano-Reggiano.",
+      "Cover with foil and bake 20 minutes; uncover and bake 5-8 more minutes until cheese is golden and shells are tender."
+    ],
+    "macrosPerServing": {"calories": 876, "protein": 72, "carbs": 65, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "ital3-chicken-florentine-bake",
+    "title": "Chicken Florentine Bake",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "boneless skinless chicken breast"},
+      {"quantity": 4, "unit": "cup", "item": "fresh baby spinach"},
+      {"quantity": 0.5, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 0.25, "unit": "cup", "item": "heavy cream"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "oz", "item": "part-skim mozzarella, shredded"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"},
+      {"quantity": 6, "unit": "oz", "item": "dry orzo"},
+      {"quantity": 1, "unit": "tbsp", "item": "extra-virgin olive oil"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Season chicken breasts with salt and pepper; rub with olive oil and half the garlic. Place in a greased baking dish.",
+      "Whisk together chicken broth and heavy cream; pour around the chicken. Top each breast with shredded mozzarella and Parmigiano-Reggiano.",
+      "Bake uncovered 25-28 minutes until chicken reaches 165F and cheese is golden.",
+      "Meanwhile, cook orzo in salted water until al dente; drain and toss with remaining garlic and a drizzle of olive oil.",
+      "Scatter baby spinach over and around chicken in the last 3 minutes of baking until wilted. Serve chicken and pan juices over orzo."
+    ],
+    "macrosPerServing": {"calories": 874, "protein": 74, "carbs": 60, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "ital3-pork-chops-tomato-olive",
+    "title": "Baked Pork Chops in Tomato-Olive Sauce",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "bone-in pork chops (2 chops)"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14 oz)"},
+      {"quantity": 0.5, "unit": "cup", "item": "pitted green olives, halved"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 6, "unit": "oz", "item": "dry orzo"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Season pork chops generously with salt, pepper, and oregano.",
+      "Heat olive oil in an oven-safe skillet over medium-high heat; sear pork chops 2-3 minutes per side until golden.",
+      "Add garlic to the pan and cook 30 seconds. Stir in diced tomatoes, olives, and lemon juice; bring to a brief simmer.",
+      "Transfer skillet to the oven; bake 18-20 minutes until pork registers 145F.",
+      "Meanwhile, cook orzo in salted water until al dente; drain. Serve pork chops and tomato-olive sauce over orzo."
+    ],
+    "macrosPerServing": {"calories": 858, "protein": 68, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ital3-chicken-marsala-polenta",
+    "title": "Baked Chicken Marsala with Polenta",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "boneless skinless chicken breast, sliced thin"},
+      {"quantity": 0.75, "unit": "cup", "item": "dry Marsala wine"},
+      {"quantity": 0.5, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, thinly sliced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 4, "unit": "oz", "item": "dry quick-cook polenta"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"}
+    ],
+    "instructions": [
+      "Preheat oven to 375F. Season chicken with salt and pepper.",
+      "Heat olive oil in an oven-safe skillet over medium-high heat; sear chicken 2-3 minutes per side until golden. Remove and set aside.",
+      "In the same skillet, sauté onion 5 minutes until softened. Add garlic and cook 30 seconds. Pour in Marsala and chicken broth; bring to a simmer, scraping up any brown bits.",
+      "Return chicken to the pan; transfer skillet to the oven and bake 15-18 minutes until chicken reaches 165F and sauce has reduced by a third.",
+      "While chicken finishes, prepare polenta per package directions in salted water; stir in Parmigiano-Reggiano. Serve chicken and Marsala sauce over polenta."
+    ],
+    "macrosPerServing": {"calories": 868, "protein": 70, "carbs": 64, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ital3-airfryer-prosciutto-chicken",
+    "title": "Air Fryer Prosciutto-Wrapped Chicken Thighs with Lemon-Caper Orzo",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 4, "unit": "oz", "item": "prosciutto di Parma, thinly sliced"},
+      {"quantity": 6, "unit": "oz", "item": "dry orzo"},
+      {"quantity": 3, "unit": "tbsp", "item": "capers, drained"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced and zested"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.25, "unit": "cup", "item": "fresh parsley, chopped"}
+    ],
+    "instructions": [
+      "Wrap each chicken thigh tightly with prosciutto slices, overlapping slightly; secure with a toothpick if needed. Season with pepper only.",
+      "Preheat air fryer to 400F. Place prosciutto-wrapped thighs in the basket without overlapping; air fry 16-18 minutes, flipping once halfway, until prosciutto is crisp and chicken reaches 165F.",
+      "Meanwhile, cook orzo in well-salted boiling water until al dente; drain.",
+      "Toss hot orzo with olive oil, garlic, capers, lemon juice, and lemon zest; fold in fresh parsley.",
+      "Divide lemon-caper orzo between plates; remove toothpicks and place prosciutto-wrapped thighs on top."
+    ],
+    "macrosPerServing": {"calories": 862, "protein": 72, "carbs": 56, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "ital3-airfryer-sausage-gnocchi",
+    "title": "Air Fryer Italian Pork Sausage and Gnocchi",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "Italian pork sausage links"},
+      {"quantity": 14, "unit": "oz", "item": "shelf-stable potato gnocchi"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers, cut into chunks"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat air fryer to 380F. Toss gnocchi and bell peppers with olive oil, garlic, Italian seasoning, salt, and pepper.",
+      "Place sausage links in the air fryer basket; cook 8 minutes. Flip sausages and add the seasoned gnocchi and peppers around them.",
+      "Continue cooking 8-10 minutes, shaking the basket halfway, until sausages reach 165F and gnocchi are golden and slightly crispy.",
+      "Slice sausages into rounds; toss together with the gnocchi and peppers in the basket. Adjust seasoning.",
+      "Divide between two plates and top with grated Parmigiano-Reggiano."
+    ],
+    "macrosPerServing": {"calories": 878, "protein": 73, "carbs": 62, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "ital3-airfryer-tilapia-milanese",
+    "title": "Air Fryer Tilapia Milanese with Tomato-Basil Salad",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "tilapia fillets"},
+      {"quantity": 1, "unit": "whole", "item": "egg, beaten"},
+      {"quantity": 0.5, "unit": "cup", "item": "panko breadcrumbs"},
+      {"quantity": 3, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"},
+      {"quantity": 3, "unit": "whole", "item": "Roma tomatoes, diced"},
+      {"quantity": 0.5, "unit": "cup", "item": "fresh basil, torn"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"}
+    ],
+    "instructions": [
+      "Preheat air fryer to 400F. Combine panko and Parmigiano-Reggiano in a shallow dish.",
+      "Season tilapia with salt and pepper; dip each fillet in beaten egg, then press firmly into the panko mixture to coat both sides.",
+      "Spray air fryer basket with cooking spray; air fry tilapia 10-12 minutes, flipping once halfway, until golden and fish reaches 145F.",
+      "While fish cooks, toss diced tomatoes with basil, 1 tbsp olive oil, half the lemon juice, salt, and pepper.",
+      "Plate tilapia cutlets; top each with fresh tomato-basil salad and drizzle remaining olive oil and lemon juice over the plate."
+    ],
+    "macrosPerServing": {"calories": 864, "protein": 71, "carbs": 60, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "ital3-airfryer-beef-meatballs",
+    "title": "Air Fryer Beef Meatballs with Tomato Sauce over Penne",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.25, "unit": "lb", "item": "90% lean ground beef"},
+      {"quantity": 1, "unit": "whole", "item": "egg"},
+      {"quantity": 3, "unit": "tbsp", "item": "Italian breadcrumbs"},
+      {"quantity": 3, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "can", "item": "marinara sauce (24 oz)"},
+      {"quantity": 6, "unit": "oz", "item": "dry penne pasta"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"}
+    ],
+    "instructions": [
+      "Combine ground beef, egg, breadcrumbs, 2 tbsp Parmigiano-Reggiano, half the garlic, Italian seasoning, salt, and pepper; mix until just combined and form into 12 equal meatballs.",
+      "Preheat air fryer to 380F. Arrange meatballs in a single layer; air fry 12-14 minutes, shaking halfway, until golden and internal temperature reaches 160F.",
+      "Meanwhile, cook penne in well-salted boiling water until al dente; drain.",
+      "Warm marinara sauce with remaining garlic in a saucepan over medium-low heat; add cooked meatballs and simmer 3 minutes.",
+      "Serve meatballs and sauce over penne; top with remaining grated Parmigiano-Reggiano."
+    ],
+    "macrosPerServing": {"calories": 871, "protein": 69, "carbs": 66, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ital3-smoked-chicken-gremolata",
+    "title": "Smoked Chicken Breast with Gremolata and Cannellini Beans",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "boneless skinless chicken breast"},
+      {"quantity": 1, "unit": "can", "item": "cannellini beans (15 oz), drained and rinsed"},
+      {"quantity": 0.25, "unit": "cup", "item": "fresh flat-leaf parsley, minced"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, zested and juiced"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "Italian seasoning"},
+      {"quantity": 0.5, "unit": "cup", "item": "low-sodium chicken broth"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275F using applewood or cherry wood chips. Rub chicken with 1 tbsp olive oil, half the garlic, Italian seasoning, salt, and pepper.",
+      "Smoke chicken 25-30 minutes until internal temperature reaches 165F. Rest 5 minutes before slicing.",
+      "While chicken smokes, make gremolata: combine parsley, lemon zest, and remaining garlic in a small bowl; set aside.",
+      "Warm cannellini beans in a small saucepan with remaining olive oil, chicken broth, and lemon juice over medium heat 5 minutes, lightly mashing some beans for creaminess.",
+      "Slice chicken and serve over beans; top each plate generously with gremolata."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 72, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ital3-smoked-beef-sirloin",
+    "title": "Smoked Beef Sirloin with Rosemary-Garlic Polenta",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "beef sirloin steak"},
+      {"quantity": 4, "unit": "oz", "item": "dry quick-cook polenta"},
+      {"quantity": 2, "unit": "tbsp", "item": "Parmigiano-Reggiano, grated"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tsp", "item": "fresh rosemary, finely chopped"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat smoker to 250F using oak or cherry wood chips. Rub sirloin all over with 1 tbsp olive oil, half the garlic, rosemary, salt, and pepper.",
+      "Smoke sirloin 25-35 minutes until internal temperature reaches 130-135F for medium-rare or 145F for medium. Rest 8 minutes before slicing.",
+      "While steak rests, cook polenta per package directions in salted water until creamy; stir in Parmigiano-Reggiano, remaining garlic, and remaining olive oil. Season to taste.",
+      "Thinly slice sirloin against the grain; fan over polenta and drizzle lemon juice over the steak before serving."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 74, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "ital3-smoked-pork-chops-fennel",
+    "title": "Smoked Pork Chops with Fennel and Orzo",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "italian",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "bone-in pork chops (2 large)"},
+      {"quantity": 1, "unit": "whole", "item": "fennel bulb, thinly sliced"},
+      {"quantity": 6, "unit": "oz", "item": "dry orzo"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "extra-virgin olive oil"},
+      {"quantity": 1, "unit": "tsp", "item": "fennel seeds, crushed"},
+      {"quantity": 1, "unit": "whole", "item": "lemon, juiced and zested"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275F using applewood chips. Season pork chops with fennel seeds, garlic, salt, and pepper; brush with 1 tbsp olive oil.",
+      "Smoke pork chops 25-30 minutes until internal temperature reaches 145F. Rest 5 minutes.",
+      "Meanwhile, cook orzo in salted boiling water until al dente; drain and toss with remaining olive oil, lemon juice, and lemon zest.",
+      "While orzo cooks, sauté fennel slices in a small skillet with a splash of water over medium heat 5-6 minutes until tender and lightly caramelized; season with salt and pepper.",
+      "Fold sautéed fennel into the orzo; divide between two plates and top with smoked pork chops."
+    ],
+    "macrosPerServing": {"calories": 852, "protein": 65, "carbs": 70, "fat": 33},
+    "disliked": false
+  }
+]

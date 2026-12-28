@@ -1,0 +1,416 @@
+[
+  {
+    "id": "amer2-smoked-beef-short-ribs",
+    "title": "Smoked Beef Short Ribs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 360,
+    "dayType": "weekend",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 3, "unit": "lb", "item": "bone-in beef short ribs"},
+      {"quantity": 2, "unit": "tbsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tbsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "coarsely ground black pepper"},
+      {"quantity": 1, "unit": "tbsp", "item": "kosher salt"},
+      {"quantity": 1, "unit": "tsp", "item": "onion powder"},
+      {"quantity": 2, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 2, "unit": "cup", "item": "shredded cabbage and carrot coleslaw mix"},
+      {"quantity": 2, "unit": "tbsp", "item": "mayonnaise"}
+    ],
+    "instructions": [
+      "Preheat smoker to 250°F using oak or hickory wood.",
+      "Mix paprika, garlic powder, black pepper, salt, and onion powder; rub thoroughly over all surfaces of the short ribs.",
+      "Place ribs bone-side down in smoker and smoke for 3 hours, then spritz every 45 minutes with apple cider vinegar.",
+      "Continue smoking 2–3 more hours until bark is set and internal temperature reaches 200–205°F and ribs are probe-tender.",
+      "Rest ribs loosely tented with foil for 30 minutes. Meanwhile toss coleslaw mix with mayonnaise and a pinch of salt.",
+      "Serve short ribs with slaw on the side."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 68, "carbs": 40, "fat": 48},
+    "disliked": false
+  },
+  {
+    "id": "amer2-smoked-pork-tenderloin",
+    "title": "Smoked Pork Tenderloin with Sweet Potato",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "pork tenderloin"},
+      {"quantity": 1, "unit": "tbsp", "item": "brown sugar"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"},
+      {"quantity": 2, "unit": "whole", "item": "medium sweet potatoes"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275°F. Pierce sweet potatoes with a fork, rub with olive oil, and wrap in foil.",
+      "Mix brown sugar, smoked paprika, garlic powder, salt, and pepper; rub evenly over pork tenderloin.",
+      "Place tenderloin and foil-wrapped sweet potatoes in smoker simultaneously.",
+      "Smoke until pork reaches 145°F internal temperature, about 35–40 minutes; sweet potatoes will be tender at the same time.",
+      "Rest pork 5 minutes before slicing; serve alongside sweet potatoes."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 70, "carbs": 50, "fat": 42},
+    "disliked": false
+  },
+  {
+    "id": "amer2-smoked-salmon-fillets",
+    "title": "Smoked Salmon Fillets with Dill Cream Sauce",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "skin-on salmon fillets"},
+      {"quantity": 1, "unit": "tbsp", "item": "brown sugar"},
+      {"quantity": 1, "unit": "tsp", "item": "kosher salt"},
+      {"quantity": 1, "unit": "tsp", "item": "black pepper"},
+      {"quantity": 0, "unit": "", "item": "fresh dill to taste"},
+      {"quantity": 4, "unit": "tbsp", "item": "sour cream"},
+      {"quantity": 1, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "cup", "item": "fresh asparagus spears"}
+    ],
+    "instructions": [
+      "Preheat smoker to 225°F using alder or cherry wood.",
+      "Combine brown sugar, salt, and pepper; pat onto the flesh side of each salmon fillet.",
+      "Place salmon skin-side down on smoker grates; lay asparagus alongside and drizzle with a little oil and salt.",
+      "Smoke until salmon reaches 145°F internal temperature and asparagus is tender, about 30–35 minutes.",
+      "Mix sour cream, minced garlic, and chopped fresh dill for sauce; serve alongside salmon and asparagus."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 68, "carbs": 20, "fat": 56},
+    "disliked": false
+  },
+  {
+    "id": "amer2-smoked-chicken-quarters",
+    "title": "Smoked Chicken Leg Quarters",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken leg quarters"},
+      {"quantity": 1, "unit": "tbsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "onion powder"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "frozen corn kernels, thawed"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275°F using hickory or pecan wood.",
+      "Pat chicken dry; rub with olive oil, paprika, garlic powder, onion powder, salt, and pepper.",
+      "Smoke chicken skin-side up until internal temperature reaches 175°F, about 35–40 minutes.",
+      "While chicken rests, warm corn and black beans together in a small pan over medium heat with salt and pepper.",
+      "Serve chicken quarters over the corn and black bean mix."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 30, "fat": 52},
+    "disliked": false
+  },
+  {
+    "id": "amer2-salisbury-steak",
+    "title": "Salisbury Steak with Onion Gravy",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "80/20 ground beef"},
+      {"quantity": 1, "unit": "whole", "item": "medium yellow onion, thinly sliced"},
+      {"quantity": 1, "unit": "cup", "item": "low-sodium beef broth"},
+      {"quantity": 1, "unit": "tbsp", "item": "Worcestershire sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "cornstarch"},
+      {"quantity": 1, "unit": "tbsp", "item": "butter"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Season ground beef with salt and pepper; form into two oval patties about 3/4-inch thick.",
+      "Heat a skillet over medium-high heat; cook patties 4 minutes per side until browned. Transfer to a plate.",
+      "In the same skillet, melt butter and sauté onion over medium heat for 8 minutes until caramelized.",
+      "Whisk cornstarch into beef broth, pour into skillet with Worcestershire sauce, and bring to a simmer, stirring until thickened, about 3 minutes.",
+      "Return patties to skillet; simmer in gravy 5 minutes until cooked through and serve hot."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 36, "fat": 48},
+    "disliked": false
+  },
+  {
+    "id": "amer2-turkey-chili",
+    "title": "Hearty Turkey Chili",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "ground turkey (93% lean)"},
+      {"quantity": 1, "unit": "can", "item": "kidney beans, drained and rinsed"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes"},
+      {"quantity": 1, "unit": "whole", "item": "medium green bell pepper, diced"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "chili powder"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Heat a large pot over medium-high heat; brown ground turkey, breaking it up, until cooked through, about 6 minutes. Drain excess fat.",
+      "Add garlic and bell pepper; sauté 3 minutes until softened.",
+      "Stir in chili powder and cumin; toast 1 minute.",
+      "Add diced tomatoes with their juices and kidney beans; bring to a boil, then reduce heat and simmer 20 minutes, stirring occasionally.",
+      "Season with salt and pepper and serve hot."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 72, "carbs": 52, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "amer2-buffalo-chicken-skillet",
+    "title": "Buffalo Chicken Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken breast, cut into 1-inch cubes"},
+      {"quantity": 4, "unit": "tbsp", "item": "hot sauce (Frank's RedHot or similar)"},
+      {"quantity": 2, "unit": "tbsp", "item": "butter"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "cup", "item": "diced celery and onion mix"},
+      {"quantity": 2, "unit": "oz", "item": "blue cheese dressing"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Season chicken cubes with salt and pepper.",
+      "Heat olive oil in a large skillet over medium-high heat; cook chicken in a single layer 4 minutes per side until golden and cooked through, then remove and set aside.",
+      "In the same skillet, melt butter; sauté garlic and the celery-onion mix 4 minutes until softened.",
+      "Reduce heat to medium; return chicken and add hot sauce, tossing to coat and cooking 2 minutes until sauce clings.",
+      "Drizzle with blue cheese dressing before serving."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 72, "carbs": 36, "fat": 46},
+    "disliked": false
+  },
+  {
+    "id": "amer2-philly-steak-bowl",
+    "title": "Philly-Style Steak Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "ribeye or sirloin steak, thinly sliced"},
+      {"quantity": 1, "unit": "whole", "item": "green bell pepper, thinly sliced"},
+      {"quantity": 1, "unit": "whole", "item": "medium yellow onion, thinly sliced"},
+      {"quantity": 3, "unit": "oz", "item": "provolone cheese, sliced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "Worcestershire sauce"},
+      {"quantity": 1, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Season steak slices with salt, pepper, and Worcestershire sauce.",
+      "Heat olive oil in a cast-iron skillet over high heat; cook steak in batches 1–2 minutes per side until browned, then remove and set aside.",
+      "In the same skillet over medium heat, sauté onion and bell pepper until soft and lightly charred, about 8 minutes.",
+      "Return steak to skillet, mix with vegetables, then lay provolone over the top and cover 1 minute to melt.",
+      "Divide rice into bowls and top with the steak, pepper-onion mix, and melted provolone."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 70, "carbs": 30, "fat": 52},
+    "disliked": false
+  },
+  {
+    "id": "amer2-oven-bbq-chicken-thighs",
+    "title": "Oven-Baked BBQ Chicken Thighs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "bone-in skin-on chicken thighs"},
+      {"quantity": 4, "unit": "tbsp", "item": "tomato-based BBQ sauce"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"},
+      {"quantity": 2, "unit": "cup", "item": "broccoli florets"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Pat chicken thighs dry; season with smoked paprika, garlic powder, salt, and pepper.",
+      "Place chicken skin-side up on a foil-lined baking sheet; bake 20 minutes.",
+      "Toss broccoli with olive oil, salt, and pepper; add to baking sheet alongside chicken.",
+      "Brush chicken generously with BBQ sauce; return to oven 15 minutes until chicken reaches 175°F internally and broccoli is roasted.",
+      "Serve immediately."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 38, "fat": 46},
+    "disliked": false
+  },
+  {
+    "id": "amer2-oven-bbq-meatballs",
+    "title": "Oven-Baked BBQ Meatballs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 12, "unit": "oz", "item": "90/10 ground beef"},
+      {"quantity": 8, "unit": "oz", "item": "ground turkey (93% lean)"},
+      {"quantity": 1, "unit": "whole", "item": "egg"},
+      {"quantity": 3, "unit": "tbsp", "item": "panko breadcrumbs"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 5, "unit": "tbsp", "item": "tomato-based BBQ sauce, divided"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F; line a baking sheet with foil and spray lightly with cooking spray.",
+      "Mix ground beef, ground turkey, egg, breadcrumbs, garlic powder, 2 tablespoons BBQ sauce, salt, and pepper until just combined.",
+      "Roll into 16 equal meatballs (about 1.5 inches each) and arrange on baking sheet.",
+      "Bake 15 minutes; brush remaining BBQ sauce over meatballs and bake another 8 minutes until cooked through and glazed.",
+      "Rest 5 minutes before serving."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 42, "fat": 44},
+    "disliked": false
+  },
+  {
+    "id": "amer2-oven-country-ribs",
+    "title": "Oven-Braised Country-Style Pork Ribs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "boneless country-style pork ribs"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"},
+      {"quantity": 4, "unit": "tbsp", "item": "tomato-based BBQ sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 1, "unit": "cup", "item": "low-sodium chicken broth"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F; season pork ribs with smoked paprika, garlic powder, salt, and pepper.",
+      "Place ribs in a baking dish; pour chicken broth and apple cider vinegar around (not over) the ribs.",
+      "Cover tightly with foil and bake 25 minutes until nearly tender.",
+      "Uncover, brush BBQ sauce generously over ribs, and return to oven uncovered 10 minutes until glazed and caramelized.",
+      "Rest 5 minutes before serving."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 68, "carbs": 26, "fat": 54},
+    "disliked": false
+  },
+  {
+    "id": "amer2-af-blackened-salmon",
+    "title": "Air Fryer Blackened Salmon",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 20,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "skin-on salmon fillets"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0.5, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 0.5, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "cup", "item": "baby spinach or arugula"}
+    ],
+    "instructions": [
+      "Preheat air fryer to 400°F.",
+      "Mix smoked paprika, garlic powder, cayenne, thyme, salt, and pepper in a small bowl.",
+      "Brush salmon fillets with olive oil and coat the flesh side with the spice blend.",
+      "Air fry skin-side down for 10–12 minutes until fish flakes easily and the exterior is deeply charred.",
+      "Serve over a bed of baby spinach or arugula."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 22, "fat": 56},
+    "disliked": false
+  },
+  {
+    "id": "amer2-af-buffalo-wings",
+    "title": "Air Fryer Buffalo Chicken Wings",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken wings, split and tips removed"},
+      {"quantity": 1, "unit": "tsp", "item": "baking powder"},
+      {"quantity": 0, "unit": "", "item": "salt and black pepper to taste"},
+      {"quantity": 5, "unit": "tbsp", "item": "hot sauce (Frank's RedHot or similar)"},
+      {"quantity": 2, "unit": "tbsp", "item": "butter, melted"},
+      {"quantity": 2, "unit": "tbsp", "item": "blue cheese or ranch dressing"}
+    ],
+    "instructions": [
+      "Pat wings completely dry with paper towels; toss with baking powder, salt, and pepper.",
+      "Preheat air fryer to 380°F; arrange wings in a single layer and air fry 20 minutes, flipping halfway through.",
+      "Increase temperature to 420°F and cook 5 more minutes until skin is extra crispy.",
+      "Whisk hot sauce with melted butter; toss cooked wings in buffalo sauce to coat.",
+      "Serve with blue cheese or ranch dressing for dipping."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 70, "carbs": 14, "fat": 58},
+    "disliked": false
+  },
+  {
+    "id": "amer2-af-pork-belly-bites",
+    "title": "Air Fryer Pork Belly Bites",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "american-bbq",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "skin-off pork belly, cut into 1-inch cubes"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 0, "unit": "", "item": "black pepper to taste"},
+      {"quantity": 2, "unit": "cup", "item": "shredded green cabbage"}
+    ],
+    "instructions": [
+      "Combine soy sauce, honey, garlic, smoked paprika, and black pepper; toss pork belly cubes in marinade and let sit 10 minutes.",
+      "Preheat air fryer to 400°F; arrange pork belly pieces in a single layer without overlapping.",
+      "Air fry 18–20 minutes, shaking basket halfway through, until deeply golden and caramelized.",
+      "While pork rests, lightly season shredded cabbage with a pinch of salt.",
+      "Serve pork belly bites over cabbage."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 66, "carbs": 14, "fat": 60},
+    "disliked": false
+  }
+]

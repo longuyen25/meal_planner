@@ -46,9 +46,9 @@ const AISLE_KEYWORDS = [
   ["Dairy & Eggs", ["egg", "milk", "cheese", "parmesan", "mozzarella", "cheddar", "cream", "butter", "yogurt", "sour cream", "cotija", "ricotta", "half-and-half", "half and half"]],
   ["Bakery", ["tortilla", "bread", "bun", "roll", "naan", "pita", "baguette"]],
   ["Frozen", ["frozen", "edamame", "peas"]],
-  ["Produce", ["onion", "garlic", "pepper", "bell", "poblano", "jalape", "broccoli", "zucchini", "spinach", "lettuce", "cabbage", "carrot", "cilantro", "lime", "lemon", "avocado", "scallion", "green onion", "ginger", "bok choy", "snap pea", "green bean", "brussels", "corn", "cauliflower", "asparagus", "kale", "tomatillo", "shallot", "basil", "parsley", "potato", "slaw"]],
+  ["Produce", ["onion", "garlic", "pepper", "bell", "poblano", "jalape", "broccoli", "zucchini", "spinach", "lettuce", "cabbage", "carrot", "cilantro", "lime", "lemon", "avocado", "scallion", "green onion", "ginger", "bok choy", "snap pea", "green bean", "brussels", "corn", "cauliflower", "asparagus", "kale", "tomatillo", "shallot", "basil", "parsley", "potato", "slaw", "banana", "berries", "blueberr", "pineapple"]],
   ["Spices & Condiments", ["salt", "pepper", "cumin", "paprika", "oregano", "chili powder", "chile powder", "garlic powder", "onion powder", "soy", "tamari", "sesame oil", "olive oil", "oil", "vinegar", "sauce", "mustard", "rub", "spice", "seasoning", "honey", "sriracha", "hoisin", "fish sauce", "broth", "stock", "wine", "cornstarch", "sugar", "pesto", "mayo", "mayonnaise", "taco seasoning", "five-spice", "cayenne", "red pepper flake"]],
-  ["Pantry & Canned", ["rice", "pasta", "bean", "noodle", "flour", "quinoa", "panko", "breadcrumb", "tomato paste", "can ", "canned", "chickpea", "lentil", "couscous", "tortilla chip"]],
+  ["Pantry & Canned", ["rice", "pasta", "bean", "noodle", "flour", "quinoa", "panko", "breadcrumb", "tomato paste", "can ", "canned", "chickpea", "lentil", "couscous", "tortilla chip", "oats", "chia", "protein powder", "whey", "walnut", "almonds", "peanut butter"]],
 ];
 
 function categorize(item) {
@@ -71,23 +71,27 @@ function fmtQty(n) {
 // Consolidate ingredients across all chosen meals in the week.
 // Returns { aisle: [ { item, quantity, unit }, ... ], ... } plus an ordered
 // list of aisles that actually have items.
-export function consolidate(week, byId) {
+export function consolidate(week, byId, snackById) {
   const bucket = new Map(); // key -> { item, base, qty }
+  const addIngredients = (ings) => {
+    for (const ing of ings) {
+      const unitKey = (ing.unit || "").toLowerCase();
+      const conv = UNIT_MAP[unitKey] || { base: unitKey, factor: 1 };
+      const base = conv.base;
+      const qty = (Number(ing.quantity) || 0) * conv.factor;
+      const key = normItem(ing.item) + "|" + base;
+      if (!bucket.has(key)) bucket.set(key, { item: ing.item.trim(), base, qty: 0 });
+      bucket.get(key).qty += qty;
+    }
+  };
   for (const day of week) {
     for (const slot of SLOTS) {
       const r = day.meals[slot] ? byId.get(day.meals[slot]) : null;
-      if (!r) continue;
-      for (const ing of r.ingredients) {
-        const unitKey = (ing.unit || "").toLowerCase();
-        const conv = UNIT_MAP[unitKey] || { base: unitKey, factor: 1 };
-        const base = conv.base;
-        const qty = (Number(ing.quantity) || 0) * conv.factor;
-        const key = normItem(ing.item) + "|" + base;
-        if (!bucket.has(key)) {
-          bucket.set(key, { item: ing.item.trim(), base, qty: 0 });
-        }
-        bucket.get(key).qty += qty;
-      }
+      if (r) addIngredients(r.ingredients);
+    }
+    for (const sid of day.snacks || []) {
+      const s = snackById && snackById.get(sid);
+      if (s) addIngredients(s.ingredients);
     }
   }
 
@@ -112,8 +116,8 @@ function lineFor(entry) {
 }
 
 // Plain text, aisle-grouped, ready to paste into Kroger.com's search/list.
-export function krogerExport(week, byId) {
-  const { byAisle, orderedAisles } = consolidate(week, byId);
+export function krogerExport(week, byId, snackById) {
+  const { byAisle, orderedAisles } = consolidate(week, byId, snackById);
   const lines = ["MEAL PLANNER — SHOPPING LIST", ""];
   for (const aisle of orderedAisles) {
     lines.push(aisle.toUpperCase());

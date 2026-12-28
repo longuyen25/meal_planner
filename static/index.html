@@ -16,6 +16,7 @@
           <p class="subtitle">Lunches &amp; dinners for the week</p>
         </div>
         <div class="toolbar-actions">
+          <button id="discoverBtn" class="btn btn-tinted">Discover</button>
           <button id="snackBtn" class="btn btn-tinted">Snacks</button>
           <button id="regenBtn" class="btn btn-tinted">Regenerate</button>
           <button id="shopBtn" class="btn btn-filled">Shopping List</button>
@@ -43,6 +44,39 @@
           </div>
         </div>
         <div class="sheet-body" id="shopBody"><!-- aisles render here --></div>
+      </div>
+    </div>
+
+    <!-- Recipe detail sheet -->
+    <div class="sheet-backdrop" id="recipeSheet" hidden>
+      <div class="sheet" role="dialog" aria-modal="true" aria-label="Recipe">
+        <div class="sheet-grabber"></div>
+        <div class="sheet-header">
+          <h2 id="recipeTitle">Recipe</h2>
+          <div class="sheet-header-actions">
+            <button id="closeRecipeBtn" class="btn btn-plain">Done</button>
+          </div>
+        </div>
+        <div class="sheet-body" id="recipeBody"><!-- recipe renders here --></div>
+      </div>
+    </div>
+
+    <!-- Discover sheet -->
+    <div class="sheet-backdrop" id="discoverSheet" hidden>
+      <div class="sheet" role="dialog" aria-modal="true" aria-label="Discover recipes">
+        <div class="sheet-grabber"></div>
+        <div class="sheet-header">
+          <h2>Discover</h2>
+          <div class="sheet-header-actions">
+            <button id="closeDiscoverBtn" class="btn btn-plain">Done</button>
+          </div>
+        </div>
+        <div class="discover-controls">
+          <input id="discoverSearch" type="search" placeholder="Search 600+ real-world recipes…" autocomplete="off" />
+          <span id="discoverCount" class="discover-count"></span>
+        </div>
+        <div class="sheet-body" id="discoverBody"><!-- discover cards render here --></div>
+        <div class="discover-credit">Recipes &amp; images courtesy of <a href="https://www.themealdb.com" target="_blank" rel="noopener">TheMealDB.com</a> · macros not tuned to your targets</div>
       </div>
     </div>
 

@@ -1,0 +1,480 @@
+[
+  {
+    "id": "mex3-machaca-con-huevo",
+    "title": "Machaca con Huevo",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 8, "unit": "oz", "item": "dried shredded beef (machaca)"},
+      {"quantity": 6, "unit": "whole", "item": "eggs, beaten"},
+      {"quantity": 2, "unit": "whole", "item": "Roma tomatoes, diced"},
+      {"quantity": 2, "unit": "whole", "item": "jalapeños, seeded and diced"},
+      {"quantity": 0.5, "unit": "whole", "item": "white onion, diced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas"},
+      {"quantity": 0, "unit": "", "item": "salt and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Heat olive oil in a large skillet over medium-high heat. Add onion and jalapeños and cook 3 minutes until softened. Add garlic and stir 30 seconds.",
+      "Add machaca and diced tomatoes; stir and cook 4-5 minutes until everything is heated through and the tomatoes break down into a light sauce.",
+      "Pour beaten eggs over the mixture. Gently fold and scramble over medium heat until eggs are just set, about 3 minutes. Season with salt.",
+      "Warm corn tortillas in a dry pan. Serve machaca con huevo spooned into tortillas and garnish with fresh cilantro."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 62, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "mex3-birria-beef-tacos",
+    "title": "Birria-Style Beef Tacos",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 14, "unit": "oz", "item": "beef sirloin, thinly sliced against the grain"},
+      {"quantity": 3, "unit": "tbsp", "item": "guajillo chile powder"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz), undrained"},
+      {"quantity": 1, "unit": "cup", "item": "low-sodium beef broth"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas"},
+      {"quantity": 0, "unit": "", "item": "diced white onion, cilantro, and lime to serve"}
+    ],
+    "instructions": [
+      "Season beef slices with salt and cumin. Heat a large skillet over medium-high and sear beef in batches 2 minutes per side until browned. Set aside.",
+      "In the same skillet add garlic and chile powder; stir 30 seconds. Pour in diced tomatoes, broth, and vinegar, scraping up browned bits.",
+      "Return beef to skillet. Reduce heat, cover, and simmer 25 minutes until beef is very tender.",
+      "Uncover and use tongs to shred beef into the broth-sauce; simmer 5 minutes uncovered to concentrate.",
+      "Warm corn tortillas. Fill with birria beef, spoon consommé-style broth over top, and finish with diced onion, cilantro, and lime."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 58, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "mex3-camarones-plancha",
+    "title": "Camarones a la Plancha",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 4, "unit": "whole", "item": "Roma tomatoes, diced"},
+      {"quantity": 0.5, "unit": "whole", "item": "white onion, diced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "chipotle peppers in adobo sauce, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 0, "unit": "", "item": "lime juice, salt, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Pat shrimp very dry. Heat a large cast-iron skillet or flat griddle over high heat until smoking. Drizzle with olive oil and cook shrimp in a single layer 90 seconds per side until charred and opaque. Remove and set aside.",
+      "Reduce heat to medium. Add onion and cook 2 minutes, then add garlic, tomatoes, and chipotle; cook 5-6 minutes, stirring, until sauce thickens. Season with salt.",
+      "Return shrimp to the pan and toss to coat in the sauce, 1 minute.",
+      "Warm corn tortillas in a dry pan. Serve shrimp over plancha sauce topped with avocado and a squeeze of lime. Garnish with cilantro."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 66, "carbs": 65, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "mex3-chicken-sopes",
+    "title": "Chicken Sopes with Pinto Beans",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "boneless skinless chicken breast"},
+      {"quantity": 1, "unit": "cup", "item": "masa harina"},
+      {"quantity": 0.75, "unit": "cup", "item": "warm water"},
+      {"quantity": 1, "unit": "can", "item": "pinto beans, drained and rinsed"},
+      {"quantity": 0.5, "unit": "cup", "item": "salsa roja"},
+      {"quantity": 2, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 0, "unit": "", "item": "salt, lime juice, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Season chicken with salt. Poach in 2 cups simmering water 15-17 minutes until cooked through (165°F). Remove and shred with two forks; toss with 2 tbsp salsa roja.",
+      "Mix masa harina, warm water, and 0.25 tsp salt until a soft dough forms. Divide into 6 balls and press each to a 1/2-inch-thick disc. Cook in a dry skillet over medium-high heat 3-4 minutes per side until lightly golden. Pinch the edges up to form a shallow rim.",
+      "Heat 1 tbsp olive oil in a small saucepan over medium heat. Add pinto beans and remaining salsa roja; stir and simmer 4 minutes. Lightly mash to a chunky paste.",
+      "Top each sope with bean mixture, shredded chicken, and avocado. Finish with lime juice and fresh cilantro."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "mex3-pollo-asado-skillet",
+    "title": "Pollo Asado Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "fresh orange juice"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "dried Mexican oregano"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 1, "unit": "cup", "item": "frozen corn kernels"},
+      {"quantity": 0, "unit": "", "item": "lime juice, salt, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Combine garlic, orange juice, smoked paprika, oregano, olive oil, and a pinch of salt. Coat chicken thighs and let sit 10 minutes.",
+      "Heat a large skillet over medium-high heat until very hot. Cook chicken thighs 6-7 minutes per side until deep golden and cooked through (165°F). Rest 5 minutes, then slice.",
+      "In the same skillet over medium heat add black beans and corn; cook 3-4 minutes, stirring, until heated through and lightly charred. Season with salt.",
+      "Serve sliced pollo asado over beans and corn. Squeeze fresh lime juice over everything and garnish with cilantro."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 58, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "mex3-chiles-rellenos-lite",
+    "title": "Chiles Rellenos-Lite with Turkey",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 4, "unit": "whole", "item": "poblano peppers"},
+      {"quantity": 1, "unit": "lb", "item": "lean ground turkey"},
+      {"quantity": 1, "unit": "can", "item": "fire-roasted diced tomatoes (14.5 oz), undrained"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 0.5, "unit": "cup", "item": "shredded Monterey Jack cheese"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "chili powder"},
+      {"quantity": 0, "unit": "", "item": "salt, pepper, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Char poblanos directly over a gas flame or under the broiler, turning, until blackened all over, 5-6 minutes. Steam in a covered bowl 5 minutes. Peel, make a slit down one side, and remove seeds.",
+      "Cook ground turkey with garlic, cumin, and chili powder in a skillet over medium-high heat, breaking it up, 6-7 minutes until browned. Stir in half the diced tomatoes; simmer 3 minutes. Season with salt.",
+      "Fill each poblano with turkey mixture and arrange in a baking dish.",
+      "Pour remaining tomatoes over the top and sprinkle with Monterey Jack cheese.",
+      "Bake 18-20 minutes until cheese is melted and bubbly. Garnish with fresh cilantro."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 52, "fat": 42},
+    "disliked": false
+  },
+  {
+    "id": "mex3-cochinita-pibil-pork",
+    "title": "Cochinita Pibil-Style Pork Bowls",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "pork tenderloin"},
+      {"quantity": 3, "unit": "tbsp", "item": "achiote paste (recado rojo)"},
+      {"quantity": 0.25, "unit": "cup", "item": "fresh orange juice"},
+      {"quantity": 1, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas"},
+      {"quantity": 0, "unit": "", "item": "quick-pickled red onion, fresh cilantro, and lime to serve"}
+    ],
+    "instructions": [
+      "Preheat oven to 375°F. Whisk together achiote paste, orange juice, vinegar, garlic, cumin, and a pinch of salt to form a marinade. Coat pork tenderloin thoroughly and let sit 10 minutes.",
+      "Wrap pork in foil and place in a baking dish. Bake 28-32 minutes until internal temperature reaches 145°F.",
+      "Unwrap, reserve juices, and let pork rest 5 minutes. Shred into chunks and toss with reserved juices.",
+      "Warm black beans in a small saucepan with a splash of water and a pinch of salt. Warm corn tortillas.",
+      "Serve cochinita pibil over beans with warm tortillas. Top with pickled red onion, cilantro, and a squeeze of lime."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 60, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "mex3-oven-pollo-asado-thighs",
+    "title": "Oven Pollo Asado Thighs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "bone-in skin-on chicken thighs"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "fresh orange juice"},
+      {"quantity": 1, "unit": "tbsp", "item": "fresh lime juice"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "dried Mexican oregano"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "can", "item": "pinto beans, drained and rinsed"},
+      {"quantity": 0, "unit": "", "item": "salt and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Whisk garlic, orange juice, lime juice, smoked paprika, oregano, olive oil, and salt. Coat chicken thighs and let sit 10 minutes.",
+      "Place chicken thighs skin-side up on a rimmed baking sheet. Roast 30-35 minutes until skin is deeply golden and internal temperature reaches 165°F.",
+      "Warm pinto beans in a small saucepan with a pinch of salt and a splash of water; heat through 3 minutes.",
+      "Serve chicken thighs over pinto beans, spooning pan drippings over the top. Garnish with fresh cilantro."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 70, "carbs": 48, "fat": 44},
+    "disliked": false
+  },
+  {
+    "id": "mex3-shrimp-diabla-bake",
+    "title": "Shrimp Diabla Bake",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "can", "item": "fire-roasted diced tomatoes (14.5 oz), undrained"},
+      {"quantity": 2, "unit": "tbsp", "item": "guajillo chile powder"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 0, "unit": "", "item": "lime juice, salt, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Stir together fire-roasted tomatoes, guajillo chile powder, garlic, and olive oil in a 9x13 baking dish. Season with salt.",
+      "Pat shrimp dry and nestle into the tomato-chile sauce in a single layer.",
+      "Bake 12-14 minutes until shrimp are pink and opaque and sauce is bubbling. Do not overbake.",
+      "Warm black beans in a saucepan and corn tortillas in a dry pan. Serve shrimp diabla over beans with warm tortillas, sliced avocado, a squeeze of lime, and fresh cilantro."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 67, "carbs": 70, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "mex3-af-beef-taquitos",
+    "title": "Air Fryer Beef Taquitos",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "lean ground beef (93/7)"},
+      {"quantity": 8, "unit": "whole", "item": "corn tortillas (6-inch)"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 2, "unit": "tbsp", "item": "chipotle peppers in adobo sauce, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 0.5, "unit": "cup", "item": "salsa roja"},
+      {"quantity": 0, "unit": "", "item": "lime juice, cilantro, and salt to taste"}
+    ],
+    "instructions": [
+      "Cook ground beef with cumin and garlic powder in a skillet over medium-high heat, breaking up, 6-7 minutes until browned. Stir in chipotle peppers and black beans; cook 2 minutes. Season with salt.",
+      "Warm tortillas in a damp paper towel in the microwave 30 seconds to make pliable. Fill each with 2-3 tablespoons of beef mixture, roll tightly, and secure with a toothpick.",
+      "Preheat air fryer to 400°F. Arrange taquitos seam-side down and cook 8-10 minutes, flipping halfway, until golden and crispy.",
+      "Serve taquitos with salsa roja for dipping and finish with lime juice and cilantro."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "mex3-af-fish-tacos-chipotle",
+    "title": "Air Fryer Fish Tacos with Chipotle",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "cod fillets, cut into strips"},
+      {"quantity": 2, "unit": "tbsp", "item": "chipotle peppers in adobo sauce, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 6, "unit": "whole", "item": "corn tortillas (6-inch)"},
+      {"quantity": 1, "unit": "cup", "item": "shredded green cabbage"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 1, "unit": "whole", "item": "lime, juiced"},
+      {"quantity": 0, "unit": "", "item": "salt and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Toss cod strips with chipotle peppers, smoked paprika, olive oil, and a pinch of salt.",
+      "Preheat air fryer to 400°F. Cook fish in a single layer 8-10 minutes, flipping halfway, until golden at the edges and the fish flakes easily.",
+      "Warm corn tortillas in the air fryer 1 minute.",
+      "Build tacos: fill each tortilla with fish strips, shredded cabbage, and avocado. Squeeze lime over each taco and garnish with cilantro."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 68, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "mex3-af-chicken-taquitos-verdes",
+    "title": "Air Fryer Chicken Taquitos Verdes",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "rotisserie chicken breast, shredded"},
+      {"quantity": 8, "unit": "whole", "item": "corn tortillas (6-inch)"},
+      {"quantity": 0.5, "unit": "cup", "item": "salsa verde"},
+      {"quantity": 0.5, "unit": "cup", "item": "shredded Monterey Jack cheese"},
+      {"quantity": 1, "unit": "can", "item": "pinto beans, drained and rinsed"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 0, "unit": "", "item": "lime juice, salt, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Toss shredded chicken with 3 tablespoons salsa verde, Monterey Jack cheese, and a pinch of salt.",
+      "Warm tortillas in a damp paper towel in the microwave 30 seconds. Fill each with chicken mixture, roll tightly, and secure with a toothpick.",
+      "Preheat air fryer to 400°F. Cook taquitos seam-side down 8-10 minutes, flipping halfway, until golden and crispy.",
+      "Warm pinto beans in a small saucepan. Serve taquitos over beans with sliced avocado, remaining salsa verde for dipping, a squeeze of lime, and fresh cilantro."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 65, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "mex3-af-turkey-meatball-bowl",
+    "title": "Air Fryer Turkey Meatball Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "lean ground turkey (93/7)"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "chili powder"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "whole", "item": "egg"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 1, "unit": "cup", "item": "jarred salsa roja"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas"},
+      {"quantity": 0, "unit": "", "item": "fresh cilantro and lime to taste"}
+    ],
+    "instructions": [
+      "Combine ground turkey, cumin, chili powder, garlic powder, egg, and a pinch of salt. Mix gently and form into 12 golf-ball-sized meatballs.",
+      "Preheat air fryer to 380°F. Cook meatballs in a single layer 12-14 minutes, shaking basket halfway, until browned and internal temperature reaches 165°F.",
+      "Warm salsa roja in a saucepan over medium heat 3 minutes. Add black beans and heat through 2 minutes.",
+      "Warm corn tortillas. Serve meatballs over beans and salsa roja with warm tortillas. Finish with cilantro and lime."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 74, "carbs": 58, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "mex3-smoked-chicken-drumsticks",
+    "title": "Smoked Chicken Drumsticks with Ancho Rub",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "chicken drumsticks"},
+      {"quantity": 2, "unit": "tbsp", "item": "ancho chile powder"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained and rinsed"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 0, "unit": "", "item": "lime juice, salt, and fresh cilantro to taste"}
+    ],
+    "instructions": [
+      "Combine ancho chile powder, garlic powder, oregano, cumin, olive oil, and salt. Coat chicken drumsticks thoroughly and let sit while smoker preheats.",
+      "Preheat smoker to 275°F using hickory or apple wood chips. Smoke drumsticks 35-40 minutes until internal temperature reaches 165°F and skin is deeply colored.",
+      "Warm black beans seasoned with a pinch of cumin and salt in a small cast-iron pan set on the smoker during the last 10 minutes.",
+      "Serve drumsticks alongside smoked beans and sliced avocado. Finish with lime juice and fresh cilantro."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 68, "carbs": 52, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "mex3-smoked-beef-birria-skewers",
+    "title": "Smoked Beef Birria-Style Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "beef sirloin, cut into 1.5-inch cubes"},
+      {"quantity": 2, "unit": "tbsp", "item": "guajillo chile powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "apple cider vinegar"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "whole", "item": "corn tortillas"},
+      {"quantity": 0.5, "unit": "whole", "item": "white onion, finely diced"},
+      {"quantity": 0, "unit": "", "item": "fresh cilantro and lime to serve"}
+    ],
+    "instructions": [
+      "Whisk guajillo chile powder, apple cider vinegar, cumin, garlic, olive oil, and salt. Coat beef cubes and thread onto metal skewers.",
+      "Preheat smoker to 275°F using oak or mesquite wood. Smoke skewers 25-30 minutes until internal temperature reaches 135°F for medium.",
+      "Rest beef 5 minutes. Warm corn tortillas on the smoker grate for 1-2 minutes.",
+      "Serve beef skewers with warm corn tortillas, diced white onion, fresh cilantro, and a squeeze of lime."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 48, "fat": 42},
+    "disliked": false
+  },
+  {
+    "id": "mex3-smoked-turkey-salsa-verde",
+    "title": "Smoked Turkey Breast with Salsa Verde",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "mexican",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "turkey breast cutlets"},
+      {"quantity": 1, "unit": "tbsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "tomatillo salsa verde"},
+      {"quantity": 1, "unit": "can", "item": "pinto beans, drained and rinsed"},
+      {"quantity": 1, "unit": "whole", "item": "avocado, sliced"},
+      {"quantity": 0, "unit": "", "item": "salt and lime to taste"}
+    ],
+    "instructions": [
+      "Rub turkey cutlets with olive oil, smoked paprika, cumin, garlic powder, and salt.",
+      "Preheat smoker to 275°F using cherry or apple wood chips. Smoke turkey 30-35 minutes until internal temperature reaches 165°F.",
+      "Warm pinto beans in a small saucepan with a pinch of salt. Warm salsa verde in a separate small pan 2 minutes.",
+      "Slice turkey and serve over pinto beans with avocado. Spoon warm salsa verde over the top and finish with a squeeze of lime."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 74, "carbs": 52, "fat": 38},
+    "disliked": false
+  }
+]

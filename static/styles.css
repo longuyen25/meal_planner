@@ -21,6 +21,10 @@
 
 * { box-sizing: border-box; }
 
+/* The `hidden` attribute must win over any element's display rule (e.g. the
+   bottom sheets use display:flex, which would otherwise keep them visible). */
+[hidden] { display: none !important; }
+
 html, body {
   margin: 0;
   padding: 0;
@@ -109,6 +113,19 @@ html, body {
 }
 .target-banner b { color: #6f3a12; }
 
+/* ---- weekly cost summary ---- */
+.week-summary {
+  background: #e9f3ec;
+  color: #2f6b45;
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 13px;
+  margin: 0 4px 18px;
+  line-height: 1.5;
+}
+.week-summary b { color: #234e33; }
+.dot-sep { margin: 0 6px; opacity: 0.5; }
+
 /* ---- day section ---- */
 .day {
   margin-bottom: 22px;
@@ -179,6 +196,11 @@ html, body {
 }
 .chip.cuisine { background: #f0e7f7; color: #7a5ba6; }
 .chip.equip { background: #e9f3ec; color: #3f7a52; }
+.chip.leftover { background: #fbeada; color: #b5651a; }
+
+/* leftover lunch cards read as lighter/secondary than fresh cooks */
+.leftover-meal { background: #fbfaf7; }
+.leftover-meal .meal-title { color: #6b6b70; font-weight: 590; }
 
 .macros {
   display: flex;
@@ -197,6 +219,42 @@ html, body {
   gap: 6px;
 }
 .meal-actions { display: flex; gap: 8px; margin-top: 2px; }
+
+/* ---- snacks added to a day ---- */
+.day-snacks { border-top: 1px solid var(--hair); padding: 8px 16px; display: flex; flex-direction: column; gap: 6px; }
+.day-snack { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.day-snack-name { color: var(--ink); font-weight: 560; }
+.day-snack-macros { color: var(--ink-3); }
+.day-snack-x {
+  margin-left: auto;
+  border: none;
+  background: #fdecea;
+  color: var(--red);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.day-snack-x:active { transform: scale(0.9); }
+
+/* snack day-picker inside the Snacks sheet */
+.snack-add { display: flex; align-items: center; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.snack-add-label { font-size: 12px; color: var(--ink-3); margin-right: 2px; }
+.snack-day-btn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 8px;
+  background: #ece9e2;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 640;
+  cursor: pointer;
+  transition: transform 0.06s ease, background 0.15s ease;
+}
+.snack-day-btn:hover { background: var(--accent-soft); color: var(--accent); }
+.snack-day-btn:active { transform: scale(0.9); }
 
 /* ---- day totals ---- */
 .day-total {
@@ -305,6 +363,117 @@ html, body {
   background: var(--accent-soft);
   color: var(--accent);
   margin-top: 2px;
+}
+
+/* ---- recipe detail ---- */
+.recipe-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.recipe-macros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: baseline;
+  background: var(--card);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--ink-2);
+  box-shadow: var(--shadow);
+}
+.recipe-macros b { color: var(--ink); font-weight: 640; }
+.recipe-macros-note { color: var(--ink-3); font-size: 12px; margin-left: auto; }
+#recipeBody h4 {
+  margin: 20px 0 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+}
+.recipe-ings, .recipe-steps { margin: 0; padding-left: 22px; }
+.recipe-ings li { font-size: 15px; line-height: 1.6; }
+.recipe-ings b { font-weight: 640; }
+.recipe-steps li { font-size: 15px; line-height: 1.55; margin-bottom: 10px; }
+.recipe-foot {
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--ink-3);
+  background: var(--accent-soft);
+  color: #8a4a18;
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+}
+#recipeTitle { font-size: 20px; letter-spacing: -0.3px; max-width: 70%; }
+
+/* ---- discover ---- */
+.discover-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px 6px;
+}
+#discoverSearch {
+  flex: 1;
+  font: inherit;
+  font-size: 16px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #ece9e2;
+  color: var(--ink);
+}
+#discoverSearch:focus { outline: 2px solid var(--accent); }
+.discover-count { font-size: 12px; color: var(--ink-3); white-space: nowrap; }
+.discover-credit {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  text-align: center;
+  padding: 10px 16px calc(env(safe-area-inset-bottom) + 14px);
+  border-top: 1px solid var(--hair);
+}
+.discover-credit a { color: var(--accent); }
+
+.discover-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+.discover-card > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+}
+.discover-card > summary::-webkit-details-marker { display: none; }
+.discover-thumb {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: #ece9e2;
+}
+.discover-meta { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.discover-title { font-size: 16px; font-weight: 600; letter-spacing: -0.2px; }
+.discover-detail { padding: 2px 16px 16px; border-top: 1px solid var(--hair); }
+.discover-detail h4 {
+  margin: 12px 0 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--accent);
+}
+.discover-ings, .discover-steps { margin: 0; padding-left: 20px; }
+.discover-ings li, .discover-steps li { font-size: 14px; line-height: 1.5; color: var(--ink); }
+.discover-steps li { margin-bottom: 6px; }
+.discover-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 590;
+  color: var(--blue);
 }
 
 /* ---- toast ---- */

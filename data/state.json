@@ -1,4 +1,75 @@
 {
   "dislikes": [],
-  "savedWeek": null
+  "savedWeek": [
+    {
+      "name": "Monday",
+      "dayType": "weeknight",
+      "meals": {
+        "dinner": "med-baked-cod-orzo",
+        "lunch": "cajun2-cajun-chicken-sausage-skillet"
+      },
+      "lunchKind": "fresh",
+      "lunchFrom": null
+    },
+    {
+      "name": "Tuesday",
+      "dayType": "weeknight",
+      "meals": {
+        "dinner": "ital3-airfryer-beef-meatballs",
+        "lunch": "med-baked-cod-orzo"
+      },
+      "lunchKind": "leftover",
+      "lunchFrom": 0
+    },
+    {
+      "name": "Wednesday",
+      "dayType": "weeknight",
+      "meals": {
+        "dinner": "thai2-herb-smoked-chicken",
+        "lunch": "me3-zaatar-roasted-salmon-peppers"
+      },
+      "lunchKind": "fresh",
+      "lunchFrom": null
+    },
+    {
+      "name": "Thursday",
+      "dayType": "weeknight",
+      "meals": {
+        "dinner": "carib2-af-jerk-chicken-wings",
+        "lunch": "thai2-herb-smoked-chicken"
+      },
+      "lunchKind": "leftover",
+      "lunchFrom": 2
+    },
+    {
+      "name": "Friday",
+      "dayType": "weeknight",
+      "meals": {
+        "dinner": "amer-smoked-turkey-bratwurst",
+        "lunch": "kor2-af-spicy-chicken-bulgogi"
+      },
+      "lunchKind": "fresh",
+      "lunchFrom": null
+    },
+    {
+      "name": "Saturday",
+      "dayType": "weekend",
+      "meals": {
+        "dinner": "asia-teriyaki-salmon-broccoli",
+        "lunch": "amer-smoked-turkey-bratwurst"
+      },
+      "lunchKind": "leftover",
+      "lunchFrom": 4
+    },
+    {
+      "name": "Sunday",
+      "dayType": "weekend",
+      "meals": {
+        "dinner": "ind2-butter-chicken-lite",
+        "lunch": "asia-teriyaki-salmon-broccoli"
+      },
+      "lunchKind": "leftover",
+      "lunchFrom": 5
+    }
+  ]
 }

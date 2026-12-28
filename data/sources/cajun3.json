@@ -1,0 +1,471 @@
+[
+  {
+    "id": "cajun3-shrimp-boil-skillet",
+    "title": "Cajun Shrimp Boil Skillet",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 6, "unit": "oz", "item": "turkey andouille sausage, sliced into rounds"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
+      {"quantity": 2, "unit": "whole", "item": "celery stalks, sliced"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 0, "unit": "tsp", "item": "cayenne pepper, to taste"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions.",
+      "Heat a large skillet over medium-high heat; brown sausage rounds 3 minutes per side, then remove and set aside.",
+      "Add onion and celery to the same skillet; cook 4 minutes until softened. Add garlic and Cajun seasoning; cook 1 minute.",
+      "Add shrimp in a single layer; cook 2 minutes per side until pink. Return sausage and toss to combine.",
+      "Season with cayenne and serve over brown rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 60, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-creole-shrimp-grits-lite",
+    "title": "Creole Shrimp & Grits-Lite",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 16, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 0.75, "unit": "cup", "item": "quick-cooking stone-ground grits, dry"},
+      {"quantity": 1, "unit": "whole", "item": "green bell pepper, diced"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
+      {"quantity": 2, "unit": "whole", "item": "celery stalks, diced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
+      {"quantity": 1.5, "unit": "tbsp", "item": "Creole seasoning"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Cook grits according to package directions; season lightly with salt and keep warm.",
+      "Heat olive oil in a large skillet over medium heat; sauté onion, bell pepper, and celery 5 minutes. Add garlic and Creole seasoning; cook 1 minute.",
+      "Stir in diced tomatoes; simmer 6 minutes until slightly thickened.",
+      "Add shrimp; cook 3-4 minutes, stirring occasionally, until just pink.",
+      "Ladle shrimp and sauce over grits and serve immediately."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 68, "carbs": 60, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-blackened-tilapia-trinity",
+    "title": "Blackened Tilapia with Trinity Sauté",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "tilapia fillets"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "unsalted butter"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
+      {"quantity": 2, "unit": "whole", "item": "celery stalks, diced"},
+      {"quantity": 1, "unit": "whole", "item": "green bell pepper, diced"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun blackening seasoning"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions.",
+      "Pat tilapia dry; coat both sides firmly with blackening seasoning.",
+      "Melt 1 tbsp butter in a cast-iron skillet over high heat until just smoking; sear tilapia 3 minutes per side until deeply crusted and cooked through. Remove and rest.",
+      "Reduce heat to medium; melt remaining butter in the same skillet and sauté onion, celery, and bell pepper 5 minutes. Add garlic; cook 1 minute.",
+      "Serve tilapia over rice topped with the trinity sauté."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 70, "carbs": 58, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-smothered-cajun-chicken",
+    "title": "Smothered Cajun Chicken Breast",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "boneless skinless chicken breasts"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, thinly sliced"},
+      {"quantity": 2, "unit": "whole", "item": "celery stalks, sliced"},
+      {"quantity": 1, "unit": "whole", "item": "green bell pepper, sliced"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1.5, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions.",
+      "Season chicken breasts with 1 tbsp Cajun seasoning. Heat olive oil in a large skillet over medium-high; sear chicken 4 minutes per side until golden. Remove.",
+      "In the same skillet, sauté onion, celery, and bell pepper 5 minutes. Add garlic and remaining Cajun seasoning; cook 1 minute.",
+      "Pour in chicken broth; scrape up browned bits and bring to a simmer. Return chicken, cover, and cook 12-15 minutes until cooked through and sauce has reduced by half.",
+      "Slice chicken and serve over rice smothered in the onion-pepper gravy."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 74, "carbs": 60, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-ground-beef-red-bean-hash",
+    "title": "Cajun Ground Beef & Red Bean Hash",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "ground beef, 90% lean"},
+      {"quantity": 1, "unit": "can", "item": "red kidney beans, drained and rinsed (15 oz)"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, diced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions.",
+      "Brown ground beef in a large skillet over medium-high heat 6-7 minutes, breaking into crumbles; drain excess fat.",
+      "Add onion and bell pepper; cook 4 minutes. Add garlic and Cajun seasoning; cook 1 minute.",
+      "Stir in red beans; cook 5 minutes until heated through and flavors meld.",
+      "Serve over brown rice garnished with scallions."
+    ],
+    "macrosPerServing": {"calories": 890, "protein": 70, "carbs": 62, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-catfish-po-boy-bowl",
+    "title": "Cajun Catfish Po-Boy Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "catfish fillets"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 2, "unit": "cup", "item": "shredded green cabbage"},
+      {"quantity": 2, "unit": "tbsp", "item": "light mayonnaise"},
+      {"quantity": 1, "unit": "tsp", "item": "Creole mustard"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Preheat oven to 425°F. Cook brown rice according to package directions.",
+      "Pat catfish dry; brush with olive oil and coat both sides with Cajun seasoning. Place on a foil-lined baking sheet.",
+      "Bake 18-20 minutes until fish flakes easily and edges are lightly browned.",
+      "Meanwhile, toss cabbage with mayonnaise, Creole mustard, and half the scallions to make a quick Creole slaw.",
+      "Serve catfish over brown rice topped with the Creole slaw and remaining scallions."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 60, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-baked-tilapia-creole-tomato",
+    "title": "Baked Cajun Tilapia with Creole Tomato Sauce",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "tilapia fillets"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
+      {"quantity": 1, "unit": "whole", "item": "green bell pepper, diced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning, divided"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Cook brown rice according to package directions.",
+      "Heat olive oil in an oven-safe skillet over medium heat; sauté onion and bell pepper 4 minutes. Add garlic and 1 tbsp Cajun seasoning; cook 1 minute.",
+      "Stir in diced tomatoes; simmer 5 minutes to build the sauce.",
+      "Season tilapia with remaining Cajun seasoning; nestle fillets into the sauce.",
+      "Transfer skillet to oven; bake 15-18 minutes until fish flakes easily. Serve over brown rice."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 70, "carbs": 58, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-shrimp-andouille-casserole",
+    "title": "Creole Shrimp & Andouille Rice Casserole",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 14, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 6, "unit": "oz", "item": "turkey andouille sausage, sliced into rounds"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes with green chiles (10 oz)"},
+      {"quantity": 1.5, "unit": "cup", "item": "low-sodium chicken broth"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, diced"},
+      {"quantity": 2, "unit": "tbsp", "item": "Creole seasoning"}
+    ],
+    "instructions": [
+      "Preheat oven to 375°F.",
+      "Combine brown rice, chicken broth, diced tomatoes, onion, bell pepper, and Creole seasoning in a deep 9x13-inch baking dish; stir well. Scatter andouille slices over the top.",
+      "Cover tightly with foil; bake 35 minutes until rice is just tender and liquid is mostly absorbed.",
+      "Uncover, fold shrimp into the rice, and bake 10-12 more minutes until shrimp are pink and cooked through.",
+      "Fluff with a fork and serve directly from the dish."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 68, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-baked-salmon-red-bean-ragout",
+    "title": "Cajun Baked Salmon with Red Bean Ragout",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "salmon fillets, skin-on"},
+      {"quantity": 1, "unit": "can", "item": "red kidney beans, drained and rinsed (15 oz)"},
+      {"quantity": 1, "unit": "can", "item": "diced tomatoes (14.5 oz)"},
+      {"quantity": 1, "unit": "whole", "item": "yellow onion, diced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning, divided"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F. Heat olive oil in an oven-safe skillet over medium heat; sauté onion 4 minutes. Add garlic and 1 tbsp Cajun seasoning; cook 1 minute. Stir in diced tomatoes and red beans; simmer 5 minutes.",
+      "Pat salmon dry; rub flesh side with remaining Cajun seasoning and nestle skin-side down into the ragout.",
+      "Transfer skillet to oven; bake 14-16 minutes until salmon flakes easily at the thickest point.",
+      "Garnish with scallions and serve directly from the skillet."
+    ],
+    "macrosPerServing": {"calories": 890, "protein": 72, "carbs": 52, "fat": 44},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-af-blackened-tilapia",
+    "title": "Air Fryer Blackened Tilapia with Scallion Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "tilapia fillets"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun blackening seasoning"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, thinly sliced"},
+      {"quantity": 0, "unit": "tsp", "item": "cayenne pepper, to taste"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions; fold in half the scallions and keep warm.",
+      "Pat tilapia dry; brush with olive oil and coat both sides with blackening seasoning, paprika, and cayenne.",
+      "Preheat air fryer to 400°F. Place fillets in basket in a single layer; cook 10-12 minutes, flipping once at 6 minutes, until fish flakes easily.",
+      "Serve over scallion rice garnished with remaining scallions."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 70, "carbs": 58, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-af-cajun-chicken-wings",
+    "title": "Air Fryer Cajun Chicken Wings",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken wings, split at joint and tips removed"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions.",
+      "Pat wings dry; toss with olive oil, Cajun seasoning, paprika, and cayenne until evenly coated.",
+      "Preheat air fryer to 400°F. Arrange wings in a single layer; cook 24-26 minutes, flipping halfway through, until skin is crispy and internal temp reaches 165°F.",
+      "Serve over brown rice garnished with scallions."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 66, "carbs": 56, "fat": 44},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-af-cajun-shrimp-bowl",
+    "title": "Air Fryer Cajun Shrimp & Rice Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 25,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "whole", "item": "red bell pepper, sliced into strips"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, sliced"},
+      {"quantity": 0, "unit": "tsp", "item": "cayenne pepper, to taste"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions.",
+      "Toss shrimp and bell pepper strips with olive oil, Cajun seasoning, paprika, and cayenne.",
+      "Preheat air fryer to 400°F. Spread shrimp and peppers in basket; cook 8-10 minutes, shaking once halfway through, until shrimp are pink and peppers are lightly charred.",
+      "Serve over brown rice garnished with scallions."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 60, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-af-turkey-breast-cutlets",
+    "title": "Air Fryer Cajun Turkey Breast Cutlets",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "turkey breast cutlets"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "garlic powder"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "can", "item": "red kidney beans, drained and rinsed (15 oz)"}
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions. Warm red beans in a small saucepan with a pinch of Cajun seasoning.",
+      "Pat turkey cutlets dry; brush with olive oil and coat both sides with Cajun seasoning, paprika, and garlic powder.",
+      "Preheat air fryer to 375°F. Place cutlets in basket; cook 14-16 minutes, flipping halfway, until internal temp reaches 165°F.",
+      "Slice cutlets and serve over rice alongside the seasoned red beans."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 74, "carbs": 56, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-smoked-cajun-salmon",
+    "title": "Quick-Smoked Cajun Salmon Fillets",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "salmon fillets, skin-on"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "brown sugar"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Preheat smoker to 250°F with alder or pecan wood chips. Cook brown rice according to package directions.",
+      "Mix Cajun seasoning, paprika, and brown sugar; rub generously over the flesh side of the salmon, then drizzle with olive oil.",
+      "Place salmon skin-side down on the grate; smoke 30-35 minutes until fish flakes easily and internal temp reaches 145°F.",
+      "Serve over brown rice garnished with scallions."
+    ],
+    "macrosPerServing": {"calories": 890, "protein": 70, "carbs": 54, "fat": 44},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-smoked-creole-pork-tenderloin",
+    "title": "Quick-Smoked Creole Pork Tenderloin",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "pork tenderloin, trimmed"},
+      {"quantity": 2, "unit": "tbsp", "item": "Creole seasoning"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "can", "item": "red kidney beans, drained and rinsed (15 oz)"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275°F with hickory chips. Cook brown rice according to package directions.",
+      "Rub tenderloin all over with olive oil, Creole seasoning, paprika, and minced garlic. Rest 10 minutes.",
+      "Smoke tenderloin 30-35 minutes until internal temp reaches 145°F. Rest 5 minutes before slicing.",
+      "Meanwhile, warm red beans in a small saucepan with a pinch of Creole seasoning.",
+      "Slice tenderloin into medallions and serve over brown rice alongside red beans."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 72, "carbs": 58, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "cajun3-smoked-cajun-chicken-legs",
+    "title": "Quick-Smoked Cajun Chicken Leg Quarters",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "cajun",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "whole", "item": "chicken leg quarters"},
+      {"quantity": 2, "unit": "tbsp", "item": "Cajun seasoning"},
+      {"quantity": 1, "unit": "tsp", "item": "smoked paprika"},
+      {"quantity": 1, "unit": "tsp", "item": "cayenne pepper"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"},
+      {"quantity": 1, "unit": "cup", "item": "dry brown rice"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, sliced"}
+    ],
+    "instructions": [
+      "Preheat smoker to 275°F with pecan or hickory wood chips. Cook brown rice according to package directions.",
+      "Pat chicken leg quarters dry; rub all over with olive oil, Cajun seasoning, paprika, and cayenne.",
+      "Smoke leg quarters skin-side up for 35-40 minutes until skin is set and internal temp reaches 165°F.",
+      "Rest 5 minutes. Serve over brown rice garnished with scallions."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 70, "carbs": 54, "fat": 42},
+    "disliked": false
+  }
+]

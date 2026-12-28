@@ -27,6 +27,7 @@ STATIC_DIR = os.path.join(ROOT, "static")
 DATA_DIR = os.path.join(ROOT, "data")
 RECIPES_PATH = os.path.join(DATA_DIR, "recipes.json")
 STATE_PATH = os.path.join(DATA_DIR, "state.json")
+DISCOVER_PATH = os.path.join(DATA_DIR, "discover.json")
 
 PORT = int(os.environ.get("MEAL_PLANNER_PORT", "8765"))
 
@@ -99,6 +100,8 @@ class Handler(BaseHTTPRequestHandler):
         path = self.path.split("?", 1)[0]
         if path == "/api/recipes":
             self._send_json(read_json(RECIPES_PATH, []))
+        elif path == "/api/discover":
+            self._send_json(read_json(DISCOVER_PATH, []))
         elif path == "/api/state":
             self._send_json(read_json(STATE_PATH, DEFAULT_STATE))
         else:

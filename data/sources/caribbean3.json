@@ -1,0 +1,473 @@
+[
+  {
+    "id": "carib3-trini-pepper-shrimp",
+    "title": "Trinidad Pepper Shrimp with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "whole", "item": "habanero peppers, seeded and minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, sliced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 1, "unit": "tbsp", "item": "butter"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Pat shrimp dry and season with salt, thyme, and half the habanero; rest 5 minutes.",
+      "Melt butter in a large skillet over medium-high heat; add garlic, remaining habanero, and scallion and sauté 1 minute until fragrant.",
+      "Add shrimp in a single layer and cook 2 minutes per side until pink and just cooked through. Deglaze with lime juice and toss to coat.",
+      "Warm black beans in a small saucepan. Serve shrimp over brown rice with black beans and pan sauce."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 66, "carbs": 64, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "carib3-mojo-pork-skillet",
+    "title": "Cuban Mojo Pork Skillet with Black Beans and Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "pork tenderloin, sliced into 1-inch medallions"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "fresh orange juice"},
+      {"quantity": 2, "unit": "tbsp", "item": "lime juice"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Whisk garlic, orange juice, lime juice, cumin, and oregano together; toss pork medallions in marinade and rest 15 minutes.",
+      "Heat olive oil in a large skillet over medium-high. Lift pork from marinade (reserve it) and sear 3-4 minutes per side until golden and internal temperature reaches 145F.",
+      "Pour reserved marinade into the skillet and simmer 2 minutes until slightly reduced and saucy. Warm black beans separately.",
+      "Serve pork medallions and pan sauce over brown rice with black beans alongside."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 62, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "carib3-bajan-stewed-chicken",
+    "title": "Bajan Stewed Chicken with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "bone-in chicken thighs, skin removed"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, sliced"},
+      {"quantity": 1, "unit": "whole", "item": "habanero pepper, seeded and minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried marjoram"},
+      {"quantity": 0.5, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 1, "unit": "tsp", "item": "Worcestershire sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Rub chicken with garlic, scallion, habanero, marjoram, and allspice; marinate 15 minutes.",
+      "Heat olive oil in a heavy skillet over medium-high; brown chicken 4 minutes per side until deep golden.",
+      "Stir in Worcestershire sauce and 1/3 cup water; cover and simmer over medium-low 15 minutes until chicken is cooked through and sauce is glossy.",
+      "Serve chicken and pan sauce over brown rice."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 60, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "carib3-coconut-curry-salmon",
+    "title": "Caribbean Coconut Curry Salmon with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "salmon fillets, skinless"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 0.5, "unit": "cup", "item": "light coconut milk"},
+      {"quantity": 2, "unit": "tbsp", "item": "Jamaican curry powder"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, sliced"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Season salmon with half the curry powder, salt, and lime juice; rest 10 minutes.",
+      "Sauté garlic, ginger, scotch bonnet, and scallion in a lightly oiled skillet over medium heat 1 minute. Add remaining curry powder and toast 30 seconds.",
+      "Pour in coconut milk and 1/4 cup water; bring to a simmer. Nestle salmon into the sauce and cook 6-8 minutes, spooning sauce over, until salmon flakes easily.",
+      "Serve salmon and coconut curry sauce over brown rice."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 58, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "carib3-jerk-beef-kebabs",
+    "title": "Jerk Beef Kebabs with Roasted Peppers and Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "sirloin beef, cut into 1.5-inch cubes"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "jerk seasoning paste"},
+      {"quantity": 1, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, minced"},
+      {"quantity": 2, "unit": "whole", "item": "bell peppers, cut into 1-inch pieces"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Toss beef cubes with jerk paste, allspice, garlic, scotch bonnet, and lime juice; marinate 15 minutes.",
+      "Thread beef and bell pepper chunks alternately onto metal skewers. Arrange on a foil-lined baking sheet.",
+      "Roast 15-18 minutes, turning once, until beef is cooked through and peppers are lightly charred.",
+      "Serve kebabs over brown rice with any pan drippings drizzled on top."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 58, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "carib3-bajan-baked-chicken",
+    "title": "Bajan Seasoned Baked Chicken with Rice & Peas",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 26, "unit": "oz", "item": "bone-in chicken legs, skin removed"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice mixed with red kidney beans"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "habanero pepper, seeded and minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried marjoram"},
+      {"quantity": 0.5, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Combine garlic, habanero, scallion, marjoram, thyme, lime juice, and olive oil to form a paste; rub all over chicken legs and marinate 15 minutes.",
+      "Place chicken on a rack-lined baking sheet and roast 28-32 minutes until the exterior is golden and internal temperature reaches 165F.",
+      "Warm rice and peas in a small pan.",
+      "Serve baked Bajan chicken over rice and peas with a wedge of lime."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 71, "carbs": 62, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "carib3-oven-curry-turkey",
+    "title": "Oven Curry Turkey Thighs with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "boneless skinless turkey thighs"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "Jamaican curry powder"},
+      {"quantity": 0.25, "unit": "cup", "item": "light coconut milk"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Whisk curry powder, coconut milk, garlic, ginger, scotch bonnet, thyme, and lime juice; coat turkey thighs evenly and marinate 15 minutes.",
+      "Arrange turkey in a baking dish; pour remaining marinade over top.",
+      "Bake 28-32 minutes until internal temperature reaches 165F and top is lightly browned.",
+      "Rest 5 minutes, slice, and serve over brown rice with pan juices."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 63, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "carib3-habanero-snapper",
+    "title": "Habanero-Garlic Baked Snapper with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "red snapper fillets"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 1, "unit": "can", "item": "kidney beans, drained"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "whole", "item": "habanero peppers, seeded and minced"},
+      {"quantity": 1, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"},
+      {"quantity": 1, "unit": "tbsp", "item": "olive oil"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Mix garlic, habanero, thyme, lime juice, and olive oil into a paste; rub over snapper fillets.",
+      "Bake snapper on a foil-lined sheet 18-20 minutes until flesh is opaque and flakes easily.",
+      "Warm kidney beans with a pinch of garlic and thyme in a small pan.",
+      "Serve baked snapper over brown rice with kidney beans and a lime wedge."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 66, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "carib3-af-jerk-beef-patties",
+    "title": "Air-Fryer Jerk Beef Patties with Cabbage Slaw",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "lean ground beef, 90/10"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "jerk seasoning paste"},
+      {"quantity": 0.5, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, seeded and minced"},
+      {"quantity": 2, "unit": "cup", "item": "shredded green cabbage"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Combine ground beef, jerk paste, allspice, garlic, and scotch bonnet; mix gently and form into 4 equal patties.",
+      "Preheat air fryer to 400F. Cook patties 8-10 minutes, flipping once at the 5-minute mark, until cooked through and lightly charred.",
+      "Toss shredded cabbage with lime juice and a pinch of salt for quick slaw.",
+      "Serve patties over brown rice with cabbage slaw on the side."
+    ],
+    "macrosPerServing": {"calories": 885, "protein": 73, "carbs": 56, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "carib3-af-curry-chicken-tenders",
+    "title": "Air-Fryer Curry Chicken Tenders with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 24, "unit": "oz", "item": "boneless skinless chicken breast, sliced into tenders"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "Jamaican curry powder"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Toss chicken tenders with curry powder, garlic, ginger, scotch bonnet, allspice, and lime juice; marinate 10 minutes.",
+      "Preheat air fryer to 400F. Arrange tenders in a single layer; cook 10-12 minutes, flipping halfway, until golden and internal temperature reaches 165F.",
+      "Serve curried chicken tenders over brown rice with any resting juices drizzled on top."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 63, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "carib3-af-allspice-turkey",
+    "title": "Air-Fryer Allspice Turkey Cutlets with Rice & Peas",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "turkey breast cutlets, pounded to even thickness"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice mixed with red kidney beans"},
+      {"quantity": 1, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 1, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, minced"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "ground ginger"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Combine allspice, thyme, garlic, scallion, scotch bonnet, ginger, and lime juice; coat turkey cutlets evenly and marinate 15 minutes.",
+      "Preheat air fryer to 390F. Cook cutlets 8-10 minutes, flipping halfway, until internal temperature reaches 165F and edges are lightly caramelized.",
+      "Rest 3 minutes before slicing.",
+      "Serve over warm rice and peas."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 62, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "carib3-af-jerk-salmon-cakes",
+    "title": "Air-Fryer Jerk Salmon Cakes with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 20, "unit": "oz", "item": "salmon fillets, skin removed, finely chopped"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "jerk seasoning paste"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, minced"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, seeded and minced"},
+      {"quantity": 1, "unit": "whole", "item": "large egg, beaten"},
+      {"quantity": 0.25, "unit": "cup", "item": "plain breadcrumbs"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Combine chopped salmon, jerk paste, scallion, scotch bonnet, egg, breadcrumbs, and lime juice; mix until just combined and form into 6 equal cakes.",
+      "Preheat air fryer to 390F. Lightly spray cakes with cooking spray; cook 10-12 minutes, flipping once at 6 minutes, until golden and cooked through.",
+      "Serve salmon cakes over brown rice with a lime wedge."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 60, "fat": 39},
+    "disliked": false
+  },
+  {
+    "id": "carib3-smoked-whole-chicken",
+    "title": "Smoked Jerk Whole Chicken with Rice & Peas",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 300,
+    "dayType": "weekend",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "whole", "item": "whole chicken, 3.5-4 lb"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice mixed with red kidney beans"},
+      {"quantity": 3, "unit": "tbsp", "item": "jerk seasoning paste"},
+      {"quantity": 1, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, minced"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, halved"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Loosen skin on breast and thighs. Mix jerk paste, allspice, garlic, scallion, and lime juice; rub under and over skin and inside cavity. Tuck scotch bonnet halves inside the cavity. Refrigerate uncovered at least 2 hours or overnight.",
+      "Preheat smoker to 250F using pimento wood or hickory chunks.",
+      "Smoke whole chicken breast-side up 4-5 hours until internal temperature in the thigh reaches 165F and juices run clear.",
+      "Rest 20 minutes before carving.",
+      "Serve carved chicken over warm rice and peas."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 58, "fat": 40},
+    "disliked": false
+  },
+  {
+    "id": "carib3-quick-smoked-turkey-cutlets",
+    "title": "Quick-Smoked Jerk Turkey Cutlets with Brown Rice",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "turkey breast cutlets, pounded thin"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 2, "unit": "tbsp", "item": "jerk seasoning paste"},
+      {"quantity": 1, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "scotch bonnet pepper, minced"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, minced"},
+      {"quantity": 1, "unit": "tbsp", "item": "lime juice"}
+    ],
+    "instructions": [
+      "Coat turkey cutlets with jerk paste, allspice, garlic, scotch bonnet, scallion, and lime juice; marinate 15 minutes.",
+      "Preheat smoker to 300F with pimento or cherry wood chips.",
+      "Smoke cutlets 20-25 minutes until internal temperature reaches 165F and exterior carries a light smoky crust.",
+      "Rest 3 minutes, slice on the bias, and serve over brown rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 56, "fat": 39},
+    "disliked": false
+  },
+  {
+    "id": "carib3-quick-smoked-habanero-shrimp",
+    "title": "Quick-Smoked Habanero-Lime Shrimp with Rice & Peas",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 30,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice mixed with red kidney beans"},
+      {"quantity": 2, "unit": "whole", "item": "habanero peppers, seeded and minced"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "tbsp", "item": "lime juice"},
+      {"quantity": 1, "unit": "tsp", "item": "dried thyme"},
+      {"quantity": 0.5, "unit": "tsp", "item": "ground allspice"},
+      {"quantity": 2, "unit": "whole", "item": "scallion stalks, minced"}
+    ],
+    "instructions": [
+      "Toss shrimp with habanero, garlic, lime juice, thyme, allspice, and scallion; marinate 10 minutes.",
+      "Preheat smoker to 300F with pimento or apple wood chips. Thread shrimp onto skewers or place in a grill basket.",
+      "Smoke shrimp 12-15 minutes until pink, cooked through, and lightly smoky.",
+      "Serve over warm rice and peas with an extra squeeze of lime."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 65, "carbs": 66, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "carib3-quick-smoked-mojo-thighs",
+    "title": "Quick-Smoked Mojo Chicken Thighs with Black Beans",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "caribbean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 40,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 22, "unit": "oz", "item": "boneless skinless chicken thighs"},
+      {"quantity": 2, "unit": "cup", "item": "cooked brown rice"},
+      {"quantity": 1, "unit": "can", "item": "black beans, drained"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 3, "unit": "tbsp", "item": "fresh orange juice"},
+      {"quantity": 2, "unit": "tbsp", "item": "lime juice"},
+      {"quantity": 1, "unit": "tsp", "item": "ground cumin"},
+      {"quantity": 1, "unit": "tsp", "item": "dried oregano"}
+    ],
+    "instructions": [
+      "Combine garlic, orange juice, lime juice, cumin, and oregano into a mojo marinade; coat chicken thighs and marinate 15 minutes.",
+      "Preheat smoker to 275F with apple or cherry wood chips.",
+      "Smoke thighs 30-35 minutes until internal temperature reaches 165F and exterior is lightly bronzed and smoky.",
+      "Warm black beans with a pinch of cumin and salt.",
+      "Serve chicken over brown rice with black beans and any accumulated juices."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 71, "carbs": 62, "fat": 38},
+    "disliked": false
+  }
+]

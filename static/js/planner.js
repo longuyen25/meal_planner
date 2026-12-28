@@ -98,9 +98,9 @@ function scoreCandidate(recipe, slot, context) {
   if (!context.usedCuisines.has(recipe.cuisine)) score += 1.2;
 
   // protein spread: avoid stacking the same main protein in nearby meals
-  const protein = mealProtein(recipe);
-  if (recent[0] && mealProtein(recent[0]) === protein) score -= 2;
-  if (recent[1] && mealProtein(recent[1]) === protein) score -= 1;
+  const proteinKey = mealProtein(recipe);
+  if (recent[0] && mealProtein(recent[0]) === proteinKey) score -= 2;
+  if (recent[1] && mealProtein(recent[1]) === proteinKey) score -= 1;
 
   // lunch bias: favor quick methods and shorter prep at midday
   if (slot === "lunch") {
@@ -133,78 +133,118 @@ function pickBest(candidates, slot, context) {
 
 // ---- week generation -------------------------------------------------------
 
-// Returns a week: [{ name, dayType, meals: { lunch: id, dinner: id } }, ...]
+// Cost-optimizing lunch model: dinners are 7 distinct cooks (the week's
+// variety). On these days we cook a fresh "batch" lunch; every other day's
+// lunch is leftovers from the previous night's dinner — so the household only
+// cooks ~10 distinct dishes a week instead of 14.
+export const FRESH_LUNCH_DAYS = [0, 2, 4]; // Mon, Wed, Fri
+
+function placeMeal(day, slot, choice, used, context) {
+  day.meals[slot] = choice ? choice.id : null;
+  if (choice) {
+    used.add(choice.id);
+    context.recent.unshift(choice);
+    context.recent = context.recent.slice(0, 3);
+    context.usedCuisines.add(choice.cuisine);
+  }
+}
+
+// Each day: { name, dayType, meals:{lunch,dinner}, lunchKind:"fresh"|"leftover",
+// lunchFrom: <dayIndex of the dinner the leftover came from | null> }
 export function generateWeek(library, state) {
   const dislikes = (state && state.dislikes) || [];
   const used = new Set();
   const context = { recent: [], usedCuisines: new Set() };
-  const week = DAYS.map((d) => ({ name: d.name, dayType: d.dayType, meals: {} }));
+  const week = DAYS.map((d) => ({
+    name: d.name, dayType: d.dayType, meals: {}, lunchKind: null, lunchFrom: null, snacks: [],
+  }));
 
+  // 1) seven distinct dinners
   for (let di = 0; di < week.length; di++) {
     const day = week[di];
-    for (const slot of SLOTS) {
+    const pool = shuffled(library).filter(
+      (r) => !used.has(r.id) && isEligibleForDay(r, day.dayType, dislikes)
+    );
+    placeMeal(day, "dinner", pickBest(pool, "dinner", context), used, context);
+  }
+
+  // 2) lunches: fresh on FRESH_LUNCH_DAYS, otherwise leftovers of last night
+  for (let di = 0; di < week.length; di++) {
+    const day = week[di];
+    const canLeftover = di > 0 && week[di - 1].meals.dinner;
+    if (!FRESH_LUNCH_DAYS.includes(di) && canLeftover) {
+      day.meals.lunch = week[di - 1].meals.dinner; // reuse the prior dinner
+      day.lunchKind = "leftover";
+      day.lunchFrom = di - 1;
+    } else {
       const pool = shuffled(library).filter(
         (r) => !used.has(r.id) && isEligibleForDay(r, day.dayType, dislikes)
       );
-      const choice = pickBest(pool, slot, context);
-      if (!choice) {
-        day.meals[slot] = null;
-        continue;
-      }
-      day.meals[slot] = choice.id;
-      used.add(choice.id);
-      context.recent.unshift(choice);
-      context.recent = context.recent.slice(0, 3);
-      context.usedCuisines.add(choice.cuisine);
+      placeMeal(day, "lunch", pickBest(pool, "lunch", context), used, context);
+      day.lunchKind = "fresh";
+      day.lunchFrom = null;
     }
   }
   return week;
 }
 
-// Find a replacement for one slot that fits the same day, isn't disliked, and
-// isn't already used elsewhere in the week. Returns a recipe id or null.
+// Recipe ids that are real distinct cooks already in the plan (every dinner +
+// every FRESH lunch). Leftover lunches mirror a dinner, so they don't count.
+function activeCookIds(week, exceptDay, exceptSlot) {
+  const ids = new Set();
+  week.forEach((d, di) => {
+    if (d.meals.dinner && !(di === exceptDay && exceptSlot === "dinner")) ids.add(d.meals.dinner);
+    if (d.lunchKind === "fresh" && d.meals.lunch && !(di === exceptDay && exceptSlot === "lunch"))
+      ids.add(d.meals.lunch);
+  });
+  return ids;
+}
+
+// Number of distinct dishes the household actually cooks this week.
+export function distinctCooks(week) {
+  return activeCookIds(week, -1, "").size;
+}
+
+// Swap one meal. Mutates the week (keeps leftover lunches in sync when their
+// source dinner changes; swapping any lunch turns it into a fresh cook).
+// Returns the new recipe id, or null if nothing fits.
 export function swapMeal(week, dayIndex, slot, library, state) {
   const dislikes = (state && state.dislikes) || [];
   const day = week[dayIndex];
-  const current = day.meals[slot];
-
-  const usedElsewhere = new Set();
-  week.forEach((d, di) =>
-    SLOTS.forEach((s) => {
-      if (di === dayIndex && s === slot) return;
-      if (d.meals[s]) usedElsewhere.add(d.meals[s]);
-    })
-  );
-
   const byId = new Map(library.map((r) => [r.id, r]));
+  const current = day.meals[slot];
+  const used = activeCookIds(week, dayIndex, slot);
+
   const recent = [];
-  const prevSlot = slot === "dinner" ? "lunch" : null;
-  if (prevSlot && day.meals[prevSlot]) recent.push(byId.get(day.meals[prevSlot]));
-  if (dayIndex > 0) {
-    const prevDay = week[dayIndex - 1];
-    if (prevDay.meals.dinner) recent.push(byId.get(prevDay.meals.dinner));
-  }
+  if (slot === "dinner" && day.meals.lunch) recent.push(byId.get(day.meals.lunch));
+  if (dayIndex > 0 && week[dayIndex - 1].meals.dinner)
+    recent.push(byId.get(week[dayIndex - 1].meals.dinner));
   const usedCuisines = new Set(
-    week.flatMap((d) => SLOTS.map((s) => d.meals[s]))
-      .filter(Boolean)
-      .map((id) => byId.get(id))
-      .filter(Boolean)
-      .map((r) => r.cuisine)
+    [...used].map((id) => byId.get(id)).filter(Boolean).map((r) => r.cuisine)
   );
 
   const pool = shuffled(library).filter(
-    (r) =>
-      r.id !== current &&
-      !usedElsewhere.has(r.id) &&
-      isEligibleForDay(r, day.dayType, dislikes)
+    (r) => r.id !== current && !used.has(r.id) && isEligibleForDay(r, day.dayType, dislikes)
   );
   const choice = pickBest(pool, slot, { recent: recent.filter(Boolean), usedCuisines });
-  return choice ? choice.id : null;
+  if (!choice) return null;
+
+  if (slot === "dinner") {
+    day.meals.dinner = choice.id;
+    week.forEach((d) => {
+      if (d.lunchKind === "leftover" && d.lunchFrom === dayIndex) d.meals.lunch = choice.id;
+    });
+  } else {
+    day.meals.lunch = choice.id;
+    day.lunchKind = "fresh";
+    day.lunchFrom = null;
+  }
+  return choice.id;
 }
 
 // ---- macro roll-ups --------------------------------------------------------
 
-export function dayTotals(day, byId) {
+export function dayTotals(day, byId, snackById) {
   const total = { calories: 0, protein: 0, carbs: 0, fat: 0 };
   for (const slot of SLOTS) {
     const r = day.meals[slot] ? byId.get(day.meals[slot]) : null;
@@ -213,6 +253,15 @@ export function dayTotals(day, byId) {
     total.protein += r.macrosPerServing.protein;
     total.carbs += r.macrosPerServing.carbs;
     total.fat += r.macrosPerServing.fat;
+  }
+  // optional snacks added to the day (single servings)
+  for (const sid of day.snacks || []) {
+    const s = snackById && snackById.get(sid);
+    if (!s) continue;
+    total.calories += s.macros.calories;
+    total.protein += s.macros.protein;
+    total.carbs += s.macros.carbs;
+    total.fat += s.macros.fat;
   }
   return total;
 }

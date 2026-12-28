@@ -1,0 +1,474 @@
+[
+  {
+    "id": "kor3-kimchi-jjigae-pork",
+    "title": "Kimchi Jjigae with Pork Belly",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 12, "unit": "oz", "item": "pork belly, thinly sliced"},
+      {"quantity": 1.5, "unit": "cup", "item": "kimchi, roughly chopped"},
+      {"quantity": 14, "unit": "oz", "item": "soft tofu, cubed"},
+      {"quantity": 2, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "In a medium pot over medium-high heat, cook pork belly slices 3-4 min until fat renders and edges are golden; pour off excess fat.",
+      "Add kimchi, garlic, gochujang, gochugaru, and soy sauce; stir-fry 2 min until fragrant.",
+      "Pour in 1.5 cups water, bring to a boil, then reduce to a brisk simmer. Gently nestle tofu cubes into the broth and cook 8-10 min until broth is rich and pork is fully tender.",
+      "Ladle stew into bowls and serve alongside rice."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 72, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "kor3-soondubu-shrimp",
+    "title": "Soondubu Jjigae with Shrimp",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1, "unit": "lb", "item": "large shrimp, peeled and deveined"},
+      {"quantity": 16, "unit": "oz", "item": "soft tofu"},
+      {"quantity": 2, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 3, "unit": "whole", "item": "scallions, thinly sliced"}
+    ],
+    "instructions": [
+      "Heat 1 tsp oil in a medium pot over medium-high heat. Add garlic, ginger, and gochugaru; stir 30 sec. Add gochujang and soy sauce and stir to combine.",
+      "Pour in 2 cups water and bring to a boil. Break tofu into rustic chunks directly into the broth; simmer 5 min.",
+      "Add shrimp and cook 3-4 min until pink and just curled through.",
+      "Ladle into bowls, garnish with scallions, and serve alongside rice."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 72, "fat": 35},
+    "disliked": false
+  },
+  {
+    "id": "kor3-jjimdak-braised-chicken",
+    "title": "Jjimdak Braised Chicken with Glass Noodles",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "bone-in chicken thighs and drumsticks"},
+      {"quantity": 4, "unit": "oz", "item": "glass noodles (dangmyeon), soaked 10 min and drained"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 2, "unit": "tbsp", "item": "gochugaru"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "whole", "item": "medium zucchini, sliced into half-moons"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, cut into 1-inch pieces"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"}
+    ],
+    "instructions": [
+      "Combine soy sauce, gochugaru, garlic, and ginger in a small bowl.",
+      "Place chicken pieces in a deep skillet or pot; pour the soy mixture and 1 cup water over the top. Bring to a boil, cover, and braise over medium heat 20 min.",
+      "Add drained glass noodles, zucchini, and scallions. Cover and cook 8-10 min until noodles are translucent and zucchini is tender.",
+      "Drizzle sesame oil, toss gently to coat, and serve directly from the pot."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 72, "carbs": 62, "fat": 37},
+    "disliked": false
+  },
+  {
+    "id": "kor3-spicy-pork-bulgogi-cabbage",
+    "title": "Spicy Pork Bulgogi with Green Cabbage",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "pork shoulder, thinly sliced"},
+      {"quantity": 3, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochugaru"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 3, "unit": "cup", "item": "green cabbage, thinly shredded"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "Mix gochujang, gochugaru, soy sauce, garlic, and ginger into a marinade. Add pork slices and toss to coat; marinate 10 min.",
+      "Heat a large wok over high heat with a splash of oil. Add pork in a single layer; sear 3-4 min until caramelized and cooked through, working in batches to avoid steaming.",
+      "Add shredded green cabbage to the wok; stir-fry 2-3 min until tender-crisp.",
+      "Drizzle sesame oil, toss once more, and serve over rice."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 70, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "kor3-dak-jjim-braised-chicken",
+    "title": "Dak Jjim Soy-Braised Chicken Thighs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["stovetop"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "bone-in chicken thighs"},
+      {"quantity": 4, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "brown sugar"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, cut into 1-inch pieces"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 3, "unit": "cup", "item": "fresh spinach"}
+    ],
+    "instructions": [
+      "Sear chicken thighs skin-side down in a wide skillet over medium-high heat 4-5 min until golden. Flip and sear 2 min more; pour off excess fat.",
+      "Whisk soy sauce, gochujang, brown sugar, garlic, and ginger with 0.5 cup water; pour over chicken. Add scallions, bring to a boil, then reduce to medium-low, cover, and braise 20 min.",
+      "Uncover, add spinach, and simmer 3 min until spinach wilts and sauce thickens slightly.",
+      "Drizzle sesame oil and serve over rice with sauce spooned generously over the top."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 72, "carbs": 70, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "kor3-dakgangjeong-chicken-bites",
+    "title": "Dakgangjeong-Lite Baked Crispy Chicken Bites",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "boneless skinless chicken thighs, cut into 1.5-inch pieces"},
+      {"quantity": 3, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 3, "unit": "whole", "item": "scallions, thinly sliced"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Toss chicken pieces with gochujang, soy sauce, honey, garlic, and gochugaru until evenly coated.",
+      "Spread chicken in a single layer on a wire rack set over a foil-lined baking sheet. Bake 22-25 min until edges are deeply caramelized and internal temperature reaches 165F.",
+      "Remove from oven, drizzle sesame oil, and toss to coat.",
+      "Serve over rice garnished with sliced scallions."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 72, "carbs": 68, "fat": 34},
+    "disliked": false
+  },
+  {
+    "id": "kor3-doenjang-salmon",
+    "title": "Oven-Baked Doenjang-Glazed Salmon",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "salmon fillets, 2 pieces"},
+      {"quantity": 2, "unit": "tbsp", "item": "doenjang (Korean fermented soybean paste)"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 2, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 3, "unit": "whole", "item": "scallions, thinly sliced"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 3, "unit": "cup", "item": "fresh spinach"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Whisk doenjang, gochujang, sesame oil, garlic, and ginger into a thick glaze.",
+      "Place salmon skin-side down on a parchment-lined baking sheet. Spread glaze evenly over the top of each fillet.",
+      "Bake 12-14 min until salmon flakes easily and glaze is set with lightly caramelized edges. While salmon bakes, wilt spinach in a dry skillet over medium heat 1-2 min.",
+      "Divide rice and spinach between two bowls. Top with glazed salmon and garnish with scallions."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 68, "carbs": 70, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "kor3-beef-scallion-meatballs",
+    "title": "Baked Gochujang Beef and Scallion Meatballs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "lean ground beef (90/10)"},
+      {"quantity": 3, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 4, "unit": "whole", "item": "scallions, finely sliced"},
+      {"quantity": 2, "unit": "cup", "item": "napa cabbage, shredded"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "Preheat oven to 400F. Combine ground beef with gochujang, 1 tbsp soy sauce, garlic, ginger, and half the scallions; mix gently and roll into 1.5-inch meatballs.",
+      "Arrange meatballs on a parchment-lined baking sheet. Bake 18-20 min until deeply browned and cooked through.",
+      "While meatballs bake, stir-fry napa cabbage in a hot skillet with remaining 1 tbsp soy sauce for 2 min until just wilted.",
+      "Drizzle sesame oil over meatballs. Serve over rice with wilted cabbage and remaining scallions scattered over the top."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 72, "carbs": 66, "fat": 33},
+    "disliked": false
+  },
+  {
+    "id": "kor3-gochugaru-drumsticks",
+    "title": "Gochugaru Oven-Roasted Chicken Drumsticks with Cabbage Slaw",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["oven"],
+    "prepTimeMinutes": 40,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken drumsticks"},
+      {"quantity": 2, "unit": "tbsp", "item": "gochugaru"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 2, "unit": "cup", "item": "green cabbage, thinly shredded"}
+    ],
+    "instructions": [
+      "Preheat oven to 425F. Whisk gochugaru, soy sauce, gochujang, and garlic. Score drumstick skin with a knife and coat thoroughly; marinate 15 min.",
+      "Place drumsticks on a wire rack over a foil-lined baking sheet. Roast 30-35 min until skin is set and internal temperature reaches 175F.",
+      "Toss green cabbage with a splash of soy sauce and a few drops of sesame oil for a quick slaw.",
+      "Serve drumsticks over rice with cabbage slaw alongside; drizzle remaining sesame oil over the top."
+    ],
+    "macrosPerServing": {"calories": 860, "protein": 70, "carbs": 68, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "kor3-af-dakgangjeong-wings",
+    "title": "Air Fryer Dakgangjeong Chicken Wings",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 35,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken wings, split at joints, tips discarded"},
+      {"quantity": 3, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "honey"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "Pat wings dry. Whisk gochujang, soy sauce, honey, garlic, and gochugaru into a marinade. Toss wings in marinade and rest 15 min.",
+      "Preheat air fryer to 380F. Air-fry wings in a single layer 12 min, flip, then continue 10-12 min until skin is crispy and deeply caramelized.",
+      "Transfer wings to a bowl, drizzle sesame oil, and toss to coat.",
+      "Serve over rice with sliced scallion and extra gochujang on the side."
+    ],
+    "macrosPerServing": {"calories": 880, "protein": 68, "carbs": 68, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "kor3-af-pork-belly-bowl",
+    "title": "Air Fryer Gochujang Pork Belly Rice Bowl",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "pork belly, sliced into quarter-inch strips"},
+      {"quantity": 3, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 2, "unit": "cup", "item": "fresh spinach"}
+    ],
+    "instructions": [
+      "Whisk gochujang, soy sauce, gochugaru, and garlic. Toss pork belly strips in marinade and rest 10 min.",
+      "Preheat air fryer to 400F. Lay pork strips in a single layer in the basket, working in batches. Air-fry 8-10 min until caramelized and cooked through, flipping once halfway.",
+      "While pork cooks, wilt spinach in a dry skillet over medium heat 1-2 min.",
+      "Drizzle sesame oil over pork. Serve over rice with wilted spinach."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 66, "carbs": 68, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "kor3-af-turkey-cutlets",
+    "title": "Air Fryer Soy-Garlic Turkey Breast Cutlets",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "turkey breast cutlets"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "Whisk soy sauce, gochujang, sesame oil, gochugaru, garlic, and ginger. Pound turkey cutlets to even thickness; coat thoroughly in marinade and rest 15 min.",
+      "Preheat air fryer to 375F. Cook turkey in a single layer 10-12 min, flipping once at the halfway mark, until internal temperature reaches 165F.",
+      "Rest cutlets 3 min; slice thin on the bias.",
+      "Serve over rice with sliced scallion and any resting juices spooned over."
+    ],
+    "macrosPerServing": {"calories": 865, "protein": 74, "carbs": 64, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "kor3-af-sesame-chicken-tenders",
+    "title": "Air Fryer Sesame-Soy Chicken Tenders with Napa Slaw",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["airfryer"],
+    "prepTimeMinutes": 30,
+    "dayType": "weeknight",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken breast tenders"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 2.5, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 2, "unit": "cup", "item": "napa cabbage, thinly shredded"}
+    ],
+    "instructions": [
+      "Whisk soy sauce, sesame oil, gochujang, gochugaru, and garlic. Coat chicken tenders evenly and marinate 15 min.",
+      "Preheat air fryer to 380F. Air-fry chicken tenders in a single layer 10-12 min, shaking basket halfway, until internal temperature reaches 165F and edges are lightly charred.",
+      "Toss napa cabbage with a splash of soy sauce and a few drops of sesame oil for a quick slaw.",
+      "Serve tenders over rice with napa cabbage slaw alongside."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 72, "carbs": 70, "fat": 32},
+    "disliked": false
+  },
+  {
+    "id": "kor3-smoked-beef-back-ribs",
+    "title": "Quick Smoked Korean Soy-Gochujang Beef Back Ribs",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "bone-in beef back ribs"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 2, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "Whisk soy sauce, gochujang, sesame oil, gochugaru, garlic, and ginger into a paste. Coat ribs on all sides and marinate at room temperature 20 min.",
+      "Preheat smoker to 275F using applewood or hickory chips.",
+      "Place ribs on grates; smoke 30-35 min until surface carries a light smoke ring and internal temperature reaches 145F.",
+      "Rest 5 min; slice between bones and serve over rice garnished with sliced scallion."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 70, "carbs": 64, "fat": 38},
+    "disliked": false
+  },
+  {
+    "id": "kor3-smoked-chicken-wings",
+    "title": "Quick Smoked Soy-Sesame Chicken Wings",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 45,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 2, "unit": "lb", "item": "chicken wings, split and tips discarded"},
+      {"quantity": 3, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochujang"},
+      {"quantity": 1, "unit": "tsp", "item": "gochugaru"},
+      {"quantity": 4, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 2, "unit": "cup", "item": "cooked white rice"}
+    ],
+    "instructions": [
+      "Whisk soy sauce, sesame oil, gochujang, gochugaru, garlic, and ginger. Coat wings thoroughly and rest 15 min.",
+      "Preheat smoker to 250F using apple or cherry wood chips.",
+      "Smoke wings 35-40 min until skin is set and internal temperature reaches 175F.",
+      "Serve over rice with sliced scallion and a side of kimchi."
+    ],
+    "macrosPerServing": {"calories": 870, "protein": 68, "carbs": 66, "fat": 36},
+    "disliked": false
+  },
+  {
+    "id": "kor3-smoked-shrimp-skewers",
+    "title": "Quick Smoked Gochugaru Shrimp Skewers",
+    "source": "authored",
+    "attribution": null,
+    "cuisine": "korean",
+    "equipment": ["smoker"],
+    "prepTimeMinutes": 30,
+    "dayType": "either",
+    "servings": 2,
+    "ingredients": [
+      {"quantity": 1.5, "unit": "lb", "item": "jumbo shrimp, peeled and deveined"},
+      {"quantity": 1, "unit": "tbsp", "item": "gochugaru"},
+      {"quantity": 2, "unit": "tbsp", "item": "soy sauce"},
+      {"quantity": 1, "unit": "tbsp", "item": "sesame oil"},
+      {"quantity": 3, "unit": "clove", "item": "garlic, minced"},
+      {"quantity": 1, "unit": "tsp", "item": "fresh ginger, grated"},
+      {"quantity": 2.5, "unit": "cup", "item": "cooked white rice"},
+      {"quantity": 3, "unit": "cup", "item": "fresh spinach"}
+    ],
+    "instructions": [
+      "Toss shrimp with gochugaru, soy sauce, sesame oil, garlic, and ginger; rest 10 min. Thread onto metal or pre-soaked wooden skewers.",
+      "Preheat smoker to 250F using apple or cherry wood chips.",
+      "Smoke skewers 15-20 min until shrimp are pink, just cooked through, and carry a light smoke flavor.",
+      "While shrimp finish, wilt spinach in a dry pan over medium heat 1-2 min. Serve shrimp over rice with spinach."
+    ],
+    "macrosPerServing": {"calories": 875, "protein": 68, "carbs": 72, "fat": 35},
+    "disliked": false
+  }
+]
